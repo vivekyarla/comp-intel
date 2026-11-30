@@ -1,7 +1,52 @@
 {
-  "as_of": "2026-11-27T08:43:31.592970-08:00",
+  "as_of": "2026-11-30T08:45:10.945818-08:00",
   "days": 14,
   "items": [
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce News & Insights",
+        "handle": "@SalesforceNews",
+        "url": "https://x.com/SalesforceNews"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-11-30T05:04:42-08:00",
+      "category": "partnership",
+      "summary": "Salesforce announced a Salesforce plugin for AWS Quick (beta), Tableau and Informatica plugins for Quick, and AWS agents in Slack at re:Invent.",
+      "url": "https://x.com/SalesforceNews/status/2127388349996376431"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Marc Benioff",
+        "handle": "@Benioff",
+        "url": "https://x.com/Benioff"
+      },
+      "kind": "founder",
+      "source": "X",
+      "ts": "2026-11-29T11:14:41-08:00",
+      "category": "funding",
+      "summary": "Marc Benioff posted Cyber Week-to-date figures: 30.95M Agentforce AI conversations and actions, 37.2B Marketing Cloud messages and $3.9B Commerce Cloud GMV.",
+      "url": "https://x.com/Benioff/status/2127119072580210898"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce",
+        "handle": "@salesforce",
+        "url": "https://x.com/salesforce"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-11-28T09:34:56-08:00",
+      "category": "take",
+      "summary": "Salesforce said Black Friday online sales hit $82.7B globally; sites with AI shopper agents grew sales 11% vs 4.8% for sites without.",
+      "url": "https://x.com/salesforce/status/2126731582048489955"
+    },
     {
       "company": "Salesforce",
       "slug": "salesforce",

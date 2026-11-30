@@ -2,9 +2,30 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-11-27",
+  "as_of": "2026-11-30",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-11-30",
+      "title": "Salesforce plugin for AWS Quick (beta), AWS agents in Slack, $8B AWS Marketplace sales",
+      "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/",
+      "summary": "Nov 30 at AWS re:Invent: Salesforce plugin for AWS Quick in beta, powered by AIforce, with prebuilt skills (call to summary, action items, email, Slack update, updated record; pipeline health; deal updates) within existing permissions. Tableau and Informatica plugins for Quick; zero-copy Data 360\u2013AWS sharing; AWS incident agents in Slack; Informatica in Kiro (preview). Salesforce says it passed $8B in AWS Marketplace sales. Informatica separately added headless MCP servers for Bedrock AgentCore, AWS Agent Registry and Quick, plus an India cloud PoD.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Cyber Week-to-date platform numbers (Benioff on X)",
+      "url": "https://x.com/Benioff/status/2127119072580210898",
+      "summary": "Nov 29: 30.95M Agentforce AI conversations & actions; 37.2B Marketing Cloud messages; $3.9B Commerce Cloud GMV Cyber-Week-to-date. Nov 28 post: 24.2M Agentforce conversations & actions through Friday; $3.1B GMV ($1.28B Black Friday). Company-reported.",
+      "source_type": "social"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Black Friday Shopping Index: shopper-agent sites grew 11% vs 4.8%",
+      "url": "https://x.com/salesforce/status/2126731582048489955",
+      "summary": "Nov 28: $82.7B global Black Friday online sales (+5% YoY); sites with AI shopper agents +11% vs +4.8% without; $209 vs $141 average order for agent users (per FourWeekMBA/AP). Comparison between site groups; not causal.",
+      "source_type": "social"
+    },
     {
       "date": "2026-11-26",
       "title": "Cyber Week day-two platform numbers (Benioff on X)",
