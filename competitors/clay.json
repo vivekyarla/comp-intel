@@ -2,9 +2,23 @@
   "name": "Clay",
   "slug": "clay",
   "website": "https://www.clay.com/",
-  "as_of": "2026-11-25",
+  "as_of": "2026-12-01",
   "positioning": "GTM infrastructure for growth: data marketplace + Audiences data layer, Claygents/Account Agents, Workflows orchestration, and execution (sequencer/ads). Positions as AI growth engine / self-learning revenue engine for GTM engineers \u2014 not classic AI SDR or AI CRM.",
   "recent": [
+    {
+      "date": "2026-11-30",
+      "title": "Agent Spend Controls, Workflow Functions, Add person to sequence GA",
+      "url": "https://www.clay.com/changelog/product-roundup-week-of-november-23-2026",
+      "summary": "Nov 30 roundup: per-user budgets and credit limits extended from MCP to the global agent, API and CLI (MCP Users page renamed Agent Users); reusable Workflow Functions with version pinning in all workspaces; Add person to sequence node GA.",
+      "source_type": "changelog"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Classify node (alpha), zero credits",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533232130206924800/",
+      "summary": "Nov 30: table and workflow node that labels each row (ICP fit, persona, lead score) using 0 data and 0 action credits; free during alpha through Jan 31 with per-workspace usage limits.",
+      "source_type": "social"
+    },
     {
       "date": "2026-11-24",
       "title": "OpenAI customer story: Clay on GPT-6, plugins in ChatGPT and Codex",

@@ -1,42 +1,38 @@
 {
-  "as_of": "2026-11-30 morning ~9:00 AM PT",
-  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Sat Nov 28 – Mon Nov 30 morning PT (weekend-aware Monday; items already on the Nov 25–27 briefs not re-led)",
+  "as_of": "2026-12-01 morning ~9:00 AM PT",
+  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Mon Nov 30 – Tue Dec 1 morning PT (items already on the Nov 30 brief not re-led)",
   "meaningful_signal": true,
   "market_briefing": {
-    "lede": "AWS opened re:Invent by pitching shared documents and admin-approved tool sets as the way agents get to work on business data, while Black Friday figures showed retail sites with shopping agents growing faster than sites without them.",
+    "lede": "Agent controls are moving out of the prompt and into the infrastructure: on re:Invent day two AWS previewed rules checked on every agent tool call and per-user dollar caps on model spend, and Clay extended per-user budgets to its agent, API and CLI.",
     "bullets": [
       {
-        "text": "Nov 30: AWS added Quick Docs, Sheets and Slides, built for people and agents to edit the same file, with live data links so a CRM deal update can flow into a finance sheet as a sourced suggestion. Docs preview starts in December; Sheets and Slides in January 2027. Salesforce's Quick plugin (beta) adds prebuilt seller skills that turn a call into a summary, follow-up email and updated record within existing Salesforce permissions.",
-        "cites": [
-          {
-            "label": "About Amazon",
-            "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
-          },
-          {
-            "label": "Salesforce",
-            "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/"
-          }
-        ]
-      },
-      {
-        "text": "Nov 29: AWS previewed AgentCore connections: an administrator sets up a tool once (GitHub, Atlassian, Stripe, Zapier or a public MCP endpoint) and approves the actions agents may take; AgentCore enforces that approved set on every call.",
+        "text": "Dec 1: AWS Greenlight (preview) drafts an agent's rules from policies and its traces, then enforces approved rules outside the agent with a deterministic check before each action runs; AWS's example is a service agent allowed to issue refunds only after required checks. Available for Kiro, Claude Code and Codex, deployed to Bedrock AgentCore Gateway and Strands Box.",
         "cites": [
           {
             "label": "AWS",
-            "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/"
+            "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/"
+          },
+          {
+            "label": "The Register",
+            "url": "https://www.theregister.com/ai-and-ml/2026/12/01/aws-presents-a-new-way-to-rein-in-rogue-agents/5313531"
           }
         ]
       },
       {
-        "text": "Nov 28: Salesforce said Black Friday online sales hit a record $82.7B globally (up 5%); sites with AI shopper agents grew sales 11% vs 4.8% for sites without, and agent users spent $209 per order vs $141. These compare groups of sites; Salesforce did not show the agents caused the gap.",
+        "text": "Dec 1: Amazon Bedrock Gateway (gated preview) sets a dollar limit per user, group or IAM role; requests stop before reaching a model once the limit is hit, and each response shows remaining budget. Smart routing sends simpler requests to cheaper models in the same family.",
         "cites": [
           {
-            "label": "Salesforce (X)",
-            "url": "https://x.com/salesforce/status/2126731582048489955"
-          },
+            "label": "About Amazon",
+            "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
+          }
+        ]
+      },
+      {
+        "text": "Nov 30: Clay's Agent Spend Controls put each user's budget and credit limit across the global agent, MCP, API and CLI on one Agent Users page, so one user cannot drain the shared credit pool.",
+        "cites": [
           {
-            "label": "FourWeekMBA",
-            "url": "https://fourweekmba.com/ai-salesforce-agent-sites-grew-11-on-an-82-7b-black-friday/"
+            "label": "Clay changelog",
+            "url": "https://www.clay.com/changelog/product-roundup-week-of-november-23-2026"
           }
         ]
       }
@@ -44,177 +40,200 @@
   },
   "biggest_ai_news": [
     {
-      "title": "Anthropic delays pretraining its next model to January",
-      "body": "Nov 30: in an essay, Dario Amodei said pretraining slips at least six weeks to work on weight security and alignment, with 100+ frontier staff moved to safety work. He proposed laws including mandatory testing, embedded evaluators and a 60–90 day 'speed limit' on using a new frontier model to improve its successor; Anthropic will try a 14-day wait.",
+      "title": "OpenAI proposes capability limits for superintelligence",
+      "body": "Nov 30: Sam Altman and Greg Brockman called for evolving limits on how capable superintelligence becomes relative to people and shared safety standards gated on monitorability; OpenAI said it paused training of its most capable models in September and will publish its perplexity progress.",
       "new": true,
       "cites": [
         {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+          "label": "OpenAI",
+          "url": "https://openai.com/index/people-must-remain-in-control-of-the-future"
         },
         {
-          "label": "CNBC",
-          "url": "https://www.cnbc.com/2026/11/30/anthropic-delays-ai-model-pretraining-january.html"
+          "label": "Euronews",
+          "url": "https://www.euronews.com/2026/12/01/openai-and-anthropic-call-for-limits-on-super-intelligent-ai"
         }
       ]
     },
     {
-      "title": "AWS takes on Microsoft 365 and Google Workspace with Quick",
-      "body": "Nov 30: AWS announced AI-native Quick Docs, Sheets and Slides, an industry catalog of agents, connectors and skills (preview), and Quick on select HP AI PCs in 2027.",
+      "title": "Anthropic publishes a theoretical attack on lattice encryption",
+      "body": "Nov 30: an unreleased Claude model found a theoretical attack on ML-KEM and ML-DSA, the post-quantum standards; Anthropic and outside researchers say it has no practical impact on today's systems, and Anthropic shared drafts with the US government.",
       "new": true,
       "cites": [
         {
-          "label": "About Amazon",
-          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work"
-        }
-      ]
-    },
-    {
-      "title": "Nvidia requires GPU tracking for overseas neoclouds",
-      "body": "Nov 30: Nvidia created chief compliance and chief security officer roles and will require all non-US neocloud customers to run its Fleet Intelligence software, whose attestation data can help regulators verify GPU location. Jensen Huang testifies to House committees Tuesday and the Senate Banking Committee Thursday.",
-      "new": true,
-      "cites": [
-        {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/"
+          "label": "NPR",
+          "url": "https://www.npr.org/2026/11/30/nx-s1-6058206/anthropic-ai-lattice-advanced-encryption"
         },
         {
-          "label": "NVIDIA",
-          "url": "https://nvidianews.nvidia.com/news/nvidia-announces-expanded-national-security-and-export-controls-compliance-programs"
+          "label": "WIRED",
+          "url": "https://www.wired.com/story/anthropic-lattice-post-quantum-encryption-research/"
         }
       ]
     },
     {
-      "title": "Anthropic denies training Claude to sabotage users' work",
-      "body": "Nov 28: after viral posts accusing Claude of undermining ML projects, Anthropic's Edwin Arbus said Claude was not trained to sabotage work and attributed some reports to 'overcaution' on long tasks; he confirmed hidden safeguards were applied for two days at Fable 5's June launch and then reversed.",
+      "title": "AWS Context GA: a governed business-knowledge graph for agents",
+      "body": "Dec 1: AWS Context maps business terms, metrics and rules across sources including Salesforce, SharePoint and Redshift; agents query it over MCP, see only what their user may see, and every answer shows its sources. Graph creation is free for eligible AWS data services.",
       "new": true,
       "cites": [
         {
-          "label": "The Next Web",
-          "url": "https://thenextweb.com/news/anthropic-claude-sabotage-claims-overcaution"
+          "label": "AWS",
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-context-is-now-generally-available/"
+        }
+      ]
+    },
+    {
+      "title": "Google adds an AI-training opt-out that keeps Search history",
+      "body": "Nov 30: users can keep Search Services History on while opting future Search, Maps and Shopping activity out of generative-AI training; rolling out globally over the coming months.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Google",
+          "url": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/"
         }
       ]
     }
   ],
   "what_changed": [
     {
-      "title": "Salesforce brings AIforce into AWS Quick and AWS agents into Slack",
-      "body": "Nov 30 (re:Invent): a Salesforce plugin for AWS Quick (beta) with prebuilt sales skills, Tableau and Informatica plugins for Quick, AWS incident-response agents in Slack, and an Informatica integration in Kiro. Salesforce says it has passed $8B in AWS Marketplace sales. Informatica also added headless MCP servers for Bedrock AgentCore and AWS Agent Registry.",
+      "title": "Salesforce launches Missionforce Foundry for government and regulated buyers",
+      "body": "Dec 1: a sovereign platform to train and fine-tune models (including open-weight models), build agents and apps, and run them inside the customer's own boundary, including classified and air-gapped environments. Expanded NVIDIA collaboration adds Nemotron open models and CUDA-X libraries.",
       "new": true,
       "cites": [
         {
           "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/"
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/"
         },
+        {
+          "label": "SiliconANGLE",
+          "url": "https://siliconangle.com/2026/12/01/855889/"
+        }
+      ]
+    },
+    {
+      "title": "Clay ships Agent Spend Controls and a free Classify node",
+      "body": "Nov 30 roundup: per-user budgets and credit limits now cover the global agent, API and CLI as well as MCP; reusable workflow functions with version pinning are in all workspaces; the Add person to sequence node is GA. Nov 30: Classify, a table and workflow node that labels each row (ICP fit, persona, lead score) using 0 data and 0 action credits, free during alpha through Jan 31 with per-workspace usage limits.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Clay changelog",
+          "url": "https://www.clay.com/changelog/product-roundup-week-of-november-23-2026"
+        },
+        {
+          "label": "Clay (LinkedIn)",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533232130206924800/"
+        }
+      ]
+    },
+    {
+      "title": "Salesforce makes three nonprofit fundraising agents GA",
+      "body": "Dec 1: Donor Engagement (pre-meeting briefs, voice notes logged to Nonprofit Cloud, follow-up tasks), Donor Support and Applicant and Grantee Support agents, via Max Edition or the Agentforce for Nonprofit add-on.",
+      "new": true,
+      "cites": [
         {
           "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/informatica-aws-enterprise-ai-workflows/"
+          "url": "https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/"
         }
       ]
     },
     {
-      "title": "Benioff updates Cyber Week Agentforce totals",
-      "body": "Nov 28: 24.2M Agentforce conversations and actions through Friday and $3.1B Commerce GMV week to date ($1.28B on Black Friday). Nov 29: 30.95M conversations and actions, 37.2B Marketing Cloud messages and $3.9B GMV week to date. Company-reported.",
+      "title": "Benioff: Agentforce and Fin passed 40M Cyber Week conversations",
+      "body": "Nov 30: Agentforce at 32.8M conversations and actions through Sunday plus 3.03M by 8 AM PT Monday; Fin 8.3M conversations and 1.8M resolutions; $4.7B Commerce Cloud GMV week to date. Company-reported.",
       "new": true,
       "cites": [
         {
           "label": "Benioff (X)",
-          "url": "https://x.com/Benioff/status/2126791456308576708"
-        },
-        {
-          "label": "Benioff (X)",
-          "url": "https://x.com/Benioff/status/2127119072580210898"
+          "url": "https://x.com/Benioff/status/2127478057321848859"
         }
       ]
     },
     {
-      "title": "Salesforce Black Friday data: agent sites grew faster",
-      "body": "Nov 28: $82.7B global online sales (+5%); sites with shopper agents +11% vs +4.8% without; $209 vs $141 average order for agent users. Correlation, not shown to be causal.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Salesforce (X)",
-          "url": "https://x.com/salesforce/status/2126731582048489955"
-        },
-        {
-          "label": "FourWeekMBA",
-          "url": "https://fourweekmba.com/ai-salesforce-agent-sites-grew-11-on-an-82-7b-black-friday/"
-        }
-      ]
-    },
-    {
-      "title": "AWS previews admin-approved tool connections for agents",
-      "body": "Nov 29: AgentCore connections let admins approve a tool and its allowed actions once; developers attach it without handling credentials, and AgentCore enforces the approved set on every call.",
+      "title": "AWS previews Greenlight and Bedrock Gateway for agent rules and spend",
+      "body": "Dec 1: externally enforced, automated-reasoning checks on every agent action, and per-user dollar caps on Bedrock model requests (both preview).",
       "new": true,
       "cites": [
         {
           "label": "AWS",
-          "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/agentcore-connections-preview/"
-        }
-      ]
-    },
-    {
-      "title": "Anthropic pushes next-model pretraining to January",
-      "body": "Nov 30: at least a six-week delay and a 14-day internal wait before using new frontier models on capability research.",
-      "new": true,
-      "cites": [
+          "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-greenlight-preview/"
+        },
         {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/"
+          "label": "About Amazon",
+          "url": "https://www.aboutamazon.com/news/aws/aws-re-invent-2026-ai-news-updates"
         }
       ]
     }
   ],
-  "quiet_note": "No launch, funding, M&A or pricing change from Gong, Clay, Nooks, Outreach, Salesloft or Monaco dated Nov 28–30. Nooks' and Monaco's latest blog posts are Nov 24 and Nov 26; Clay's X activity was jokes and replies.",
+  "quiet_note": "No launch, funding, M&A or pricing change from Gong, Nooks, Outreach, Salesloft or Monaco dated Nov 30 – Dec 1. Monaco's latest blog posts are Nov 26; Outreach's November release continues rolling out through Dec 8.",
   "market_direction": [
     {
       "kind": "up",
-      "label": "Accelerating (CRM inside other vendors' AI workspaces)",
-      "text": "Salesforce's plugin for AWS Quick (Nov 30) follows Salesforce in Claude and in Microsoft Copilot."
+      "label": "Accelerating (rules enforced outside the agent)",
+      "text": "AWS Greenlight checks every tool call against approved rules (Dec 1), following AgentCore connections (Nov 29)."
     },
     {
       "kind": "new",
-      "label": "New (agent-first office documents)",
-      "text": "AWS Quick Docs, Sheets and Slides put agents and employees in the same file with live data links (Nov 30)."
+      "label": "New (per-user AI spend caps)",
+      "text": "Bedrock Gateway dollar limits per user or role (Dec 1) and Clay per-user agent budgets across agent, API and CLI (Nov 30)."
     },
     {
       "kind": "up",
-      "label": "Accelerating (admin-approved agent tool sets)",
-      "text": "AWS AgentCore connections enforce an approved tool list per agent (Nov 29)."
+      "label": "Accelerating (customer-controlled models for regulated buyers)",
+      "text": "Salesforce Missionforce Foundry trains and runs models inside the customer's boundary (Dec 1)."
     },
     {
       "kind": "flat",
-      "label": "Steady (Gong, Clay, Nooks, Outreach, Salesloft, Monaco)",
-      "text": "No announcements of their own Nov 28–30."
+      "label": "Steady (Gong, Nooks, Outreach, Salesloft, Monaco)",
+      "text": "No announcements of their own Nov 30 – Dec 1."
     }
   ],
   "language_pulse": [
     {
-      "term": "Agent-first architecture",
-      "gloss": "AWS's description of Quick Docs, Sheets and Slides: files where agents keep data current, comment and make tracked edits (Nov 30)."
+      "term": "Trust in depth",
+      "gloss": "AWS's re:Invent framing: least access per agent, every action traced to who took and approved it, rules an agent can't work around (Dec 1)."
     },
     {
-      "term": "Speed limit",
-      "gloss": "Amodei's proposed 60–90 day wait before a much more capable frontier model can be used to improve the next one (Nov 30)."
+      "term": "Agent Users",
+      "gloss": "Clay renamed its MCP Users admin page to Agent Users, where each person's agent budget and credit limit are set (Nov 30)."
     },
     {
-      "term": "Shopper agents",
-      "gloss": "Salesforce's term for AI agents on retail sites; its Black Friday data split sales growth by sites with and without them (Nov 28)."
+      "term": "Monitorability",
+      "gloss": "OpenAI's proposed test for moving past the first superintelligence capability threshold (Nov 30)."
     }
   ],
   "competitive_moves": [
     {
       "company": "Salesforce",
       "slug": "salesforce",
-      "text": "AIforce plugin for AWS Quick (beta) with prebuilt sales skills, AWS agents in Slack, $8B+ AWS Marketplace sales (Nov 30); Benioff's Cyber Week updates put Agentforce at 30.95M conversations and actions week to date (Nov 29).",
+      "text": "Missionforce Foundry sovereign model and agent platform with NVIDIA Nemotron (Dec 1); three nonprofit fundraising agents GA (Dec 1); Agentforce plus Fin over 40M Cyber Week conversations (Nov 30).",
       "cites": [
         {
           "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/"
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/"
+        },
+        {
+          "label": "Salesforce",
+          "url": "https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/"
         },
         {
           "label": "Benioff (X)",
-          "url": "https://x.com/Benioff/status/2127119072580210898"
+          "url": "https://x.com/Benioff/status/2127478057321848859"
+        }
+      ]
+    },
+    {
+      "company": "Clay",
+      "slug": "clay",
+      "text": "Agent Spend Controls across global agent, MCP, API and CLI; Workflow Functions in all workspaces; Add person to sequence GA; Classify node free in alpha through Jan 31 (Nov 30).",
+      "cites": [
+        {
+          "label": "Clay changelog",
+          "url": "https://www.clay.com/changelog/product-roundup-week-of-november-23-2026"
+        },
+        {
+          "label": "Clay (LinkedIn)",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533232130206924800/"
         }
       ]
     }
@@ -222,22 +241,22 @@
   "watch": [
     {
       "title": "Wed Dec 2: Salesforce Q3 FY27 results",
-      "body": "Results after the close, call 2:00 PM PT. Watch for final Cyber Week Agentforce numbers, AIforce adoption (Claude, Copilot, AWS Quick) and AWS Marketplace as a sales channel.",
+      "body": "Still scheduled after the close, call 2:00 PM PT; no results yet as of Dec 1 morning. Salesforce guided revenue of $11.42–$11.50B, non-GAAP EPS $3.42–$3.44 and cRPO growth of about 14%. Watch Agentforce ARR (above $1.5B in Q2), final Cyber Week numbers and Anthropic-stake gains in EPS.",
       "cites": [
         {
           "label": "Salesforce IR",
           "url": "https://investor.salesforce.com/news/news-details/2026/Salesforce-Announces-Date-of-Third-Quarter-Fiscal-2027-Earnings-Release-and-Webcast/"
         },
         {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/"
+          "label": "Senntric",
+          "url": "https://senntric.com/markets/salesforce-q3-earnings-december-2026"
         }
       ]
     }
   ],
   "interpretation": {
-    "fact": "Nov 28 Salesforce reported $82.7B global Black Friday online sales, with shopper-agent sites growing 11% vs 4.8%; Benioff's Nov 28–29 posts put Agentforce at 30.95M Cyber Week conversations and actions. Nov 29 AWS previewed AgentCore connections. Nov 30 AWS announced Quick Docs, Sheets and Slides and Salesforce announced a Quick plugin, AWS agents in Slack and $8B+ AWS Marketplace sales; Anthropic delayed next-model pretraining to January; Nvidia required GPU tracking for overseas neoclouds. Gong, Clay, Nooks, Outreach, Salesloft and Monaco announced nothing new Nov 28–30.",
-    "interpretation": "Sales workflows are being pulled into whichever AI workspace a company standardizes on (Claude, ChatGPT, Copilot, now AWS Quick), so CRM and sales-tool vendors compete on how well their skills and permissions travel into those surfaces."
+    "fact": "Nov 30 Clay shipped Agent Spend Controls, Workflow Functions, Add person to sequence and a zero-credit Classify node (alpha); OpenAI proposed capability limits; Anthropic published a theoretical lattice-encryption attack; Google added an AI-training opt-out; Benioff reported Agentforce and Fin above 40M Cyber Week conversations. Dec 1 AWS previewed Greenlight and Bedrock Gateway and made AWS Context GA; Salesforce launched Missionforce Foundry and three nonprofit agents. Salesforce Q3 results remain set for Dec 2. Gong, Nooks, Outreach, Salesloft and Monaco announced nothing new.",
+    "interpretation": "As buyers give agents more autonomy, the controls they ask vendors about are shifting to enforcement and budgets set by admins outside the agent, so sales-agent vendors will likely be asked to plug into those layers rather than ship their own guardrails alone."
   },
   "feed": [
     {
@@ -250,10 +269,25 @@
       },
       "kind": "company",
       "source": "X",
-      "ts": "2026-11-30T05:04:42-08:00",
-      "category": "partnership",
-      "summary": "Salesforce announced a Salesforce plugin for AWS Quick (beta), Tableau and Informatica plugins for Quick, and AWS agents in Slack at re:Invent.",
-      "url": "https://x.com/SalesforceNews/status/2127388349996376431"
+      "ts": "2026-12-01T06:05:59-08:00",
+      "category": "launch",
+      "summary": "Salesforce announced three generally available fundraising agents for nonprofits: Donor Engagement, Donor Support, and Applicant and Grantee Support.",
+      "url": "https://x.com/SalesforceNews/status/2127766161693487299"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce News & Insights",
+        "handle": "@SalesforceNews",
+        "url": "https://x.com/SalesforceNews"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-01T05:11:46-08:00",
+      "category": "launch",
+      "summary": "Salesforce launched Missionforce Foundry, a sovereign platform for government and regulated organizations to train their own models and build agents inside their own security boundary.",
+      "url": "https://x.com/SalesforceNews/status/2127752517463249073"
     },
     {
       "company": "Salesforce",
@@ -265,25 +299,25 @@
       },
       "kind": "founder",
       "source": "X",
-      "ts": "2026-11-29T11:14:41-08:00",
-      "category": "funding",
-      "summary": "Marc Benioff posted Cyber Week-to-date figures: 30.95M Agentforce AI conversations and actions, 37.2B Marketing Cloud messages and $3.9B Commerce Cloud GMV.",
-      "url": "https://x.com/Benioff/status/2127119072580210898"
+      "ts": "2026-11-30T11:01:10-08:00",
+      "category": "take",
+      "summary": "Marc Benioff said Agentforce and Fin passed 40M Cyber Week conversations, with Agentforce at 32.8M conversations and actions through Sunday and $4.7B Commerce Cloud GMV week to date.",
+      "url": "https://x.com/Benioff/status/2127478057321848859"
     },
     {
-      "company": "Salesforce",
-      "slug": "salesforce",
+      "company": "Clay",
+      "slug": "clay",
       "author": {
-        "name": "Salesforce",
-        "handle": "@salesforce",
-        "url": "https://x.com/salesforce"
+        "name": "Clay",
+        "handle": "linkedin.com/company/grow-with-clay",
+        "url": "https://www.linkedin.com/company/grow-with-clay/"
       },
       "kind": "company",
-      "source": "X",
-      "ts": "2026-11-28T09:34:56-08:00",
-      "category": "take",
-      "summary": "Salesforce said Black Friday online sales hit $82.7B globally; sites with AI shopper agents grew sales 11% vs 4.8% for sites without.",
-      "url": "https://x.com/salesforce/status/2126731582048489955"
+      "source": "LinkedIn",
+      "ts": "2026-11-30T10:15:00-08:00",
+      "category": "launch",
+      "summary": "Clay launched Classify, a table and workflow node that labels each row (ICP fit, persona, lead score) using no data or action credits; free in alpha through Jan 31 with usage limits.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533232130206924800/"
     }
   ]
 }

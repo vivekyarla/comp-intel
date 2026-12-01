@@ -2,9 +2,30 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-11-30",
+  "as_of": "2026-12-01",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-01",
+      "title": "Missionforce Foundry: sovereign model and agent platform for government and regulated industries",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/",
+      "summary": "Dec 1: train and fine-tune models (incl. open-weight), build agents and apps inside the customer's own boundary, including classified and air-gapped environments; mission ontology with built-in permissions and lineage; federated data connectivity. Expanded NVIDIA collaboration adds Nemotron open models and CUDA-X. EMBERPOINT exploring it for wildfire response.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Three nonprofit fundraising agents GA",
+      "url": "https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/",
+      "summary": "Dec 1: Donor Engagement Agent (pre-meeting briefs, voice notes logged to Nonprofit Cloud, follow-up tasks), Donor Support Agent and Applicant and Grantee Support Agent; via Max Edition or the Agentforce for Nonprofit add-on plus Experience Cloud portal.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Benioff: Agentforce and Fin passed 40M Cyber Week conversations",
+      "url": "https://x.com/Benioff/status/2127478057321848859",
+      "summary": "Nov 30: Agentforce 32.8M conversations & actions through Sunday plus 3.03M by 8 AM PT Monday; Fin 8.3M conversations, 1.8M resolutions; $4.7B Commerce Cloud GMV and 42.9B Marketing Cloud messages week to date. Company-reported.",
+      "source_type": "social"
+    },
     {
       "date": "2026-11-30",
       "title": "Salesforce plugin for AWS Quick (beta), AWS agents in Slack, $8B AWS Marketplace sales",

@@ -1,7 +1,67 @@
 {
-  "as_of": "2026-11-30T08:45:10.945818-08:00",
+  "as_of": "2026-12-01T08:44:22.142447-08:00",
   "days": 14,
   "items": [
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce News & Insights",
+        "handle": "@SalesforceNews",
+        "url": "https://x.com/SalesforceNews"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-01T06:05:59-08:00",
+      "category": "launch",
+      "summary": "Salesforce announced three generally available fundraising agents for nonprofits: Donor Engagement, Donor Support, and Applicant and Grantee Support.",
+      "url": "https://x.com/SalesforceNews/status/2127766161693487299"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce News & Insights",
+        "handle": "@SalesforceNews",
+        "url": "https://x.com/SalesforceNews"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-01T05:11:46-08:00",
+      "category": "launch",
+      "summary": "Salesforce launched Missionforce Foundry, a sovereign platform for government and regulated organizations to train their own models and build agents inside their own security boundary.",
+      "url": "https://x.com/SalesforceNews/status/2127752517463249073"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Marc Benioff",
+        "handle": "@Benioff",
+        "url": "https://x.com/Benioff"
+      },
+      "kind": "founder",
+      "source": "X",
+      "ts": "2026-11-30T11:01:10-08:00",
+      "category": "take",
+      "summary": "Marc Benioff said Agentforce and Fin passed 40M Cyber Week conversations, with Agentforce at 32.8M conversations and actions through Sunday and $4.7B Commerce Cloud GMV week to date.",
+      "url": "https://x.com/Benioff/status/2127478057321848859"
+    },
+    {
+      "company": "Clay",
+      "slug": "clay",
+      "author": {
+        "name": "Clay",
+        "handle": "linkedin.com/company/grow-with-clay",
+        "url": "https://www.linkedin.com/company/grow-with-clay/"
+      },
+      "kind": "company",
+      "source": "LinkedIn",
+      "ts": "2026-11-30T10:15:00-08:00",
+      "category": "launch",
+      "summary": "Clay launched Classify, a table and workflow node that labels each row (ICP fit, persona, lead score) using no data or action credits; free in alpha through Jan 31 with usage limits.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533232130206924800/"
+    },
     {
       "company": "Salesforce",
       "slug": "salesforce",
