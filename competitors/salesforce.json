@@ -2,9 +2,16 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-11-30",
+      "title": "Field Service Headless Toolkit (beta): setup in a conversation via Headless360 MCP",
+      "url": "https://www.salesforce.com/blog/field-service-headless-setup/",
+      "summary": "Nov 30 blog: admins describe their business and an agent proposes a Field Service configuration, creating nothing until approved; 13 pre-built skills across Foundations, Work Management, Dispatch and Mobile exposed through the Headless360 (H360) MCP Server.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-01",
       "title": "Missionforce Foundry: sovereign model and agent platform for government and regulated industries",

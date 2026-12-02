@@ -2,9 +2,16 @@
   "name": "Nooks",
   "slug": "nooks",
   "website": "https://www.nooks.ai/",
-  "as_of": "2026-11-25",
+  "as_of": "2026-12-02",
   "positioning": "Revenue Agent Platform / revenue infrastructure for reps and agents: AI prospecting, dialing, sequencing, deal follow-up, coaching, with Nooks Labs research on long-horizon agents. Self-label: Revenue Agent Platform; execution layer for humans + AI agents.",
   "recent": [
+    {
+      "date": "2026-12-02",
+      "title": "Conversation Intelligence and Cowork GA",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533925893409247233/",
+      "summary": "Dec 2: built-in call recording and scoring; data works in Claude, ChatGPT or any AI tool via API and MCP with no credits or extra fees, and call history can be imported. Cowork: desktop companion with no meeting bot, live coaching and a technical copilot. Deal Agents draft follow-ups, update MEDDPICC and enrich the CRM after calls. Included with every Deal Agents seat (nooks.ai/conversation-intelligence).",
+      "source_type": "social"
+    },
     {
       "date": "2026-11-24",
       "title": "Org Charts and Warm Intros (Deal Intelligence)",

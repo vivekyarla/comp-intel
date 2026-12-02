@@ -2,9 +2,16 @@
   "name": "Clay",
   "slug": "clay",
   "website": "https://www.clay.com/",
-  "as_of": "2026-12-01",
+  "as_of": "2026-12-02",
   "positioning": "GTM infrastructure for growth: data marketplace + Audiences data layer, Claygents/Account Agents, Workflows orchestration, and execution (sequencer/ads). Positions as AI growth engine / self-learning revenue engine for GTM engineers \u2014 not classic AI SDR or AI CRM.",
   "recent": [
+    {
+      "date": "2026-12-02",
+      "title": "Clay Workflows generally available",
+      "url": "https://www.clay.com/blog/workflows-generally-available",
+      "summary": "Dec 2: search triggers (up to 5M people/companies), Google Maps and other sources, waterfall enrichment, functions, Conditional/Classify/Merge nodes, bulk run controls, custom table view, failure alerts by email/Slack (Enterprise), per-workflow credit limits and budgets, edit permissions, draft-and-publish with version history. Available on Enterprise, Growth, Launch, Free (100 runs per workflow) and Trial; legacy Pro/Explorer/Starter full access through end of 2026. No added cost beyond credits.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-11-30",
       "title": "Agent Spend Controls, Workflow Functions, Add person to sequence GA",

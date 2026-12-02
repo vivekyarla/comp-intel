@@ -1,7 +1,22 @@
 {
-  "as_of": "2026-12-01T08:44:22.142447-08:00",
+  "as_of": "2026-12-02T08:43:38.950624-08:00",
   "days": 14,
   "items": [
+    {
+      "company": "Nooks",
+      "slug": "nooks",
+      "author": {
+        "name": "Nooks",
+        "handle": "linkedin.com/company/nooksapp",
+        "url": "https://www.linkedin.com/company/nooksapp/"
+      },
+      "kind": "company",
+      "source": "LinkedIn",
+      "ts": "2026-12-02T08:11:46-08:00",
+      "category": "launch",
+      "summary": "Nooks launched Conversation Intelligence and Cowork, both generally available: call data usable in Claude, ChatGPT or any AI tool via API and MCP with no credits or extra fees, plus a desktop companion that coaches live with no meeting bot.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533925893409247233/"
+    },
     {
       "company": "Salesforce",
       "slug": "salesforce",
@@ -273,54 +288,6 @@
       },
       "also": {
         "LinkedIn": "https://www.linkedin.com/feed/update/urn:li:activity:7528868262139420672/"
-      }
-    },
-    {
-      "company": "Clay",
-      "slug": "clay",
-      "author": {
-        "name": "Clay",
-        "handle": "@clay",
-        "url": "https://x.com/clay"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-11-17T14:46:36-08:00",
-      "category": "launch",
-      "summary": "Clay relaunched its official MCP connection with ChatGPT so users can build end-to-end workflows in chat, at parity with the Clay CLI.",
-      "url": "https://x.com/clay/status/2122823748415815925",
-      "engagement": {
-        "likes": 52,
-        "reposts": 7,
-        "replies": 8,
-        "views": 4368
-      },
-      "also": {
-        "Clay": "https://community.clay.com/x/announcements/msg_YMjKBaHsbIDj/weve-relaunched-our-official-mcp-connection-with-c"
-      }
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Salesforce",
-        "handle": "@salesforce",
-        "url": "https://x.com/salesforce"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-11-17T13:07:43-08:00",
-      "category": "launch",
-      "summary": "Salesforce introduced Copilotforce, bringing Salesforce customer context and sales workflows to Microsoft Copilot and Teams, plus Fabric integration.",
-      "url": "https://x.com/salesforce/status/2122798862641291665",
-      "engagement": {
-        "likes": 168,
-        "reposts": 29,
-        "replies": 12,
-        "views": 17461
-      },
-      "also": {
-        "Salesforce": "https://www.salesforce.com/news/stories/copilotforce-announcement/"
       }
     }
   ]
