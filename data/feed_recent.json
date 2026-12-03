@@ -1,7 +1,112 @@
 {
-  "as_of": "2026-12-02T08:43:38.950624-08:00",
+  "as_of": "2026-12-03T08:42:42.866695-08:00",
   "days": 14,
   "items": [
+    {
+      "company": "Gong",
+      "slug": "gong",
+      "author": {
+        "name": "Gong",
+        "handle": "linkedin.com/company/gong-io",
+        "url": "https://www.linkedin.com/company/gong-io/"
+      },
+      "kind": "company",
+      "source": "LinkedIn",
+      "ts": "2026-12-03T08:01:22-08:00",
+      "category": "launch",
+      "summary": "Gong Assistant and Custom Agents can now take action in Vidyard, Canva, trumpet, Accord and quoting and contract tools without leaving Gong.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534285663702257664/"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce News & Insights",
+        "handle": "@SalesforceNews",
+        "url": "https://x.com/SalesforceNews"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-03T05:06:34-08:00",
+      "category": "launch",
+      "summary": "Salesforce introduced Agent Identity, which gives each AI agent its own identity with scoped access to what it can do for an employee, and Agent Memory, a shared memory agents build on over time.",
+      "url": "https://x.com/SalesforceNews/status/2128475984785535263"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce News & Insights",
+        "handle": "@SalesforceNews",
+        "url": "https://x.com/SalesforceNews"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-02T14:03:05-08:00",
+      "category": "pricing",
+      "summary": "Salesforce said all users on Starter, Pro Suite, Enterprise, Unlimited, Core, Advanced and Max editions can connect their accounts to personal agents at no additional charge.",
+      "url": "https://x.com/SalesforceNews/status/2128248615030210707"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Marc Benioff",
+        "handle": "@Benioff",
+        "url": "https://x.com/Benioff"
+      },
+      "kind": "founder",
+      "source": "X",
+      "ts": "2026-12-02T13:47:21-08:00",
+      "category": "partnership",
+      "summary": "Marc Benioff announced ChatGPTforce, an expanded OpenAI partnership that lets ChatGPT users get deal updates and delegate follow-ups running on Salesforce and Slack.",
+      "url": "https://x.com/Benioff/status/2128244657721331746"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Marc Benioff",
+        "handle": "@Benioff",
+        "url": "https://x.com/Benioff"
+      },
+      "kind": "founder",
+      "source": "X",
+      "ts": "2026-12-02T13:40:07-08:00",
+      "category": "funding",
+      "summary": "Marc Benioff posted Q3 FY27 results: $11.6B revenue (+13%), $33.6B cRPO, 7.2B Agentic Work Units in Q3, MCP calls up 6x and Slackbot above 2M monthly users.",
+      "url": "https://x.com/Benioff/status/2128242835799568512"
+    },
+    {
+      "company": "Monaco",
+      "slug": "monaco",
+      "author": {
+        "name": "Sam Blond",
+        "handle": "@samdblond",
+        "url": "https://x.com/samdblond"
+      },
+      "kind": "founder",
+      "source": "X",
+      "ts": "2026-12-02T12:40:31-08:00",
+      "category": "take",
+      "summary": "Monaco CEO Sam Blond cited \"2 SDRs. 250 AI agents. 500 outbound opportunities in a month\" in a Topline podcast appearance on the future of GTM.",
+      "url": "https://x.com/samdblond/status/2128227837354377645"
+    },
+    {
+      "company": "Clay",
+      "slug": "clay",
+      "author": {
+        "name": "Clay",
+        "handle": "@clay",
+        "url": "https://x.com/clay"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-02T09:00:14-08:00",
+      "category": "launch",
+      "summary": "Clay announced Workflows is generally available.",
+      "url": "https://x.com/clay/status/2128172401141674166"
+    },
     {
       "company": "Nooks",
       "slug": "nooks",
@@ -243,51 +348,6 @@
       "engagement": {},
       "also": {
         "Clay": "https://www.clay.com/blog/clay-global-agent-beta"
-      }
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Marc Benioff",
-        "handle": "@Benioff",
-        "url": "https://x.com/Benioff"
-      },
-      "kind": "founder",
-      "source": "X",
-      "ts": "2026-11-18T18:57:51-08:00",
-      "category": "take",
-      "summary": "Benioff said 226K custom agents have been deployed to Slack from agent builder platforms, which he called trusted agent infrastructure.",
-      "url": "https://x.com/Benioff/status/2123249365875904551",
-      "engagement": {
-        "likes": 513,
-        "reposts": 44,
-        "replies": 40,
-        "views": 77018
-      }
-    },
-    {
-      "company": "Monaco",
-      "slug": "monaco",
-      "author": {
-        "name": "Sam Blond",
-        "handle": "@samdblond",
-        "url": "https://x.com/samdblond"
-      },
-      "kind": "founder",
-      "source": "X",
-      "ts": "2026-11-18T09:07:39-08:00",
-      "category": "pricing",
-      "summary": "Monaco will give 10 shares of ANT from its IPO allocation to each customer who signs up in November.",
-      "url": "https://x.com/samdblond/status/2123100838256378243",
-      "engagement": {
-        "likes": 841,
-        "reposts": 22,
-        "replies": 129,
-        "views": 443637
-      },
-      "also": {
-        "LinkedIn": "https://www.linkedin.com/feed/update/urn:li:activity:7528868262139420672/"
       }
     }
   ]

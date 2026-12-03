@@ -2,9 +2,23 @@
   "name": "Gong",
   "slug": "gong",
   "website": "https://www.gong.io/",
-  "as_of": "2026-11-25",
+  "as_of": "2026-12-03",
   "positioning": "Gong markets itself as a Revenue AI Operating System (Revenue AI OS): conversation/interaction data via the Gong Revenue Graph, applications (Engage, Forecast, Enable, Agents), and an agentic execution layer (Gong Revenue Harness) for governed custom agents. Self-label is Revenue AI / Revenue AI OS, not AI SDR or AI CRM.",
   "recent": [
+    {
+      "date": "2026-12-03",
+      "title": "Vendavo Quoting integration with Gong",
+      "url": "https://www.prnewswire.com/news-releases/vendavo-extends-quoting-with-gong-integration-introduces-the-ai-rebates-assistant-and-advances-ai-in-analytics-price-optimization--channel-data-management-302955729.html",
+      "summary": "Dec 3: reps generate a Vendavo quote from a Gong call transcript; products, quantities and terms carry over with Vendavo pricing guardrails and approvals.",
+      "source_type": "press"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Gong agents take action in other tools via MCP",
+      "url": "https://www.gong.io/blog/gong-collective-integrations-dec-2026",
+      "summary": "Dec 2: Gong's MCP client lets Gong Assistant and Custom Agents create Vidyard videos, Canva decks, Accord/trumpet deal rooms and mutual action plans, DealHub quotes, and DocuSign/PandaDoc contracts from call context; act with the user's permissions, every action logged; guardrails via Gong Revenue Harness skills. Gong Collective 450+ integrations.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-11-24",
       "title": "Gong available in Korean",

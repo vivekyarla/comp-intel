@@ -2,9 +2,37 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-03",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-03",
+      "title": "Agent Identity and Agent Memory",
+      "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+      "summary": "Dec 3 (World Tour NYC): Agent Identity + Scoped Access gives each agent its own identity, never exceeding the represented user's permissions (GA Dec 8 via Headless Toolkit; org-level agents early 2027). Agent Memory on Data 360 adds a knowledge graph and shared governed memory usable by Agentforce, custom agents and Claude/ChatGPT/Copilot/Gemini via API, SDK, MCP (GA now); Context Assembly; internal benchmark +32% task success, 22% cost savings; 100+ early adopters.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Q3 FY27 results: revenue $11.63B (+13%), weak Q4 guide, no Agentforce ARR",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+      "summary": "Revenue $11.63B (+13%, incl. $470M Informatica) vs $11.47B LSEG; non-GAAP EPS $4.14; cRPO $33.6B (+14%); FCF $1.47B (-33%). Q4 guide $12.14B-$12.29B (8-10%) and ~9% cRPO, below estimates; FY27 raised to $46.25B-$46.40B. Shares down >10% premarket Dec 3 (CNBC). No Agentforce ARR disclosed; 7.2B AWUs in Q3 (now incl. Fin and Qualified); MCP calls >6x Q/Q; Slackbot 2M+ MAU; premium license mix ~6%. Monetization webinar Dec 7.",
+      "source_type": "ir"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "ChatGPTforce: Salesforce and OpenAI expand partnership",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+      "summary": "Enhanced Salesforce in ChatGPT plugin (beta): voice, Sales/Revenue/Marketing Cloud skills (pipeline risk, follow-ups, quotes routed for approval, campaigns) over the new Salesforce MCP server; OpenAI dots work deals in ChatGPT and Slack; Tableau plugin; MuleSoft MCP Bridge; Data 360 conversions to ChatGPT ads; GPT-Live in Slack Voice, Fin Voice and Piper. Requires ChatGPT Business/Enterprise. Salesforce adopts ChatGPT Enterprise and Codex.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Pricing for outside agents: personal agents included, enterprise agents metered",
+      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "summary": "Included agent actions per user/month (pooled): Starter/Pro Suite 200, Enterprise/Unlimited 500, Core/Advanced 5,000, Max/Agentforce 1 12,500; overage via Flex Credits. Enterprise agents: $0.01 standard / $0.10 advanced action (Flow/Apex triggers count as advanced). Discover/Describe free. Mandatory agent registration; disguising agents as integrations barred. Personal agents + registration GA Dec 8 (register by Mar 8, 2027); Salesforce in Claude GA Dec 14; Premium Agentic Security Jan 21; enterprise/partner agents Feb. Metering only after 30 days' notice.",
+      "source_type": "newsroom"
+    },
     {
       "date": "2026-11-30",
       "title": "Field Service Headless Toolkit (beta): setup in a conversation via Headless360 MCP",
