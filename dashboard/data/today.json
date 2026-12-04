@@ -1,38 +1,37 @@
 {
-  "as_of": "2026-12-03 morning ~9:00 AM PT",
-  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Wed Dec 2 – Thu Dec 3 morning PT (items already on the Dec 2 brief not re-led)",
+  "as_of": "2026-12-04 morning ~8:45 AM PT",
+  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Thu Dec 3 – Fri Dec 4 morning PT (items already on the Dec 3 brief not re-led)",
   "meaningful_signal": true,
   "market_briefing": {
-    "lede": "Salesforce put a price on outside agents working in its CRM: personal agents in Claude, ChatGPT or Copilot run on an allowance included with each seat, agents acting for the whole company will be billed per action, and every agent must register its own identity. Gong's agents, meanwhile, can now act directly in quoting, contract and deal-room tools over MCP.",
+    "lede": "Salesforce is opening its CRM to AI-native builders: Lovable, Replit, Vercel, Gamma and Legora can now build on its MCP server and Headless Toolkit, with the same per-action pricing and agent registration that apply to Claude and ChatGPT. Anthropic and Microsoft shipped governance and write-action controls for agents the same day.",
     "bullets": [
       {
-        "text": "Dec 2: Salesforce includes 200 agent actions per user per month on Starter and Pro Suite, 500 on Enterprise and Unlimited, 5,000 on Core and Advanced and 12,500 on Max, pooled across users. Enterprise agents will cost $0.01 per standard action and $0.10 per advanced action (anything that fires a Flow or Apex); Discover and Describe calls are free. Personal agents and registration go GA Dec 8, and metering starts only after 30 days' written notice.",
+        "text": "Dec 3: Salesforce's AIforce expansion lets partner apps read and write CRM data under existing permissions. The Salesforce MCP Server is due GA in December, agent registration and identity (basic observability) go GA to all editions at no extra cost Dec 8, and enterprise and partner agents are targeted for February 2027.",
         "cites": [
           {
             "label": "Salesforce",
-            "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
-          }
-        ]
-      },
-      {
-        "text": "Dec 3: Salesforce Agent Identity gives each agent its own login and scoped access (GA Dec 8); Agent Memory, GA now, is a shared, permissioned memory on Data 360 that Claude, ChatGPT, Copilot and Gemini can use via API, SDK or MCP. Salesforce reports a 32% gain in task success in internal benchmarks.",
-        "cites": [
-          {
-            "label": "Salesforce",
-            "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
-          }
-        ]
-      },
-      {
-        "text": "Dec 2: Gong Assistant and Custom Agents can now draft quotes in DealHub, contracts in DocuSign or PandaDoc, deal rooms in Accord or trumpet, decks in Canva and videos in Vidyard from what was said on calls, acting with the user's permissions and logging every action. On Dec 3 Vendavo added quoting from Gong call transcripts.",
-        "cites": [
-          {
-            "label": "Gong",
-            "url": "https://www.gong.io/blog/gong-collective-integrations-dec-2026"
+            "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/"
           },
           {
-            "label": "Vendavo (PR Newswire)",
-            "url": "https://www.prnewswire.com/news-releases/vendavo-extends-quoting-with-gong-integration-introduces-the-ai-rebates-assistant-and-advances-ai-in-analytics-price-optimization--channel-data-management-302955729.html"
+            "label": "Salesforce blog",
+            "url": "https://www.salesforce.com/blog/headless-toolkit-and-agentexchange-deliver-trusted-actions/"
+          }
+        ]
+      },
+      {
+        "text": "Dec 3: Anthropic released a beta Terraform provider that manages Claude agents, environments, vaults and skills as versioned code, with deletion protection on by default. Microsoft 365 Copilot added create, update and delete actions through federated connectors, with explicit user confirmation and admin controls.",
+        "cites": [
+          {
+            "label": "Anthropic",
+            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+          },
+          {
+            "label": "GEroundtable",
+            "url": "https://geroundtable.com/anthropic-terraform-provider-claude-platform/"
+          },
+          {
+            "label": "UpdateAlert",
+            "url": "https://updatealert.io/updates/microsoft/365-copilot/2026-12-03/microsoft-365-copilot-expands-agent-workflows"
           }
         ]
       }
@@ -40,263 +39,194 @@
   },
   "biggest_ai_news": [
     {
-      "title": "Claude runs inside customers' own data centers via AWS AI Factories",
-      "body": "Dec 2: first on-premises Claude, served through Bedrock APIs on AWS-run hardware in the customer's facility, with Nitro v7 blocking AWS and Anthropic from seeing prompts and outputs; Akbank, Forlex and Petrobras named as early users.",
+      "title": "Anthropic ships a Terraform provider for Claude agents",
+      "body": "Dec 3 beta: manages workspaces, service accounts, agents, environments, vaults and skills as code, with each change published as a new pinned agent version.",
       "new": true,
       "cites": [
         {
-          "label": "Amazon",
-          "url": "https://www.aboutamazon.com/news/aws/aws-anthropic-claude-on-premises-managed-agents"
+          "label": "Anthropic release notes",
+          "url": "https://platform.claude.com/docs/en/release-notes/overview"
         },
         {
-          "label": "Anthropic",
-          "url": "https://claude.com/resources/articles/run-claude-on-premises-via-AWS-AI-factories"
+          "label": "GEroundtable",
+          "url": "https://geroundtable.com/anthropic-terraform-provider-claude-platform/"
         }
       ]
     },
     {
-      "title": "Google ships Gemini 4 Live and Gemini 4 Live Translate",
-      "body": "Dec 2: real-time voice models with time to first audio down to 0.39 seconds and 79.6% on Tau Voice v2 (from 65.1%); in AI Studio and the Gemini Live API now, Gemini for business via API coming soon.",
+      "title": "Microsoft 365 Copilot adds connector write actions and Sales agent opportunity research",
+      "body": "Dec 3: federated connectors can create, update and delete third-party content after user confirmation; Sales agent gains conversational opportunity research.",
       "new": true,
       "cites": [
         {
-          "label": "Google DeepMind",
-          "url": "https://deepmind.google/blog/introducing-gemini-4-live-and-gemini-4-live-translate/"
+          "label": "UpdateAlert",
+          "url": "https://updatealert.io/updates/microsoft/365-copilot/2026-12-03/microsoft-365-copilot-expands-agent-workflows"
         }
       ]
     },
     {
-      "title": "OpenAI keeps its models in SpaceX's Grok Build (formerly Cursor)",
-      "body": "Dec 2: OpenAI dropped its planned cutoff after a new agreement with SpaceX that also widens access to its Astra models and adds limits on how outputs can be used.",
+      "title": "Gemini API lets agents change rules and tools mid-conversation",
+      "body": "Dec 3 preview: a system_input step updates instructions or tools without breaking the prompt cache, at standard input-token rates.",
       "new": true,
       "cites": [
         {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/"
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI signs a California statewide ChatGPT Enterprise deal",
+      "body": "Dec 4: eligible state and local agencies get ChatGPT Enterprise with no per-user platform fee and 50% off usage.",
+      "new": true,
+      "cites": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/expanding-ai-access-california-government"
         }
       ]
     }
   ],
   "what_changed": [
     {
-      "title": "Salesforce Q3 FY27: revenue beat, weak Q4 guide, no Agentforce ARR",
-      "body": "Dec 2 after the close: revenue $11.63B, up 13% (LSEG consensus $11.47B), with $470M from Informatica; cRPO $33.6B, up 14%; free cash flow $1.47B, down 33%. Q4 guide of $12.14B–$12.29B (8–10%) and about 9% cRPO growth came in below estimates; shares were down more than 10% premarket Dec 3. The release gave no Agentforce ARR; it cited 7.2B Agentic Work Units in Q3 (now counting Fin and Qualified), MCP calls up more than 6x quarter over quarter, and Slackbot above 2M monthly users.",
+      "title": "Salesforce opens its AIforce Ecosystem to AI-native builders",
+      "body": "Dec 3: Legora (contract review and opportunity updates), Lovable (apps on live pipeline data), Gamma (decks from CRM data), Replit and Vercel join, with Atlassian, Factory, Granola, Meta, Rippling and others building on the Headless Toolkit. The Dec 2 per-action pricing model extends to partner-built experiences and partner MCP servers. MCP Server GA is expected in December; premium governance and observability follow Jan 21, 2027; enterprise and partner agents are targeted for February 2027.",
       "new": true,
       "cites": [
         {
           "label": "Salesforce",
+          "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/"
+        },
+        {
+          "label": "Salesforce blog",
+          "url": "https://www.salesforce.com/blog/headless-toolkit-and-agentexchange-deliver-trusted-actions/"
+        }
+      ]
+    },
+    {
+      "title": "Salesforce stock: -4.9% Dec 3 close, partial rebound Dec 4",
+      "body": "Shares closed Dec 3 at $182.88, down 4.9% after being down more than 10% premarket, and were up 2.8% to $187.99 Friday morning. Management tied slower cRPO growth to the Informatica comparison, early renewals and more consumption-based products; Agentforce ARR was not disclosed. Several brokers cut price targets but kept buy ratings.",
+      "new": true,
+      "cites": [
+        {
+          "label": "The Next Web",
+          "url": "https://thenextweb.com/news/salesforce-forecast-misses-agentforce-arr-shares"
+        },
+        {
+          "label": "StreetInsider",
+          "url": "https://www.streetinsider.com/Investing/Salesforce+stock+rebounds+after+post-earnings+selloff/27438008.html"
+        },
+        {
+          "label": "Salesforce IR",
           "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
-        },
-        {
-          "label": "CNBC",
-          "url": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html"
-        },
-        {
-          "label": "Let's Data Science",
-          "url": "https://letsdatascience.com/news/salesforce-drops-agentforce-arr-from-q3-results-reports-72b-bf781284"
         }
       ]
     },
     {
-      "title": "Salesforce and OpenAI launch ChatGPTforce",
-      "body": "Dec 2: enhanced Salesforce in ChatGPT plugin (beta) adds voice and Sales, Revenue and Marketing Cloud skills (pipeline risk review, follow-up drafts, quotes routed for approval, campaigns), connected through Salesforce's new MCP server; OpenAI's dots agents can keep working on deals in ChatGPT and Slack. Requires ChatGPT Business or Enterprise; write actions are set by workspace admins and users approve record updates. Salesforce will also roll out ChatGPT Enterprise and Codex internally.",
+      "title": "Salesforce releases SOV-Omni-1-Mini, an open-weight voice agent model",
+      "body": "Dec 3: Apache 2.0 speech-to-action and speech-to-speech model from its Missionforce Sovereign AI team that can update a CRM record by voice; #1 open-weight on τ-Voice 2.0, Audio MultiChallenge and VoiceBench per the release.",
       "new": true,
       "cites": [
         {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
-        },
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/expanding-our-salesforce-partnership/"
-        }
-      ]
-    },
-    {
-      "title": "Salesforce publishes pricing for outside agents",
-      "body": "Dec 2: personal agents (acting as one user) use a pooled monthly allowance included with Starter through Max editions (200 to 12,500 actions per user); enterprise agents will be metered at $0.01 or $0.10 per action in Flex Credits. Every agent must register and identify itself; presenting an agent as an ordinary integration is barred by the terms. Personal agents GA Dec 8 (register existing ones by Mar 8, 2027); Salesforce in Claude GA targeted Dec 14; enterprise and partner agents in February.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
-        }
-      ]
-    },
-    {
-      "title": "Salesforce adds Agent Identity and Agent Memory",
-      "body": "Dec 3: separate agent identities with scoped access that never exceed the represented user's permissions (GA Dec 8; org-level agents early 2027), and a shared, governed memory and knowledge graph on Data 360 with zero-copy links to Snowflake, Databricks, AWS and Microsoft (GA now). More than 100 early-adopter customers.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
-        }
-      ]
-    },
-    {
-      "title": "Gong agents now act in other tools over MCP",
-      "body": "Dec 2: Gong's MCP client lets Gong Assistant and Custom Agents create follow-up videos (Vidyard), decks (Canva), deal rooms and mutual action plans (Accord, trumpet), quotes (DealHub) and contracts (DocuSign, PandaDoc) from call context, with the user's permissions and a log of each action; Gong Collective now lists 450+ integrations. Dec 3: Vendavo shipped a native quoting integration with Gong.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Gong",
-          "url": "https://www.gong.io/blog/gong-collective-integrations-dec-2026"
-        },
-        {
-          "label": "Vendavo (PR Newswire)",
-          "url": "https://www.prnewswire.com/news-releases/vendavo-extends-quoting-with-gong-integration-introduces-the-ai-rebates-assistant-and-advances-ai-in-analytics-price-optimization--channel-data-management-302955729.html"
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
         }
       ]
     }
   ],
-  "quiet_note": "No launch, funding, M&A or pricing change from Clay, Nooks, Outreach, Salesloft or Monaco dated Dec 2 – Dec 3 beyond the Clay Workflows, Nooks Conversation Intelligence and Salesloft release notes already on the Dec 2 brief.",
+  "quiet_note": "No launch, funding, M&A or pricing change from Gong, Clay, Nooks, Outreach, Salesloft or Monaco dated Dec 3 – Dec 4 beyond items already on the Dec 2–3 briefs (Gong MCP actions and Vendavo, Clay Workflows GA).",
   "market_direction": [
     {
-      "kind": "new",
-      "label": "New (per-action pricing for agents in the CRM)",
-      "text": "Salesforce meters company-wide agents at $0.01–$0.10 per action while bundling personal-agent use into seats (Dec 2)."
+      "kind": "up",
+      "label": "Accelerating (CRM as infrastructure for outside AI apps)",
+      "text": "Salesforce exposes its MCP server, metadata grounding and agent identity to Lovable, Replit, Vercel, Gamma and Legora (Dec 3)."
     },
     {
       "kind": "up",
-      "label": "Accelerating (CRM work inside ChatGPT)",
-      "text": "ChatGPTforce adds voice and sales, quoting and campaign skills (Dec 2); Salesforce MCP calls grew more than 6x quarter over quarter."
+      "label": "Accelerating (agents managed as code)",
+      "text": "Anthropic's Terraform provider versions agents, vaults and skills (Dec 3); AWS Greenlight and Bedrock Gateway (Dec 1) point the same way."
     },
     {
       "kind": "up",
-      "label": "Accelerating (mandatory agent identity)",
-      "text": "Salesforce requires every agent to register and gives each its own identity and scoped access (Dec 2–3)."
+      "label": "Accelerating (agent write access with confirmation)",
+      "text": "Microsoft 365 Copilot connectors can create, update and delete third-party data after user confirmation (Dec 3)."
     },
     {
-      "kind": "up",
-      "label": "Accelerating (call data driving actions in other tools)",
-      "text": "Gong agents create quotes, contracts and deal rooms in partner tools over MCP (Dec 2)."
-    },
-    {
-      "kind": "down",
-      "label": "Decelerating (Salesforce growth outlook)",
-      "text": "Q4 revenue guide of 8–10% and about 9% cRPO growth, both below estimates; Agentforce ARR not disclosed (Dec 2)."
+      "kind": "flat",
+      "label": "Holding (Salesforce investor sentiment)",
+      "text": "Shares fell 4.9% Dec 3 and rebounded 2.8% Dec 4 morning; no Agentforce ARR was given."
     }
   ],
   "language_pulse": [
     {
-      "term": "Personal agents vs enterprise agents",
-      "gloss": "Salesforce's split between agents acting as one signed-in user (included with seats) and agents acting for the whole organization (metered per action) (Dec 2)."
+      "term": "AIforce",
+      "gloss": "Salesforce's name for its ecosystem of AI apps (Claude, ChatGPT, Copilot and now Lovable, Replit, Vercel, Gamma, Legora) that run on Salesforce data and actions (Dec 3)."
     },
     {
-      "term": "Agent action",
-      "gloss": "Salesforce's billing unit: a read, write, Flow or Apex run an agent performs in the org; Discover and Describe lookups are free and failed calls are not counted (Dec 2)."
+      "term": "Headless Toolkit",
+      "gloss": "Salesforce's bundle for partners: MCP Server, metadata grounding, UI semantics, Headless Experience Layer and agent registration and identity (Dec 3)."
     },
     {
-      "term": "Gong Revenue Harness",
-      "gloss": "Gong's name for the guardrails and skills that decide when and how its agents use connected tools (Dec 2)."
+      "term": "Agents as code",
+      "gloss": "Anthropic's framing for defining agents, environments and skills in Terraform so each change is versioned and reviewable (Dec 3)."
     }
   ],
   "competitive_moves": [
     {
       "company": "Salesforce",
       "slug": "salesforce",
-      "text": "Q3 FY27 beat with a weak Q4 guide and no Agentforce ARR; ChatGPTforce with OpenAI; per-action pricing for outside agents with mandatory registration; Agent Identity and Agent Memory (Dec 2–3).",
+      "text": "AIforce Ecosystem expands to Legora, Lovable, Gamma, Replit and Vercel on the Headless Toolkit; SOV-Omni-1-Mini open-weight voice model; shares -4.9% Dec 3, +2.8% Dec 4 morning (Dec 3–4).",
       "cites": [
         {
           "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+          "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/"
         },
         {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/"
+          "label": "Hugging Face",
+          "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
         },
         {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
-        },
-        {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
-        }
-      ]
-    },
-    {
-      "company": "Gong",
-      "slug": "gong",
-      "text": "Gong Assistant and Custom Agents act in DealHub, DocuSign, PandaDoc, Accord, trumpet, Canva and Vidyard via MCP; Vendavo quoting integration (Dec 2–3).",
-      "cites": [
-        {
-          "label": "Gong",
-          "url": "https://www.gong.io/blog/gong-collective-integrations-dec-2026"
-        },
-        {
-          "label": "Vendavo (PR Newswire)",
-          "url": "https://www.prnewswire.com/news-releases/vendavo-extends-quoting-with-gong-integration-introduces-the-ai-rebates-assistant-and-advances-ai-in-analytics-price-optimization--channel-data-management-302955729.html"
+          "label": "StreetInsider",
+          "url": "https://www.streetinsider.com/Investing/Salesforce+stock+rebounds+after+post-earnings+selloff/27438008.html"
         }
       ]
     }
   ],
   "watch": [
     {
-      "title": "Dec 7–8: Salesforce monetization webinar and agent registration GA",
-      "body": "Salesforce holds a Q3 Monetization & Customer Success webinar Mon Dec 7 at 11:30 AM PT; on Dec 8 personal agents, agent registration and Agent Identity go GA, the same day Salesloft's December release ships. Watch whether Salesforce gives an Agentforce revenue figure and how third-party sales tools that reach Salesforce through APIs handle registration.",
+      "title": "Dec 7–8: Salesforce webinar, agent registration GA, and the MCP Server",
+      "body": "Salesforce holds its Q3 Monetization & Customer Success webinar Mon Dec 7 at 11:30 AM PT. On Dec 8 agent registration and identity go GA to all editions and Salesloft's December release ships; the Salesforce MCP Server is due GA later in December. Watch whether Salesforce gives an Agentforce revenue figure and whether Gong, Outreach, Clay or Nooks announce registered-agent integrations.",
       "cites": [
         {
           "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+          "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/"
         },
         {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+          "label": "Salesforce IR",
+          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
         }
       ]
     }
   ],
   "interpretation": {
-    "fact": "Dec 2 Salesforce reported Q3 FY27 (revenue $11.63B, up 13%; Q4 guide below estimates; no Agentforce ARR), launched ChatGPTforce with OpenAI and published per-action pricing for outside agents with mandatory registration; Gong let its agents act in quoting, contract and deal-room tools over MCP; Anthropic and AWS brought Claude on-premises; Google released Gemini 4 Live; OpenAI kept its models in Grok Build. Dec 3 Salesforce introduced Agent Identity and Agent Memory and Vendavo added Gong quoting. Clay, Nooks, Outreach, Salesloft and Monaco announced nothing new beyond the Dec 2 brief.",
-    "interpretation": "Salesforce is making agent access a metered product: including seat-holders' personal agents while charging per action for company-wide agents and requiring every agent to register suggests outside sales agents that write to Salesforce at volume will face a per-action cost and an identity check, starting with those acting for the whole company."
+    "fact": "Dec 3 Salesforce expanded AIforce to Legora, Lovable, Gamma, Replit and Vercel, released the open-weight SOV-Omni-1-Mini voice model, and closed down 4.9% after being down over 10% premarket (up 2.8% Dec 4 morning). Anthropic released a Terraform provider for Claude agents, Microsoft 365 Copilot added connector write actions, Google added mid-conversation instructions to the Gemini API, and OpenAI signed a California ChatGPT Enterprise deal (Dec 4). Gong, Clay, Nooks, Outreach, Salesloft and Monaco announced nothing new beyond the Dec 2–3 briefs.",
+    "interpretation": "Salesforce is trying to become the system every AI app builds on rather than only a place agents visit, and it extends its metering and registration to those partners. That suggests tools reaching Salesforce data through partner MCP servers will face the same registration and per-action costs as first-party agents."
   },
   "feed": [
     {
-      "company": "Gong",
-      "slug": "gong",
-      "author": {
-        "name": "Gong",
-        "handle": "linkedin.com/company/gong-io",
-        "url": "https://www.linkedin.com/company/gong-io/"
-      },
-      "kind": "company",
-      "source": "LinkedIn",
-      "ts": "2026-12-03T08:01:22-08:00",
-      "category": "launch",
-      "summary": "Gong Assistant and Custom Agents can now take action in Vidyard, Canva, trumpet, Accord and quoting and contract tools without leaving Gong.",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534285663702257664/"
-    },
-    {
       "company": "Salesforce",
       "slug": "salesforce",
       "author": {
-        "name": "Salesforce News & Insights",
-        "handle": "@SalesforceNews",
-        "url": "https://x.com/SalesforceNews"
+        "name": "Marc Benioff",
+        "handle": "@Benioff",
+        "url": "https://x.com/Benioff"
       },
-      "kind": "company",
+      "kind": "founder",
       "source": "X",
-      "ts": "2026-12-03T05:06:34-08:00",
+      "ts": "2026-12-03T18:10:33-08:00",
       "category": "launch",
-      "summary": "Salesforce introduced Agent Identity, which gives each AI agent its own identity with scoped access to what it can do for an employee, and Agent Memory, a shared memory agents build on over time.",
-      "url": "https://x.com/SalesforceNews/status/2128475984785535263"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Salesforce News & Insights",
-        "handle": "@SalesforceNews",
-        "url": "https://x.com/SalesforceNews"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-12-02T14:03:05-08:00",
-      "category": "pricing",
-      "summary": "Salesforce said all users on Starter, Pro Suite, Enterprise, Unlimited, Core, Advanced and Max editions can connect their accounts to personal agents at no additional charge.",
-      "url": "https://x.com/SalesforceNews/status/2128248615030210707"
+      "summary": "Marc Benioff announced SOV-Omni-1-Mini, an open-weight (Apache 2.0) voice model that reasons from speech and calls tools, now on Hugging Face.",
+      "url": "https://x.com/Benioff/status/2128673280483852751"
     },
     {
       "company": "Salesforce",
@@ -308,25 +238,10 @@
       },
       "kind": "founder",
       "source": "X",
-      "ts": "2026-12-02T13:47:21-08:00",
-      "category": "partnership",
-      "summary": "Marc Benioff announced ChatGPTforce, an expanded OpenAI partnership that lets ChatGPT users get deal updates and delegate follow-ups running on Salesforce and Slack.",
-      "url": "https://x.com/Benioff/status/2128244657721331746"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Marc Benioff",
-        "handle": "@Benioff",
-        "url": "https://x.com/Benioff"
-      },
-      "kind": "founder",
-      "source": "X",
-      "ts": "2026-12-02T13:40:07-08:00",
-      "category": "funding",
-      "summary": "Marc Benioff posted Q3 FY27 results: $11.6B revenue (+13%), $33.6B cRPO, 7.2B Agentic Work Units in Q3, MCP calls up 6x and Slackbot above 2M monthly users.",
-      "url": "https://x.com/Benioff/status/2128242835799568512"
+      "ts": "2026-12-03T17:31:35-08:00",
+      "category": "take",
+      "summary": "Marc Benioff posted Slack's cyber week numbers: 250K third-party agents live, 1.5B MCP tool calls and 5M+ people working alongside agents.",
+      "url": "https://x.com/Benioff/status/2128663473496432865"
     },
     {
       "company": "Monaco",
@@ -338,25 +253,25 @@
       },
       "kind": "founder",
       "source": "X",
-      "ts": "2026-12-02T12:40:31-08:00",
+      "ts": "2026-12-03T11:40:23-08:00",
       "category": "take",
-      "summary": "Monaco CEO Sam Blond cited \"2 SDRs. 250 AI agents. 500 outbound opportunities in a month\" in a Topline podcast appearance on the future of GTM.",
-      "url": "https://x.com/samdblond/status/2128227837354377645"
+      "summary": "Monaco CEO Sam Blond shared the company's guide to creative marketing campaigns and said Monaco went from 0 to $25M in its first year.",
+      "url": "https://x.com/samdblond/status/2128575090036203881"
     },
     {
-      "company": "Clay",
-      "slug": "clay",
+      "company": "Salesforce",
+      "slug": "salesforce",
       "author": {
-        "name": "Clay",
-        "handle": "@clay",
-        "url": "https://x.com/clay"
+        "name": "Salesforce News & Insights",
+        "handle": "@SalesforceNews",
+        "url": "https://x.com/SalesforceNews"
       },
       "kind": "company",
       "source": "X",
-      "ts": "2026-12-02T09:00:14-08:00",
-      "category": "launch",
-      "summary": "Clay announced Workflows is generally available.",
-      "url": "https://x.com/clay/status/2128172401141674166"
+      "ts": "2026-12-03T09:01:28-08:00",
+      "category": "partnership",
+      "summary": "Salesforce announced the expansion of its AIforce Ecosystem with Legora, Lovable, Gamma, Replit and Vercel.",
+      "url": "https://x.com/SalesforceNews/status/2128535097028628568"
     }
   ]
 }

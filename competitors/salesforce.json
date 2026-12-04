@@ -2,9 +2,30 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-04",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-03",
+      "title": "AIforce Ecosystem expands to Legora, Lovable, Gamma, Replit, Vercel",
+      "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
+      "summary": "Dec 3: Headless Toolkit (Salesforce MCP Server, Metadata Grounding, UI Semantics, Headless Experience Layer, Agent Registration and Identity) opened to AI-native partners; also Atlassian, Factory, Granola, Meta, Parallel, Profound, Rillet, Rippling. Dec 2 agent pricing extends to partner-built experiences and partner MCP servers. MCP Server GA expected Dec 2026; agent identity and basic observability GA Dec 8 at no cost; premium governance Jan 21, 2027; enterprise/partner agents Feb 2027. New AgentExchange AIforce collection.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "SOV-Omni-1-Mini open-weight voice model",
+      "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+      "summary": "Apache 2.0 speech understanding and reasoning model from the Missionforce Sovereign AI team (Gemma 4 31B backbone); speech-to-action (e.g. update a CRM record by voice) and speech-to-speech; #1 open-weight on tau-Voice 2.0, Audio MultiChallenge, VoiceBench per release.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Stock after Q3: -4.9% close, +2.8% Dec 4 morning",
+      "url": "https://thenextweb.com/news/salesforce-forecast-misses-agentforce-arr-shares",
+      "summary": "Closed Dec 3 at $182.88 (-4.9%) after >10% premarket drop; $187.99 (+2.8%) Dec 4 morning per StreetInsider. Management cited Informatica comparison, early renewals and more consumption pricing for slower cRPO guide; several brokers cut targets, most kept buy ratings.",
+      "source_type": "press"
+    },
     {
       "date": "2026-12-03",
       "title": "Agent Identity and Agent Memory",

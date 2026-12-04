@@ -1,7 +1,86 @@
 {
-  "as_of": "2026-12-03T08:42:42.866695-08:00",
+  "as_of": "2026-12-04T08:45:40.643809-08:00",
   "days": 14,
   "items": [
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Marc Benioff",
+        "handle": "@Benioff",
+        "url": "https://x.com/Benioff"
+      },
+      "kind": "founder",
+      "source": "X",
+      "ts": "2026-12-03T18:10:33-08:00",
+      "category": "launch",
+      "summary": "Marc Benioff announced SOV-Omni-1-Mini, an open-weight (Apache 2.0) voice model that reasons from speech and calls tools, now on Hugging Face.",
+      "url": "https://x.com/Benioff/status/2128673280483852751"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Marc Benioff",
+        "handle": "@Benioff",
+        "url": "https://x.com/Benioff"
+      },
+      "kind": "founder",
+      "source": "X",
+      "ts": "2026-12-03T17:31:35-08:00",
+      "category": "take",
+      "summary": "Marc Benioff posted Slack's cyber week numbers: 250K third-party agents live, 1.5B MCP tool calls and 5M+ people working alongside agents.",
+      "url": "https://x.com/Benioff/status/2128663473496432865"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce",
+        "handle": "linkedin.com/company/salesforce",
+        "url": "https://www.linkedin.com/company/salesforce/"
+      },
+      "kind": "company",
+      "source": "LinkedIn",
+      "ts": "2026-12-03T14:36:58.922000-08:00",
+      "category": "launch",
+      "summary": "Salesforce's AIforce Ecosystem uses its Headless Toolkit to build apps, update deals, and create dashboards with existing data.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534385221534810114/",
+      "engagement": {
+        "reactions": 348,
+        "comments": 30
+      }
+    },
+    {
+      "company": "Monaco",
+      "slug": "monaco",
+      "author": {
+        "name": "Sam Blond",
+        "handle": "@samdblond",
+        "url": "https://x.com/samdblond"
+      },
+      "kind": "founder",
+      "source": "X",
+      "ts": "2026-12-03T11:40:23-08:00",
+      "category": "take",
+      "summary": "Monaco CEO Sam Blond shared the company's guide to creative marketing campaigns and said Monaco went from 0 to $25M in its first year.",
+      "url": "https://x.com/samdblond/status/2128575090036203881"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce News & Insights",
+        "handle": "@SalesforceNews",
+        "url": "https://x.com/SalesforceNews"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-03T09:01:28-08:00",
+      "category": "partnership",
+      "summary": "Salesforce announced the expansion of its AIforce Ecosystem with Legora, Lovable, Gamma, Replit and Vercel.",
+      "url": "https://x.com/SalesforceNews/status/2128535097028628568"
+    },
     {
       "company": "Gong",
       "slug": "gong",
@@ -12,10 +91,14 @@
       },
       "kind": "company",
       "source": "LinkedIn",
-      "ts": "2026-12-03T08:01:22-08:00",
+      "ts": "2026-12-03T08:01:22.485000-08:00",
       "category": "launch",
-      "summary": "Gong Assistant and Custom Agents can now take action in Vidyard, Canva, trumpet, Accord and quoting and contract tools without leaving Gong.",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534285663702257664/"
+      "summary": "Gong Assistant and Custom Agents integrate with tools to automate tasks without leaving Gong.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534285663702257664/",
+      "engagement": {
+        "reactions": 62,
+        "comments": 15
+      }
     },
     {
       "company": "Salesforce",
@@ -308,46 +391,6 @@
       "engagement": {
         "reactions": 1,
         "comments": 1
-      }
-    },
-    {
-      "company": "Clay",
-      "slug": "clay",
-      "author": {
-        "name": "Varun Anand",
-        "handle": "@vxanand",
-        "url": "https://x.com/vxanand"
-      },
-      "kind": "founder",
-      "source": "X",
-      "ts": "2026-11-19T10:15:17-08:00",
-      "category": "pricing",
-      "summary": "Varun Anand said Clay will give GTA6 to every user who upgrades their Clay plan before the weekend, to mark the global agent launch.",
-      "url": "https://x.com/vxanand/status/2123480244103348499",
-      "engagement": {
-        "likes": 68,
-        "reposts": 7,
-        "replies": 5,
-        "views": 7097
-      }
-    },
-    {
-      "company": "Clay",
-      "slug": "clay",
-      "author": {
-        "name": "Clay",
-        "handle": "linkedin.com/company/grow-with-clay",
-        "url": "https://www.linkedin.com/company/grow-with-clay/"
-      },
-      "kind": "company",
-      "source": "LinkedIn",
-      "ts": "2026-11-19T08:51:07-08:00",
-      "category": "launch",
-      "summary": "Clay opened its in-product agent in beta: describe a play and it maps and builds it across Search, Audiences, Workflows and Sequencer using your account history.",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7529224751722983424/",
-      "engagement": {},
-      "also": {
-        "Clay": "https://www.clay.com/blog/clay-global-agent-beta"
       }
     }
   ]
