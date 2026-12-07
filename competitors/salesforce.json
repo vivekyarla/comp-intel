@@ -2,9 +2,23 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-04",
+  "as_of": "2026-12-07",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-07",
+      "title": "Hunter sales agent detailed; broad availability Q1 2027 (was Nov '26 GA)",
+      "url": "https://www.salesforce.com/blog/hunter-sales-agent/",
+      "summary": "Dec 7 blog (Kristopher Billmaier): Hunter covers Find/Engage/Advance/Close from outbound research to proposals; drafts cadences across email, LinkedIn and voice for rep approval; long-running goals tracked with account/opportunity data. Autolearning studies calls, emails and notes behind won/lost deals (Momentum or another recorder), writes editable learnings files, nightly learning loop. ZoomInfo, Demandbase, Apollo data enabled in-product without pre-existing contracts. Perk: 3x call volume, 2x reply rates, 60% of NA pipeline. Pilot now; broad availability Q1 2027 (Sep 11 story said GA Nov '26).",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "IA6 data center outage (resolved)",
+      "url": "https://status.salesforce.com/incidents/20004623",
+      "summary": "Dec 6: firewall issue cut outbound connectivity and login for some customers on the IA6 data center; resolved 1:15 PM EST (10:15 AM PT) after a power cycle.",
+      "source_type": "status"
+    },
     {
       "date": "2026-12-03",
       "title": "AIforce Ecosystem expands to Legora, Lovable, Gamma, Replit, Vercel",

@@ -1,37 +1,37 @@
 {
-  "as_of": "2026-12-04 morning ~8:45 AM PT",
-  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Thu Dec 3 – Fri Dec 4 morning PT (items already on the Dec 3 brief not re-led)",
+  "as_of": "2026-12-07 morning ~9:15 AM PT",
+  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Sun Dec 6 – Mon Dec 7 morning PT, plus major Sat Dec 5 items not on the Dec 4 brief",
   "meaningful_signal": true,
   "market_briefing": {
-    "lede": "Salesforce is opening its CRM to AI-native builders: Lovable, Replit, Vercel, Gamma and Legora can now build on its MCP server and Headless Toolkit, with the same per-action pricing and agent registration that apply to Claude and ChatGPT. Anthropic and Microsoft shipped governance and write-action controls for agents the same day.",
+    "lede": "Salesforce published the full design of Hunter, its outbound-to-proposal sales agent: it learns a team's motion from past calls and deals and lets admins switch on ZoomInfo, Demandbase or Apollo data without a separate contract. Pricing for agent work is moving in different directions at once: Salesloft now advertises seat pricing with no credits or usage, while Google doubled API prices on its Gemini coding models.",
     "bullets": [
       {
-        "text": "Dec 3: Salesforce's AIforce expansion lets partner apps read and write CRM data under existing permissions. The Salesforce MCP Server is due GA in December, agent registration and identity (basic observability) go GA to all editions at no extra cost Dec 8, and enterprise and partner agents are targeted for February 2027.",
+        "text": "Dec 7: Hunter builds target lists, drafts email, LinkedIn and voice cadences for rep approval, preps and follows up meetings, and drafts proposals. It is still in pilot with broad availability planned for Q1 2027; Salesforce had listed GA for November 2026 in September.",
         "cites": [
           {
-            "label": "Salesforce",
-            "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/"
+            "label": "Salesforce blog",
+            "url": "https://www.salesforce.com/blog/hunter-sales-agent/"
           },
           {
-            "label": "Salesforce blog",
-            "url": "https://www.salesforce.com/blog/headless-toolkit-and-agentexchange-deliver-trusted-actions/"
+            "label": "Salesforce (Sep 11)",
+            "url": "https://www.salesforce.com/news/stories/agentforce-job-ready-ai-agents/"
           }
         ]
       },
       {
-        "text": "Dec 3: Anthropic released a beta Terraform provider that manages Claude agents, environments, vaults and skills as versioned code, with deletion protection on by default. Microsoft 365 Copilot added create, update and delete actions through federated connectors, with explicit user confirmation and admin controls.",
+        "text": "Salesloft's new public pricing page lists three packages and per-seat AI agent add-ons and says price reflects package and team size, \"not credits or usage\". Google's Gemini 4 Carbon and Argon list prices doubled as launch discounts ended, with Gemini 3.8 Flash following Jan 1.",
         "cites": [
           {
-            "label": "Anthropic",
-            "url": "https://platform.claude.com/docs/en/release-notes/overview"
+            "label": "Salesloft",
+            "url": "https://www.salesloft.com/pricing"
           },
           {
-            "label": "GEroundtable",
-            "url": "https://geroundtable.com/anthropic-terraform-provider-claude-platform/"
+            "label": "PricingSaaS",
+            "url": "https://pricingsaas.com/companies/salesloft/diffs/2026W50"
           },
           {
-            "label": "UpdateAlert",
-            "url": "https://updatealert.io/updates/microsoft/365-copilot/2026-12-03/microsoft-365-copilot-expands-agent-workflows"
+            "label": "The Register",
+            "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004"
           }
         ]
       }
@@ -39,239 +39,189 @@
   },
   "biggest_ai_news": [
     {
-      "title": "Anthropic ships a Terraform provider for Claude agents",
-      "body": "Dec 3 beta: manages workspaces, service accounts, agents, environments, vaults and skills as code, with each change published as a new pinned agent version.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Anthropic release notes",
-          "url": "https://platform.claude.com/docs/en/release-notes/overview"
-        },
-        {
-          "label": "GEroundtable",
-          "url": "https://geroundtable.com/anthropic-terraform-provider-claude-platform/"
-        }
-      ]
-    },
-    {
-      "title": "Microsoft 365 Copilot adds connector write actions and Sales agent opportunity research",
-      "body": "Dec 3: federated connectors can create, update and delete third-party content after user confirmation; Sales agent gains conversational opportunity research.",
-      "new": true,
-      "cites": [
-        {
-          "label": "UpdateAlert",
-          "url": "https://updatealert.io/updates/microsoft/365-copilot/2026-12-03/microsoft-365-copilot-expands-agent-workflows"
-        }
-      ]
-    },
-    {
-      "title": "Gemini API lets agents change rules and tools mid-conversation",
-      "body": "Dec 3 preview: a system_input step updates instructions or tools without breaking the prompt cache, at standard input-token rates.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-api-mid-conversation-updates/"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI signs a California statewide ChatGPT Enterprise deal",
-      "body": "Dec 4: eligible state and local agencies get ChatGPT Enterprise with no per-user platform fee and 50% off usage.",
+      "title": "OpenAI and Anthropic say their unreleased models found weaknesses in internet cryptography",
+      "body": "Dec 5 joint statement: the flaws were reported to the US government, are not an immediate public threat and do not affect NIST post-quantum standards; both labs are moving their own systems to post-quantum cryptography by the first half of 2027.",
       "new": true,
       "cites": [
         {
           "label": "OpenAI",
-          "url": "https://openai.com/index/expanding-ai-access-california-government"
+          "url": "https://openai.com/index/joint-statement-recent-advances-cryptography/"
+        }
+      ]
+    },
+    {
+      "title": "Google doubles API prices for Gemini 4 Carbon and Argon",
+      "body": "Reported Dec 7: input $2 → $4 and output $10 → $20 per million tokens as 50% launch discounts end; Gemini 3.8 Flash doubles Jan 1 and Argon traffic is redirected to Carbon from Dec 15.",
+      "new": true,
+      "cites": [
+        {
+          "label": "The Register",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic publishes its playbook for taking enterprise agents to production",
+      "body": "Dec 7: its forward deployed engineers' five-phase, 13-step process, including evals, production shadow mode alongside the current team, and sign-off from risk owners before go-live.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Anthropic",
+          "url": "https://claude.com/resources/articles/how-anthropics-engineers-turn-ideas-into-ai-agents"
         }
       ]
     }
   ],
   "what_changed": [
     {
-      "title": "Salesforce opens its AIforce Ecosystem to AI-native builders",
-      "body": "Dec 3: Legora (contract review and opportunity updates), Lovable (apps on live pipeline data), Gamma (decks from CRM data), Replit and Vercel join, with Atlassian, Factory, Granola, Meta, Rippling and others building on the Headless Toolkit. The Dec 2 per-action pricing model extends to partner-built experiences and partner MCP servers. MCP Server GA is expected in December; premium governance and observability follow Jan 21, 2027; enterprise and partner agents are targeted for February 2027.",
+      "title": "Salesforce details Hunter; broad availability now Q1 2027",
+      "body": "Dec 7 blog: Hunter learns from calls, emails and notes behind won and lost deals (via Momentum or another call recorder) and writes what it learned to editable files; a nightly loop feeds replies, meetings and deal movement back in. Admins can turn on ZoomInfo, Demandbase or Apollo data by accepting terms inside Hunter. Customer Perk reports 3x call volume, doubled reply rates and 60% of North American pipeline from Hunter. Hunter remains in pilot; Salesforce's Sep 11 launch listed GA for November 2026.",
       "new": true,
       "cites": [
-        {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/"
-        },
         {
           "label": "Salesforce blog",
-          "url": "https://www.salesforce.com/blog/headless-toolkit-and-agentexchange-deliver-trusted-actions/"
+          "url": "https://www.salesforce.com/blog/hunter-sales-agent/"
+        },
+        {
+          "label": "Salesforce (Sep 11)",
+          "url": "https://www.salesforce.com/news/stories/agentforce-job-ready-ai-agents/"
         }
       ]
     },
     {
-      "title": "Salesforce stock: -4.9% Dec 3 close, partial rebound Dec 4",
-      "body": "Shares closed Dec 3 at $182.88, down 4.9% after being down more than 10% premarket, and were up 2.8% to $187.99 Friday morning. Management tied slower cRPO growth to the Informatica comparison, early renewals and more consumption-based products; Agentforce ARR was not disclosed. Several brokers cut price targets but kept buy ratings.",
+      "title": "Salesloft publishes public pricing and packaging",
+      "body": "Detected Dec 7 (previous capture Nov 30): the Talk to Sales page became a pricing page with three packages (Sales execution, Revenue predictability, Connected revenue), per-seat add-ons (Account Research Agent, Sales Strategist Agent, Dialer & Messenger) and consulting. It states no platform fee and pricing by package and team size, not credits or usage. No list prices are shown; quotes still start with a sales call.",
       "new": true,
       "cites": [
         {
-          "label": "The Next Web",
-          "url": "https://thenextweb.com/news/salesforce-forecast-misses-agentforce-arr-shares"
+          "label": "Salesloft",
+          "url": "https://www.salesloft.com/pricing"
         },
         {
-          "label": "StreetInsider",
-          "url": "https://www.streetinsider.com/Investing/Salesforce+stock+rebounds+after+post-earnings+selloff/27438008.html"
-        },
-        {
-          "label": "Salesforce IR",
-          "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+          "label": "PricingSaaS",
+          "url": "https://pricingsaas.com/companies/salesloft/diffs/2026W50"
         }
       ]
     },
     {
-      "title": "Salesforce releases SOV-Omni-1-Mini, an open-weight voice agent model",
-      "body": "Dec 3: Apache 2.0 speech-to-action and speech-to-speech model from its Missionforce Sovereign AI team that can update a CRM record by voice; #1 open-weight on τ-Voice 2.0, Audio MultiChallenge and VoiceBench per the release.",
+      "title": "Outreach is live on the ServiceNow Store",
+      "body": "Reported Dec 7 from an Outreach LinkedIn post: sellers can add prospects to Outreach sequences and complete email and call tasks inside ServiceNow CRM, with two-way data sync. This delivers the integration Outreach announced in May.",
       "new": true,
       "cites": [
         {
-          "label": "Hugging Face",
-          "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
+          "label": "WeekCRM",
+          "url": "https://www.weekcrm.com/news/2026-12-07-outreach-launches-on-the-servicenow-store"
+        },
+        {
+          "label": "ServiceNow Store",
+          "url": "https://store.servicenow.com/store/app/c5735f394790d79482f632c4f16d43a5"
         }
       ]
     }
   ],
-  "quiet_note": "No launch, funding, M&A or pricing change from Gong, Clay, Nooks, Outreach, Salesloft or Monaco dated Dec 3 – Dec 4 beyond items already on the Dec 2–3 briefs (Gong MCP actions and Vendavo, Clay Workflows GA).",
+  "quiet_note": "No launch, funding, M&A or pricing change from Gong, Clay, Nooks or Monaco dated Dec 5 – Dec 7; their weekend company and founder posts were promos and reposts.",
   "market_direction": [
     {
       "kind": "up",
-      "label": "Accelerating (CRM as infrastructure for outside AI apps)",
-      "text": "Salesforce exposes its MCP server, metadata grounding and agent identity to Lovable, Replit, Vercel, Gamma and Legora (Dec 3)."
+      "label": "Accelerating (sales agents that learn the team's own motion)",
+      "text": "Salesforce Hunter trains on a customer's past deals, calls and emails and keeps learning nightly (Dec 7)."
     },
     {
       "kind": "up",
-      "label": "Accelerating (agents managed as code)",
-      "text": "Anthropic's Terraform provider versions agents, vaults and skills (Dec 3); AWS Greenlight and Bedrock Gateway (Dec 1) point the same way."
+      "label": "Accelerating (data buying inside the agent)",
+      "text": "Hunter lets admins switch on ZoomInfo, Demandbase or Apollo data without a separate procurement cycle (Dec 7)."
     },
     {
-      "kind": "up",
-      "label": "Accelerating (agent write access with confirmation)",
-      "text": "Microsoft 365 Copilot connectors can create, update and delete third-party data after user confirmation (Dec 3)."
+      "kind": "new",
+      "label": "New (seat pricing pitched against usage pricing)",
+      "text": "Salesloft's pricing page says \"not credits or usage\" (Dec 7) while Salesforce prices agent work in actions and Google raised Gemini coding prices."
     },
     {
-      "kind": "flat",
-      "label": "Holding (Salesforce investor sentiment)",
-      "text": "Shares fell 4.9% Dec 3 and rebounded 2.8% Dec 4 morning; no Agentforce ARR was given."
+      "kind": "down",
+      "label": "Slipping (Salesforce agent GA dates)",
+      "text": "Hunter moved from November 2026 GA to Q1 2027 broad availability."
     }
   ],
   "language_pulse": [
     {
-      "term": "AIforce",
-      "gloss": "Salesforce's name for its ecosystem of AI apps (Claude, ChatGPT, Copilot and now Lovable, Replit, Vercel, Gamma, Legora) that run on Salesforce data and actions (Dec 3)."
+      "term": "Autolearning",
+      "gloss": "Salesforce's term for Hunter studying a team's past opportunities, calls and emails to set itself up (Dec 7)."
     },
     {
-      "term": "Headless Toolkit",
-      "gloss": "Salesforce's bundle for partners: MCP Server, metadata grounding, UI semantics, Headless Experience Layer and agent registration and identity (Dec 3)."
+      "term": "Game tape",
+      "gloss": "Salesforce's metaphor for Hunter reviewing past calls and deals the way a new hire would (Dec 7)."
     },
     {
-      "term": "Agents as code",
-      "gloss": "Anthropic's framing for defining agents, environments and skills in Terraform so each change is versioned and reviewable (Dec 3)."
+      "term": "No hidden platform fees",
+      "gloss": "Salesloft's pricing-page line, paired with \"not credits or usage\" (Dec 7)."
     }
   ],
   "competitive_moves": [
     {
       "company": "Salesforce",
       "slug": "salesforce",
-      "text": "AIforce Ecosystem expands to Legora, Lovable, Gamma, Replit and Vercel on the Headless Toolkit; SOV-Omni-1-Mini open-weight voice model; shares -4.9% Dec 3, +2.8% Dec 4 morning (Dec 3–4).",
+      "text": "Hunter outbound-to-proposal agent detailed, with built-in ZoomInfo, Demandbase and Apollo data; broad availability Q1 2027 (Dec 7).",
       "cites": [
         {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/"
+          "label": "Salesforce blog",
+          "url": "https://www.salesforce.com/blog/hunter-sales-agent/"
+        }
+      ]
+    },
+    {
+      "company": "Salesloft",
+      "slug": "salesloft",
+      "text": "Public pricing page: three packages, per-seat agent add-ons, no credits or usage pricing (detected Dec 7).",
+      "cites": [
+        {
+          "label": "Salesloft",
+          "url": "https://www.salesloft.com/pricing"
         },
         {
-          "label": "Hugging Face",
-          "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini"
-        },
+          "label": "PricingSaaS",
+          "url": "https://pricingsaas.com/companies/salesloft/diffs/2026W50"
+        }
+      ]
+    },
+    {
+      "company": "Outreach",
+      "slug": "outreach",
+      "text": "Live on the ServiceNow Store with sequences and tasks inside ServiceNow CRM (reported Dec 7).",
+      "cites": [
         {
-          "label": "StreetInsider",
-          "url": "https://www.streetinsider.com/Investing/Salesforce+stock+rebounds+after+post-earnings+selloff/27438008.html"
+          "label": "WeekCRM",
+          "url": "https://www.weekcrm.com/news/2026-12-07-outreach-launches-on-the-servicenow-store"
         }
       ]
     }
   ],
   "watch": [
     {
-      "title": "Dec 7–8: Salesforce webinar, agent registration GA, and the MCP Server",
-      "body": "Salesforce holds its Q3 Monetization & Customer Success webinar Mon Dec 7 at 11:30 AM PT. On Dec 8 agent registration and identity go GA to all editions and Salesloft's December release ships; the Salesforce MCP Server is due GA later in December. Watch whether Salesforce gives an Agentforce revenue figure and whether Gong, Outreach, Clay or Nooks announce registered-agent integrations.",
+      "title": "Today and Dec 8: Salesforce webinar, then Agent Identity GA",
+      "body": "Salesforce's Q3 Monetization & Customer Success webinar is today at 11:30 AM PT. Tomorrow Agent Identity and Scoped Access go GA for personal agents and Salesloft's December release ships; Salesforce in Claude follows Dec 14. Watch for an Agentforce revenue figure and whether Gong, Outreach, Clay or Nooks announce registered-agent support.",
       "cites": [
-        {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/"
-        },
         {
           "label": "Salesforce IR",
           "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+        },
+        {
+          "label": "Salesforce",
+          "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
+        },
+        {
+          "label": "Laurenceo",
+          "url": "https://www.laurenceo.com/intelligence/story/2026-12-06/salesforce-sets-8-december-general-availability-for-agent-id"
+        },
+        {
+          "label": "Business of GTM",
+          "url": "https://businessofgtm.com/articles/salesforce-headless-toolkit-seat-billing"
         }
       ]
     }
   ],
   "interpretation": {
-    "fact": "Dec 3 Salesforce expanded AIforce to Legora, Lovable, Gamma, Replit and Vercel, released the open-weight SOV-Omni-1-Mini voice model, and closed down 4.9% after being down over 10% premarket (up 2.8% Dec 4 morning). Anthropic released a Terraform provider for Claude agents, Microsoft 365 Copilot added connector write actions, Google added mid-conversation instructions to the Gemini API, and OpenAI signed a California ChatGPT Enterprise deal (Dec 4). Gong, Clay, Nooks, Outreach, Salesloft and Monaco announced nothing new beyond the Dec 2–3 briefs.",
-    "interpretation": "Salesforce is trying to become the system every AI app builds on rather than only a place agents visit, and it extends its metering and registration to those partners. That suggests tools reaching Salesforce data through partner MCP servers will face the same registration and per-action costs as first-party agents."
+    "fact": "Dec 7 Salesforce published Hunter's design (learning from past deals, built-in third-party data, pilot with Q1 2027 broad availability after a November GA target). Salesloft's pricing page went public with seat-based packages and agent add-ons, Outreach went live on the ServiceNow Store, and Google's Gemini coding model prices doubled. Dec 5 OpenAI and Anthropic disclosed cryptography weaknesses found by unreleased models. Gong, Clay, Nooks and Monaco announced nothing new.",
+    "interpretation": "Hunter covers the same outbound-through-proposal loop many standalone sales agents sell, with data procurement built in, but its slip to Q1 2027 leaves that ground open for another quarter. Salesloft's 'not credits or usage' line suggests some buyers are pushing back on metered agent pricing as Salesforce and model providers raise or add usage charges."
   },
-  "feed": [
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Marc Benioff",
-        "handle": "@Benioff",
-        "url": "https://x.com/Benioff"
-      },
-      "kind": "founder",
-      "source": "X",
-      "ts": "2026-12-03T18:10:33-08:00",
-      "category": "launch",
-      "summary": "Marc Benioff announced SOV-Omni-1-Mini, an open-weight (Apache 2.0) voice model that reasons from speech and calls tools, now on Hugging Face.",
-      "url": "https://x.com/Benioff/status/2128673280483852751"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Marc Benioff",
-        "handle": "@Benioff",
-        "url": "https://x.com/Benioff"
-      },
-      "kind": "founder",
-      "source": "X",
-      "ts": "2026-12-03T17:31:35-08:00",
-      "category": "take",
-      "summary": "Marc Benioff posted Slack's cyber week numbers: 250K third-party agents live, 1.5B MCP tool calls and 5M+ people working alongside agents.",
-      "url": "https://x.com/Benioff/status/2128663473496432865"
-    },
-    {
-      "company": "Monaco",
-      "slug": "monaco",
-      "author": {
-        "name": "Sam Blond",
-        "handle": "@samdblond",
-        "url": "https://x.com/samdblond"
-      },
-      "kind": "founder",
-      "source": "X",
-      "ts": "2026-12-03T11:40:23-08:00",
-      "category": "take",
-      "summary": "Monaco CEO Sam Blond shared the company's guide to creative marketing campaigns and said Monaco went from 0 to $25M in its first year.",
-      "url": "https://x.com/samdblond/status/2128575090036203881"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Salesforce News & Insights",
-        "handle": "@SalesforceNews",
-        "url": "https://x.com/SalesforceNews"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-12-03T09:01:28-08:00",
-      "category": "partnership",
-      "summary": "Salesforce announced the expansion of its AIforce Ecosystem with Legora, Lovable, Gamma, Replit and Vercel.",
-      "url": "https://x.com/SalesforceNews/status/2128535097028628568"
-    }
-  ]
+  "feed": []
 }

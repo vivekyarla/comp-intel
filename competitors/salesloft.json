@@ -2,9 +2,16 @@
   "name": "Salesloft",
   "slug": "salesloft",
   "website": "https://www.salesloft.com/",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-07",
   "positioning": "Revenue Orchestration via the Predictive Revenue System (Clari + Salesloft): connects forecasting intelligence with seller execution, Conversation Intelligence, and MCP Server exposing revenue context to external AI tools. Roadmap language: Agentic Forecasting, Agentic Playbook, Context Intelligence.",
   "recent": [
+    {
+      "date": "2026-12-07",
+      "title": "Public pricing & packaging page published",
+      "url": "https://www.salesloft.com/pricing",
+      "summary": "Detected Dec 7 by PricingSaaS (prior capture Nov 30 was a Talk to Sales page): three packages (Sales execution; Revenue predictability incl. Clari Forecast; Connected revenue), per-seat add-ons (Account Research Agent, Sales Strategist Agent, Dialer & Messenger), consulting services. States no platform fee; pricing reflects package and team size, 'not credits or usage'. No list prices; quote via sales call. https://pricingsaas.com/companies/salesloft/diffs/2026W50",
+      "source_type": "pricing"
+    },
     {
       "date": "2026-12-01",
       "title": "December 2026 release notes (release Dec 8)",
