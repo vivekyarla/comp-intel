@@ -1,7 +1,22 @@
 {
-  "as_of": "2026-12-07T08:42:47.317981-08:00",
+  "as_of": "2026-12-08T08:47:23.318899-08:00",
   "days": 14,
   "items": [
+    {
+      "company": "Nooks",
+      "slug": "nooks",
+      "author": {
+        "name": "Nooks",
+        "handle": "linkedin.com/company/nooksapp",
+        "url": "https://www.linkedin.com/company/nooksapp/"
+      },
+      "kind": "company",
+      "source": "LinkedIn",
+      "ts": "2026-12-07T10:46:56-08:00",
+      "category": "take",
+      "summary": "Nooks said its 2027 sales plan takes it from 45 AEs to 130, built as one human + agent team; its CRO and VP of RevOps walk through the capacity model live on Dec 8 at 9 AM PT.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535776880357003264/"
+    },
     {
       "company": "Salesforce",
       "slug": "salesforce",
@@ -372,25 +387,6 @@
       "engagement": {
         "reactions": 18,
         "comments": 2
-      }
-    },
-    {
-      "company": "Clay",
-      "slug": "clay",
-      "author": {
-        "name": "Clay",
-        "handle": "linkedin.com/company/grow-with-clay",
-        "url": "https://www.linkedin.com/company/grow-with-clay/"
-      },
-      "kind": "company",
-      "source": "LinkedIn",
-      "ts": "2026-11-24T08:45:22.039000-08:00",
-      "category": "launch",
-      "summary": "Clay shipped 67 fixes for Make It Great Week, including zero credits for empty Crunchbase funding lookups, G2 product and pricing lookups, and a label showing which enrichments cost zero credits.",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531035244003782656/",
-      "engagement": {
-        "reactions": 1,
-        "comments": 1
       }
     }
   ]

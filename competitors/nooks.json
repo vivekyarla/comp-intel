@@ -2,9 +2,16 @@
   "name": "Nooks",
   "slug": "nooks",
   "website": "https://www.nooks.ai/",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-08",
   "positioning": "Revenue Agent Platform / revenue infrastructure for reps and agents: AI prospecting, dialing, sequencing, deal follow-up, coaching, with Nooks Labs research on long-horizon agents. Self-label: Revenue Agent Platform; execution layer for humans + AI agents.",
   "recent": [
+    {
+      "date": "2026-12-08",
+      "title": "Blog: price per token doesn't show what sales AI costs",
+      "url": "https://www.nooks.ai/blog-posts/price-per-token-sales-ai-costs",
+      "summary": "Dec 8 post by VP RevOps Charlie Wiebe: argues buyers should measure cost per qualified meeting, cost per opportunity advanced and AI spend per workflow; says efficient agents keep deal memory, cache static context and route tasks to the smallest model that works. Separately (LinkedIn Dec 7) Nooks says its 2027 plan grows AEs from 45 to 130 as 'one human + agent team': https://www.linkedin.com/feed/update/urn:li:activity:7535776880357003264/",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-02",
       "title": "Conversation Intelligence and Cowork GA",

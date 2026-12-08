@@ -2,9 +2,16 @@
   "name": "Monaco",
   "slug": "monaco",
   "website": "https://www.monaco.com/",
-  "as_of": "2026-11-19",
-  "positioning": "AI-native revenue engine / all-in-one sales platform for startups (seed–Series A): replaces legacy CRM + point solutions; agents build TAM, run outbound, capture interactions, manage pipeline; white-glove / forward-deployed sales exec onboarding. Domain: monaco.com (NOT monaco.ai, which is a different site).",
+  "as_of": "2026-12-08",
+  "positioning": "AI-native revenue engine / all-in-one sales platform for startups (seed\u2013Series A): replaces legacy CRM + point solutions; agents build TAM, run outbound, capture interactions, manage pipeline; white-glove / forward-deployed sales exec onboarding. Domain: monaco.com (NOT monaco.ai, which is a different site).",
   "recent": [
+    {
+      "date": "2026-12-07",
+      "title": "Pricing terms published: $10,000 credit commit, usage-based, no seats",
+      "url": "https://www.monaco.com/blog/monaco-pricing-vs-per-seat-crm",
+      "summary": "Dec 7 blog + https://www.monaco.com/pricing : one plan; $10,000 upfront commit at signature = 1,000,000 credits at $0.01; then monthly usage; no seat or platform fee; unlimited users and agents; credits don't expire month to month; no commitment beyond the initial $10,000; commit covers ~3 months for most customers; includes pre-built TAM, forward-deployed AE, GTM strategy support, live usage breakdown (Data, Signals, Demand Gen Agents, ...). First time recorded here; pricing-page first-publication date unconfirmed. Same day Monaco posted comparison blogs vs HubSpot, Salesforce, Clay, Apollo, ZoomInfo.",
+      "source_type": "pricing"
+    },
     {
       "date": "2026-11-18",
       "title": "Gives its ANT IPO allocation to customers: 10 ANT shares per November sign-up",
@@ -16,7 +23,7 @@
       "date": "2026-10-21",
       "title": "Launches Agent Matrix (early access by application)",
       "url": "https://x.com/samdblond/status/2112936538711683315",
-      "summary": "CEO Sam Blond announced Agent Matrix: goal-seeking agents working together 24/7 to accelerate revenue growth; early access by application (also on LinkedIn: https://www.linkedin.com/posts/sam-blond-791026b_today-monaco-is-launching-agent-matrix-activity-7518702749442813952-Wmzi). Co-founder Shek Viswanathan (LinkedIn https://www.linkedin.com/feed/update/urn:li:activity:7518785430322929666/) says it includes Monaco's own prebuilt agents plus build-your-own (examples: lead routing, inline call/email coaching in Slack, pre-meeting account research), an @monaco Slack bot to create/run/monitor agents, a custom harness with shared memory, outcome tracking and feedback loops, and sales experts in R&D labeling outcomes. Claims 25–35% response rates from re-engaged cold warm leads (company claim; X https://x.com/abishekv/status/2112996547235557782). No product page or pricing as of Oct 22.",
+      "summary": "CEO Sam Blond announced Agent Matrix: goal-seeking agents working together 24/7 to accelerate revenue growth; early access by application (also on LinkedIn: https://www.linkedin.com/posts/sam-blond-791026b_today-monaco-is-launching-agent-matrix-activity-7518702749442813952-Wmzi). Co-founder Shek Viswanathan (LinkedIn https://www.linkedin.com/feed/update/urn:li:activity:7518785430322929666/) says it includes Monaco's own prebuilt agents plus build-your-own (examples: lead routing, inline call/email coaching in Slack, pre-meeting account research), an @monaco Slack bot to create/run/monitor agents, a custom harness with shared memory, outcome tracking and feedback loops, and sales experts in R&D labeling outcomes. Claims 25\u201335% response rates from re-engaged cold warm leads (company claim; X https://x.com/abishekv/status/2112996547235557782). No product page or pricing as of Oct 22.",
       "source_type": "social"
     },
     {
@@ -60,5 +67,5 @@
     "conversation intelligence",
     "SalesQA"
   ],
-  "notes": "Domain: monaco.com (NOT monaco.ai). Sep 28 refresh: added Overlayy acquisition Sep 4 (critical missing history) — FinanceWire/CIOL/Overlayy PR. Outside Today window. Series B May 12 and Feb launch remain durable. LinkedIn GA (~Aug 25) login-walled. Sep 29 scan: no primary in-window company signal."
+  "notes": "Domain: monaco.com (NOT monaco.ai). Sep 28 refresh: added Overlayy acquisition Sep 4 (critical missing history) \u2014 FinanceWire/CIOL/Overlayy PR. Outside Today window. Series B May 12 and Feb launch remain durable. LinkedIn GA (~Aug 25) login-walled. Sep 29 scan: no primary in-window company signal."
 }

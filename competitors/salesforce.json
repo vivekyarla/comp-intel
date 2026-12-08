@@ -2,9 +2,23 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-08",
+      "title": "Agent registration / personal agents reach Dec 8 GA date; metering not started",
+      "url": "https://roimconsulting.com/blog/salesforce-agent-registration-personal-agents/",
+      "summary": "Dec 8 is the scheduled GA for personal agents, agent registration, Agent Identity and Scoped Access (Headless Toolkit, agents acting for one employee). Existing personal agents must be registered by Mar 8, 2027; registration replaces External Client App setup; presenting an agent as an ordinary integration is not permitted under terms. Included actions per user/month: 200 (Starter/Pro Suite), 500 (Enterprise/Unlimited), 5,000 (Core/Advanced), 12,500 (Max/Agentforce 1). Seatless agents: $0.01 standard / $0.10 advanced action via Flex Credits once metered; metering only after 30 days' written notice. Targets: Salesforce in Claude Dec 14, Premium Agentic Security Jan 21, enterprise/partner agents Feb 2027. As of Dec 8 morning no Salesforce GA announcement in the newsroom; ROIM Consulting (Dec 8, this url) says registration is live. Salesforce rollout post: https://www.salesforce.com/news/stories/agents-pricing-packaging-update/ . Help article: https://help.salesforce.com/s/articleView?id=005360285&language=en_US&type=1",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Q3 FY27 investor webinar: agent pricing fully live in Q1; third-party agents pay for infrastructure",
+      "url": "https://stockanalysis.com/stocks/crm/transcripts/825762-investor-update/",
+      "summary": "Dec 7 webinar (Miguel Milano, Alexa Vignone, Patrick Stokes). Vignone: new pricing fully launched and operationalized in Q1. Milano: Salesforce's own agents use the infrastructure free; third-party agents must pay, a 'third mega motion' not necessarily fully baked into the $63B FY2030 target; 50% of Agentforce bookings come from customers 'refilling the tank' (Flex Credits); 'hyperscaler for work'. Q3 top-10 deal TCV +175% to $1.6B; 7 of top 10 included new seats. Stokes: seatless actions cost more because of compute/inference cost. No Agentforce ARR figure given. Event: https://investor.salesforce.com/events-and-presentations/events/event-details/2026/Q3-FY27-Webinar-Customer-Success--Monetization-2026-6Z_Wmr4hIO/default.aspx",
+      "source_type": "investor"
+    },
     {
       "date": "2026-12-07",
       "title": "Hunter sales agent detailed; broad availability Q1 2027 (was Nov '26 GA)",

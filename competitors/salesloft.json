@@ -2,9 +2,16 @@
   "name": "Salesloft",
   "slug": "salesloft",
   "website": "https://www.salesloft.com/",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-08",
   "positioning": "Revenue Orchestration via the Predictive Revenue System (Clari + Salesloft): connects forecasting intelligence with seller execution, Conversation Intelligence, and MCP Server exposing revenue context to external AI tools. Roadmap language: Agentic Forecasting, Agentic Playbook, Context Intelligence.",
   "recent": [
+    {
+      "date": "2026-12-08",
+      "title": "ChatGPT plugin launched; MCP write-back early access targeted December",
+      "url": "https://www.globenewswire.com/news-release/2026/12/08/3417304/0/en/salesloft-announces-chatgpt-plugin-bringing-live-revenue-intelligence-into-ai-workflows.html",
+      "summary": "Dec 8 press release: enhanced Salesloft plugin available in the ChatGPT plugin directory (requires ChatGPT Business/Enterprise + Salesloft entitlement); side panel shows deal stage/value/close date, buying groups, conversations, AI call summaries, pipeline risk; built on Salesloft MCP Server and respects Salesloft permissions; admins control who connects. MCP write-back (supported agents create cadences, add contacts within role permissions, contact restrictions, enrollment safeguards) targeted for December 2026 early access via account team; broader lifecycle write-back in 2027. Quotes: Rajesh Krishnaswami (CPTO), Brian Benfer (CRO), Arpan Shah (OpenAI). Coverage: https://www.unite.ai/salesloft-chatgpt-deal-panel-mcp-write-back/",
+      "source_type": "press"
+    },
     {
       "date": "2026-12-07",
       "title": "Public pricing & packaging page published",
