@@ -2,9 +2,23 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-09",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-09",
+      "title": "Geminiforce with Google Cloud: Salesforce in Gemini beta",
+      "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+      "summary": "Dec 9 release: expanded Google Cloud partnership connecting Salesforce, Slack and Tableau with the Gemini agent. Salesforce in Gemini (plugin with prebuilt sales skills; briefs, decks, follow-ups from live Salesforce data; every update approved by the employee within Salesforce permissions): beta now. Slack context in Gemini: today; Gemini in Slack: coming soon. Tableau in Gemini: available now. KPMG strategic design partner (20+ use cases). Quotes: Karthik Narain (Google Cloud), Miguel Milano. Google's same-day Gemini agent expansion: https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Hunter outbound sales agent in pilot; beta Q1 2027",
+      "url": "https://x.com/salesforce/status/2130466412128833560",
+      "summary": "Dec 8 @salesforce post: Hunter spots new buyers, researches prospects and drafts outreach; now in pilot, beta coming Q1 2027. Previously listed in Winter '27 release highlights as Hunter (Sales Agent). Still no newsroom notice (as of Dec 9 morning) that agent registration went GA on Dec 8, and no metering notice.",
+      "source_type": "social"
+    },
     {
       "date": "2026-12-08",
       "title": "Agent registration / personal agents reach Dec 8 GA date; metering not started",

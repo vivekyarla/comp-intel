@@ -1,41 +1,37 @@
 {
-  "as_of": "2026-12-08 morning ~8:50 AM PT",
-  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Mon Dec 7 after the morning run – Tue Dec 8 morning PT",
+  "as_of": "2026-12-09 morning ~8:50 AM PT",
+  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Tue Dec 8 after the morning run – Wed Dec 9 morning PT",
   "meaningful_signal": true,
   "market_briefing": {
-    "lede": "Today is Salesforce's GA date for agent registration: any agent working in Salesforce must carry its own identity, personal agents already in use have until March 8, 2027 to register, and no agent action is metered yet. On Dec 7 Salesforce told investors that selling its platform to third-party agents is a new monetization motion, while Salesloft and Intuit shipped their apps inside ChatGPT and Claude today.",
+    "lede": "Google opened its Gemini agent to businesses worldwide this morning, and Salesforce launched Salesforce in Gemini in beta the same day, adding Gemini to the Claude, ChatGPT, Copilot and AWS Quick connections it already offers. Sales vendors are now putting numbers on that shift: Outreach says monthly MCP credit usage grew 22x from August to November.",
     "bullets": [
       {
-        "text": "Salesforce's rollout lists Dec 8 GA for personal agents and agent registration, Dec 14 for Salesforce in Claude, Jan 21 for Premium Agentic Security and February for enterprise and partner agents. Metering of agent actions starts only after 30 days' written notice. As of this morning Salesforce's newsroom had no new GA notice; a consultancy, ROIM, wrote today that registration is live.",
+        "text": "In Salesforce in Gemini, sellers can build briefs, decks and follow-ups from live Salesforce data, and every Salesforce update needs the employee's approval before it is saved. Google's Gemini agent also adds \"minis\", coworker agents with their own identity, and lets admins add Anthropic's Claude models now, with OpenAI models in preview next week.",
         "cites": [
           {
             "label": "Salesforce",
-            "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+            "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/"
           },
           {
-            "label": "Salesforce Help",
-            "url": "https://help.salesforce.com/s/articleView?id=005360285&language=en_US&type=1"
-          },
-          {
-            "label": "ROIM Consulting",
-            "url": "https://roimconsulting.com/blog/salesforce-agent-registration-personal-agents/"
+            "label": "Google",
+            "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
           }
         ]
       },
       {
-        "text": "Pricing models for agent work are splitting further. Salesforce charges agents with no seat behind them $0.01 or $0.10 per action. Monaco's Dec 7 post sets out a $10,000 credit commit with no seat or platform fees, and a Nooks post today says buyers should compare cost per meeting or per deal advanced, not price per token.",
+        "text": "Outreach reports 545% year-over-year growth in AI ARR for Q3, and its MCP server now runs in Claude, ChatGPT, Codex, Copilot, Gemini and Agentforce. Each MCP tool call costs 0.10 Outreach credits. Clay's new $50-a-month Flex plan can also be run from Claude Code or Codex through the Clay CLI.",
         "cites": [
           {
-            "label": "Salesforce",
-            "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+            "label": "Business Wire",
+            "url": "https://www.morningstar.com/news/business-wire/20261209681368/outreach-ai-arr-grows-545-year-over-year-as-agentic-ai-becomes-the-engine-of-growth"
           },
           {
-            "label": "Monaco",
-            "url": "https://www.monaco.com/blog/monaco-pricing-vs-per-seat-crm"
+            "label": "Outreach",
+            "url": "https://www.outreach.ai/outreach-ai-action-summary"
           },
           {
-            "label": "Nooks",
-            "url": "https://www.nooks.ai/blog-posts/price-per-token-sales-ai-costs"
+            "label": "Clay",
+            "url": "https://www.clay.com/blog/introducing-flex"
           }
         ]
       }
@@ -43,247 +39,235 @@
   },
   "biggest_ai_news": [
     {
-      "title": "OpenAI, Microsoft, NVIDIA and Notion pledge portable agent context",
-      "body": "Dec 7 letter: the four commit to adopt and extend MCP, AGENTS.md, Agent Skills and Agent Plugins so skills, instructions and knowledge bases move between agents. Conversation histories and memories can stay private to each platform. No timeline or first spec has been published, and Anthropic is not listed.",
+      "title": "Google opens the Gemini agent to businesses worldwide",
+      "body": "Dec 9: Sundar Pichai said the agent now works inside Google Workspace, including Gmail, and connects to Jira, Microsoft 365, Salesforce, ServiceNow and Slack. It adds \"minis\" (in preview), coworker agents that have their own identity; team minis also get their own Workspace accounts. Admins can add Claude Opus 5.5 and Sonnet 5.5 today, and OpenAI models arrive in preview next week. Google says it has sold more than 100 million seats for knowledge work across its AI services.",
       "new": true,
       "cites": [
         {
-          "label": "Interoperable Context",
-          "url": "https://interoperable-context.org"
-        },
-        {
-          "label": "The Verge",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect"
+          "label": "Google",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
         }
       ]
     },
     {
-      "title": "QuickBooks now works inside Claude",
-      "body": "Dec 8: Intuit's QuickBooks plugin is GA for all US Claude users, and Intuit Accountant Suite is in beta. Users can categorize transactions, reconcile accounts and manage bills, approving every change before it is recorded. Intuit says it is the first time its customers can work in their general ledger through an AI partner.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Intuit",
-          "url": "https://quickbooks.intuit.com/r/news/intuit-and-anthropic-announce-quickbooks-in-claude/"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI signs multiyear ChatGPT and Codex deal with Millennium",
-      "body": "Dec 8: the investment firm is expanding access to ChatGPT and Codex, and OpenAI's applied AI engineers will keep working with its teams.",
+      "title": "OpenAI details a Codex-assisted response to the .NET \"NemesIIS\" flaw",
+      "body": "Dec 8: Searchlight Cyber found the flaw using Codex and OpenAI's Daybreak models. On the Exchange server OpenAI tested, attackers could run code without signing in; on SharePoint they needed edit rights. The flaw was reported to Microsoft and CISA. Microsoft has released a patch and says the flaw affects more than Exchange and SharePoint.",
       "new": true,
       "cites": [
         {
           "label": "OpenAI",
-          "url": "https://openai.com/index/millennium-expands-openai-access/"
+          "url": "https://openai.com/index/vulnerability-response-with-ai"
         }
       ]
     }
   ],
   "what_changed": [
     {
-      "title": "Salesforce agent registration reaches its Dec 8 GA date; metering not started",
-      "body": "Salesforce's schedule makes Dec 8 GA for personal agents, agent registration, Agent Identity and Scoped Access through the Headless Toolkit. Each registered agent gets its own identity, scoped access and an activity record. Registration replaces the External Client App setup, and passing an agent off as an ordinary integration breaks Salesforce's terms. Editions include 200 to 12,500 agent actions per user per month. Salesforce will give at least 30 days' notice before it meters agent actions. As of this morning there was no Salesforce announcement that GA had shipped; ROIM Consulting wrote today that registration is live. Agent Memory has been GA since Dec 3.",
+      "title": "Salesforce and Google launch Geminiforce; Salesforce in Gemini is in beta",
+      "body": "Dec 9: Salesforce in Gemini, a plugin for the Gemini agent, is in beta now. It includes prebuilt sales skills, and sellers can create customer briefs, pitch decks and meeting follow-ups from live Salesforce data. Every Salesforce update is approved by the employee before it is saved and stays within their Salesforce permissions. Slack business context is available in Gemini today, Gemini in Slack is \"coming soon\", and Tableau in Gemini is available now. KPMG is a design partner and has identified more than 20 use cases. Separately, on Dec 8 Salesforce said Hunter, an outbound agent that finds buyers, researches prospects and drafts outreach, is in pilot, with a beta coming in Q1 2027.",
       "new": true,
       "cites": [
         {
           "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+          "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/"
         },
         {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/"
-        },
-        {
-          "label": "Salesforce Help",
-          "url": "https://help.salesforce.com/s/articleView?id=005360285&language=en_US&type=1"
-        },
-        {
-          "label": "ROIM Consulting",
-          "url": "https://roimconsulting.com/blog/salesforce-agent-registration-personal-agents/"
+          "label": "Salesforce on X",
+          "url": "https://x.com/salesforce/status/2130466412128833560"
         }
       ]
     },
     {
-      "title": "Salesforce investor webinar: agent pricing fully live in Q1",
-      "body": "Dec 7 webinar: CRO Alexa Vignone said the new pricing will be fully launched and operational in Q1. COO Miguel Milano said Agentforce works for free on Salesforce's infrastructure while third-party agents must pay to use it, a lever \"not necessarily fully baked\" into the $63B FY2030 revenue target. He also said 50% of Agentforce bookings come from customers \"refilling the tank\". Q3's top 10 deals totaled $1.6B in contract value, up 175%, and seven of them included new seats. Patrick Stokes said actions cost more without a seat because the extra work costs Salesforce more to run. Salesforce gave no Agentforce ARR figure.",
+      "title": "Outreach: AI ARR up 545% year over year; MCP credit usage up 22x",
+      "body": "Dec 9 press release: Outreach's AI ARR grew 545% year over year in Q3 and 51% quarter over quarter, and monthly MCP credit usage rose 22x from August to November. It says AI agents now drive most of its revenue growth, and that agents have updated more than 16 million account fields. In seven months Outreach added more than 60 tools to its MCP server and 26 connectors and integrations. The server is available in Claude, ChatGPT, Codex, Amazon Bedrock, Microsoft Copilot, Gemini and Salesforce Agentforce. Outreach names customer MarginEdge, which replaced Gong with Outreach Kaia. Outreach gave no absolute ARR figure. Its price list charges 0.10 credits per MCP tool call.",
       "new": true,
       "cites": [
         {
-          "label": "Transcript",
-          "url": "https://stockanalysis.com/stocks/crm/transcripts/825762-investor-update/"
+          "label": "Business Wire",
+          "url": "https://www.morningstar.com/news/business-wire/20261209681368/outreach-ai-arr-grows-545-year-over-year-as-agentic-ai-becomes-the-engine-of-growth"
         },
         {
-          "label": "Salesforce IR",
-          "url": "https://investor.salesforce.com/events-and-presentations/events/event-details/2026/Q3-FY27-Webinar-Customer-Success--Monetization-2026-6Z_Wmr4hIO/default.aspx"
+          "label": "Outreach",
+          "url": "https://www.outreach.ai/outreach-ai-action-summary"
         }
       ]
     },
     {
-      "title": "Salesloft launches its ChatGPT plugin; MCP write-back in early access this month",
-      "body": "Dec 8 press release: the plugin is live in the ChatGPT plugin directory for ChatGPT Business or Enterprise customers with the right Salesloft entitlement. Its side panel shows deals, buying groups, call summaries and pipeline risk, and users only see what Salesloft permissions allow. MCP write-back, which lets supported agents create cadences and add contacts within existing permissions and enrollment safeguards, is targeted for early access in December, with more workflows in 2027. The Deal Briefing panel was first listed in the Dec 1 release notes.",
+      "title": "Clay launches Flex, a $50-a-month plan",
+      "body": "Dec 8 launch post and blog: Flex is billed monthly and includes 500 data credits and 3,000 actions, every marketplace data provider, Claygent and the global agent, Sequencer for up to 1,000 leads a month, Workflows, and CLI, API and MCP access. Clay estimates one month covers about 2,500 work-email lookups or about 150 fully enriched contacts. Users can top up, and unused credits roll over for one month. Clay pitches it at founders, small teams and individuals doing low-volume outbound.",
       "new": true,
       "cites": [
         {
-          "label": "GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417304/0/en/salesloft-announces-chatgpt-plugin-bringing-live-revenue-intelligence-into-ai-workflows.html"
+          "label": "Clay",
+          "url": "https://www.clay.com/blog/introducing-flex"
         },
         {
-          "label": "Unite.AI",
-          "url": "https://www.unite.ai/salesloft-chatgpt-deal-panel-mcp-write-back/"
-        }
-      ]
-    },
-    {
-      "title": "Monaco spells out usage-only pricing",
-      "body": "Dec 7 blog and pricing page: one plan starting with a $10,000 commit, paid at signing for 1,000,000 credits at one cent each, then monthly usage. There are no seat or platform fees, users and agents are unlimited, credits roll over month to month and there is no commitment beyond the first $10,000. Monaco says the commit covers about three months for most customers and includes a pre-built TAM and a forward-deployed AE. This is the first time the tracker has recorded the terms; when the pricing page first went public is unconfirmed.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Monaco blog",
-          "url": "https://www.monaco.com/blog/monaco-pricing-vs-per-seat-crm"
-        },
-        {
-          "label": "Monaco pricing",
-          "url": "https://www.monaco.com/pricing"
+          "label": "Clay on X",
+          "url": "https://x.com/clay/status/2130366589849436571"
         }
       ]
     }
   ],
-  "quiet_note": "No launch, funding, M&A or pricing change from Gong, Clay or Outreach dated Dec 7 – Dec 8. Clay's Dec 7 X post about \"a new era\" announced only a new profile picture, and no announcement accompanied it.",
+  "quiet_note": "No launch, funding, M&A or pricing change from Gong, Nooks, Salesloft or Monaco dated Dec 8 – Dec 9. Salesforce's newsroom still has no notice that agent registration went GA, and no metering notice has been posted.",
   "market_direction": [
     {
       "kind": "up",
-      "label": "Accelerating (agent identity as the price of entry)",
-      "text": "Salesforce requires every agent to register and identify itself from Dec 8. Salesloft's and Intuit's new plugins also act only within existing user permissions and approvals."
+      "label": "Accelerating (AI workspaces as the front end for CRM)",
+      "text": "Salesforce in Gemini (beta) joins Salesforce's plugins for Claude, ChatGPT, Copilot and AWS Quick. Outreach's MCP server is listed in seven AI platforms."
     },
     {
       "kind": "up",
-      "label": "Accelerating (vendor apps inside ChatGPT and Claude)",
-      "text": "Salesloft (ChatGPT) and QuickBooks (Claude) launched Dec 8, and Salesforce in Claude is targeted for Dec 14."
+      "label": "Accelerating (MCP usage as billable volume)",
+      "text": "Outreach reports 22x growth in monthly MCP credit usage and charges per tool call. Salesforce will meter seatless agent actions once it gives notice."
     },
     {
       "kind": "new",
-      "label": "New (cross-vendor standards for skills and context)",
-      "text": "OpenAI, Microsoft, NVIDIA and Notion committed to portable skills, instructions and knowledge bases built on MCP, AGENTS.md and Agent Skills (Dec 7)."
+      "label": "New (coworker agents with their own accounts)",
+      "text": "Google's team minis get their own identity and Workspace accounts (Dec 9). Salesforce's registration also gives every agent its own identity."
     },
     {
       "kind": "flat",
       "label": "Holding (seat vs usage pricing split)",
-      "text": "Salesforce includes action allowances with seats and meters seatless agents, Monaco charges for usage with no seats, and Salesloft prices by seat. No convergence yet."
+      "text": "Clay adds a $50 monthly plan with top-ups alongside Monaco's usage-only commit and Salesforce's seat allowances. No convergence."
     }
   ],
   "language_pulse": [
     {
-      "term": "Hyperscaler for work",
-      "gloss": "Miguel Milano's description of Salesforce selling its platform to third-party agents (Dec 7)."
+      "term": "Geminiforce",
+      "gloss": "The name of the expanded Salesforce–Google Cloud partnership that brings Salesforce, Slack and Tableau into the Gemini agent (Dec 9)."
     },
     {
-      "term": "Refilling the tank",
-      "gloss": "Milano's phrase for repeat Flex Credit purchases, which he said make up 50% of Agentforce bookings (Dec 7)."
+      "term": "Minis",
+      "gloss": "Google's coworker agents inside the Gemini agent, for personal or team tasks, each with its own identity (Dec 9)."
     },
     {
-      "term": "Interoperable context",
-      "gloss": "Skills, instructions, knowledge bases and artifacts that move between agents; the name of the Dec 7 letter."
+      "term": "Headless architecture",
+      "gloss": "Outreach's term for running its agent workflows inside other AI tools through MCP (Dec 9)."
     },
     {
-      "term": "MCP write-back",
-      "gloss": "Salesloft's term for agents creating cadences and adding contacts through its MCP server (Dec 8)."
-    },
-    {
-      "term": "Cost per outcome",
-      "gloss": "Nooks' alternative to price per token: AI spend per qualified meeting or per deal advanced (Dec 8)."
+      "term": "Vertical harness",
+      "gloss": "Monaco co-founder Shek Viswanathan's term, used with \"skills\", for what revenue software needs beyond a system of record (Dec 8)."
     }
   ],
   "competitive_moves": [
     {
       "company": "Salesforce",
       "slug": "salesforce",
-      "text": "Agent registration and personal agents reach their Dec 8 GA date, with metering after 30 days' notice. At the Dec 7 webinar it said agent pricing will be fully live in Q1.",
+      "text": "Launches Salesforce in Gemini in beta as part of Geminiforce with Google Cloud (Dec 9). Its Hunter outbound agent is in pilot, with a beta in Q1 2027 (Dec 8).",
       "cites": [
         {
           "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+          "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/"
         },
         {
-          "label": "Transcript",
-          "url": "https://stockanalysis.com/stocks/crm/transcripts/825762-investor-update/"
+          "label": "Salesforce on X",
+          "url": "https://x.com/salesforce/status/2130466412128833560"
         }
       ]
     },
     {
-      "company": "Salesloft",
-      "slug": "salesloft",
-      "text": "ChatGPT plugin with a live deal panel is available now; MCP write-back for cadences and contacts goes to early access in December (Dec 8).",
+      "company": "Outreach",
+      "slug": "outreach",
+      "text": "Reports Q3 AI ARR up 545% year over year and monthly MCP credit usage up 22x from August to November (Dec 9).",
       "cites": [
         {
-          "label": "GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417304/0/en/salesloft-announces-chatgpt-plugin-bringing-live-revenue-intelligence-into-ai-workflows.html"
+          "label": "Business Wire",
+          "url": "https://www.morningstar.com/news/business-wire/20261209681368/outreach-ai-arr-grows-545-year-over-year-as-agentic-ai-becomes-the-engine-of-growth"
         }
       ]
     },
     {
-      "company": "Monaco",
-      "slug": "monaco",
-      "text": "Publishes pricing terms: $10,000 credit commit, usage after that, no seats (Dec 7).",
+      "company": "Clay",
+      "slug": "clay",
+      "text": "Launches Flex, a $50-a-month entry plan with credits, Sequencer and agent and CLI access (Dec 8).",
       "cites": [
         {
-          "label": "Monaco blog",
-          "url": "https://www.monaco.com/blog/monaco-pricing-vs-per-seat-crm"
-        }
-      ]
-    },
-    {
-      "company": "Nooks",
-      "slug": "nooks",
-      "text": "Blog argues that price per token misstates sales AI costs and recommends cost per meeting or per deal advanced (Dec 8).",
-      "cites": [
-        {
-          "label": "Nooks",
-          "url": "https://www.nooks.ai/blog-posts/price-per-token-sales-ai-costs"
+          "label": "Clay",
+          "url": "https://www.clay.com/blog/introducing-flex"
         }
       ]
     }
   ],
   "watch": [
     {
-      "title": "Salesforce GA confirmation, then Salesforce in Claude on Dec 14",
-      "body": "Watch for Salesforce to confirm that registration is live, and for the first 30-day metering notice, which would set the earliest date agent actions are billed. Also watch whether Gong, Outreach, Clay or Nooks announce registered-agent support before enterprise and partner agents go GA in February. Salesforce in Claude is targeted for Dec 14 and Salesloft's MCP write-back for early access this month.",
+      "title": "Salesforce in Claude on Dec 14, and OpenAI models in the Gemini agent next week",
+      "body": "Salesforce in Claude is targeted for GA on Dec 14, and OpenAI models are due in preview inside the Gemini agent next week. Also watch for Salesforce's first 30-day metering notice for agent actions, which would set the earliest date seatless agents are billed.",
       "cites": [
         {
           "label": "Salesforce",
           "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
         },
         {
-          "label": "Salesforce Help",
-          "url": "https://help.salesforce.com/s/articleView?id=005360285&language=en_US&type=1"
-        },
-        {
-          "label": "GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/08/3417304/0/en/salesloft-announces-chatgpt-plugin-bringing-live-revenue-intelligence-into-ai-workflows.html"
+          "label": "Google",
+          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
         }
       ]
     }
   ],
   "interpretation": {
-    "fact": "Dec 8 is Salesforce's scheduled GA date for agent registration and personal agents. Metering of agent actions requires 30 days' notice first, and as of this morning Salesforce had not announced that GA shipped. At the Dec 7 webinar Salesforce said agent pricing will be fully live in Q1 and that third-party agents will pay to use its infrastructure. Salesloft launched its ChatGPT plugin and set MCP write-back for December early access. Monaco published its $10,000-commit, no-seat pricing. OpenAI, Microsoft, NVIDIA and Notion pledged portable agent context, and Intuit launched QuickBooks in Claude.",
-    "interpretation": "Salesforce is turning API access into a product with its own pricing: registration is free now, but seatless agents will be billed per action from Q1. Any vendor whose agents write to Salesforce on behalf of the company rather than one user is likely to face that charge. Salesloft's write-back and Intuit's approve-every-change design suggest vendors expect buyers to want agents that write data inside existing permission models, not just read it."
+    "fact": "Google opened the Gemini agent to businesses worldwide on Dec 9, and Salesforce launched Salesforce in Gemini in beta, with every update approved by the employee. Salesforce said its Hunter outbound agent is in pilot, with a beta in Q1 2027. Outreach reported Q3 AI ARR up 545% year over year and monthly MCP credit usage up 22x since August, and it charges 0.10 credits per MCP tool call. Clay launched a $50-a-month Flex plan that can be run from Claude Code or Codex.",
+    "interpretation": "The general AI workspaces (Gemini, Claude, ChatGPT, Copilot) are becoming where sellers work, and sales vendors are competing on how much of their product works inside them. Outreach's growth figures suggest MCP traffic from those workspaces is now a billable revenue line rather than just an integration. Clay's $50 plan, usable from coding agents, lowers the entry price for teams that build their own GTM workflows."
   },
   "feed": [
     {
-      "company": "Nooks",
-      "slug": "nooks",
+      "company": "Salesforce",
+      "slug": "salesforce",
       "author": {
-        "name": "Nooks",
-        "handle": "linkedin.com/company/nooksapp",
-        "url": "https://www.linkedin.com/company/nooksapp/"
+        "name": "Salesforce",
+        "handle": "@salesforce",
+        "url": "https://x.com/salesforce"
       },
       "kind": "company",
-      "source": "LinkedIn",
-      "ts": "2026-12-07T10:46:56-08:00",
+      "source": "X",
+      "ts": "2026-12-09T06:32:16-08:00",
+      "category": "partnership",
+      "summary": "Salesforce introduced Geminiforce with Google Cloud: Salesforce context and sales workflows in the Gemini agent, Slack and Gemini working across each other, and Tableau data in Gemini, with every Salesforce update approved by the user.",
+      "url": "https://x.com/salesforce/status/2130671878368829536"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce",
+        "handle": "@salesforce",
+        "url": "https://x.com/salesforce"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-08T16:55:49-08:00",
+      "category": "launch",
+      "summary": "Salesforce said Hunter, an outbound sales agent that spots new buyers, researches prospects and drafts outreach, is in pilot, with a beta coming in Q1 2027.",
+      "url": "https://x.com/salesforce/status/2130466412128833560"
+    },
+    {
+      "company": "Monaco",
+      "slug": "monaco",
+      "author": {
+        "name": "Shek Viswanathan",
+        "handle": "@abishekv",
+        "url": "https://x.com/abishekv"
+      },
+      "kind": "founder",
+      "source": "X",
+      "ts": "2026-12-08T10:50:05-08:00",
       "category": "take",
-      "summary": "Nooks said its 2027 sales plan takes it from 45 AEs to 130, built as one human + agent team; its CRO and VP of RevOps walk through the capacity model live on Dec 8 at 9 AM PT.",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535776880357003264/"
+      "summary": "Monaco co-founder Shek Viswanathan argued that CRMs and systems of record will become commodity infrastructure and that revenue software should do the research, outreach and pipeline work itself.",
+      "url": "https://x.com/abishekv/status/2130374371386720414"
+    },
+    {
+      "company": "Clay",
+      "slug": "clay",
+      "author": {
+        "name": "Clay",
+        "handle": "@clay",
+        "url": "https://x.com/clay"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-08T10:19:09-08:00",
+      "category": "pricing",
+      "summary": "Clay introduced Flex, a $50-a-month plan for building lists, finding emails and mobile numbers and sending campaigns with Sequencer, from Clay's global agent or via the Clay CLI in Claude Code or Codex.",
+      "url": "https://x.com/clay/status/2130366589849436571"
     }
   ]
 }

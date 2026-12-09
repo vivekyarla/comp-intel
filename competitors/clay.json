@@ -2,9 +2,16 @@
   "name": "Clay",
   "slug": "clay",
   "website": "https://www.clay.com/",
-  "as_of": "2026-12-02",
+  "as_of": "2026-12-09",
   "positioning": "GTM infrastructure for growth: data marketplace + Audiences data layer, Claygents/Account Agents, Workflows orchestration, and execution (sequencer/ads). Positions as AI growth engine / self-learning revenue engine for GTM engineers \u2014 not classic AI SDR or AI CRM.",
   "recent": [
+    {
+      "date": "2026-12-08",
+      "title": "Flex: $50/month plan",
+      "url": "https://www.clay.com/blog/introducing-flex",
+      "summary": "Dec 8 launch (X: https://x.com/clay/status/2130366589849436571): $50/month billed monthly; 500 data credits + 3,000 actions; all marketplace data providers with pay-on-find waterfalls; Claygent and global agent; Sequencer up to 1,000 leads/month; Workflows (no table limits); CLI, API and MCP access (usable from Claude Code, Codex). Est. per month: ~2,500 work emails, ~1,000 contacts found/validated/sequenced, ~250 mobiles, ~150 fully enriched contacts. Top-ups and auto top-up; unused credits roll over one month. Aimed at founders, small teams, low-volume outbound; Launch and Growth for daily outbound.",
+      "source_type": "pricing"
+    },
     {
       "date": "2026-12-02",
       "title": "Clay Workflows generally available",

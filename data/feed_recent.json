@@ -1,7 +1,67 @@
 {
-  "as_of": "2026-12-08T08:47:23.318899-08:00",
+  "as_of": "2026-12-09T08:46:07.960770-08:00",
   "days": 14,
   "items": [
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce",
+        "handle": "@salesforce",
+        "url": "https://x.com/salesforce"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-09T06:32:16-08:00",
+      "category": "partnership",
+      "summary": "Salesforce introduced Geminiforce with Google Cloud: Salesforce context and sales workflows in the Gemini agent, Slack and Gemini working across each other, and Tableau data in Gemini, with every Salesforce update approved by the user.",
+      "url": "https://x.com/salesforce/status/2130671878368829536"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce",
+        "handle": "@salesforce",
+        "url": "https://x.com/salesforce"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-08T16:55:49-08:00",
+      "category": "launch",
+      "summary": "Salesforce said Hunter, an outbound sales agent that spots new buyers, researches prospects and drafts outreach, is in pilot, with a beta coming in Q1 2027.",
+      "url": "https://x.com/salesforce/status/2130466412128833560"
+    },
+    {
+      "company": "Monaco",
+      "slug": "monaco",
+      "author": {
+        "name": "Shek Viswanathan",
+        "handle": "@abishekv",
+        "url": "https://x.com/abishekv"
+      },
+      "kind": "founder",
+      "source": "X",
+      "ts": "2026-12-08T10:50:05-08:00",
+      "category": "take",
+      "summary": "Monaco co-founder Shek Viswanathan argued that CRMs and systems of record will become commodity infrastructure and that revenue software should do the research, outreach and pipeline work itself.",
+      "url": "https://x.com/abishekv/status/2130374371386720414"
+    },
+    {
+      "company": "Clay",
+      "slug": "clay",
+      "author": {
+        "name": "Clay",
+        "handle": "@clay",
+        "url": "https://x.com/clay"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-08T10:19:09-08:00",
+      "category": "pricing",
+      "summary": "Clay introduced Flex, a $50-a-month plan for building lists, finding emails and mobile numbers and sending campaigns with Sequencer, from Clay's global agent or via the Clay CLI in Claude Code or Codex.",
+      "url": "https://x.com/clay/status/2130366589849436571"
+    },
     {
       "company": "Nooks",
       "slug": "nooks",
@@ -354,40 +414,6 @@
       "category": "funding",
       "summary": "Marc Benioff posted Salesforce's Cyber Week day-one numbers: 5.57M agent conversations and actions, 2.8 trillion Zero Copy rows accessed, 6.9B messages and $554M in Commerce GMV.",
       "url": "https://x.com/Benioff/status/2125704255931851162"
-    },
-    {
-      "company": "Gong",
-      "slug": "gong",
-      "author": {
-        "name": "Gong",
-        "handle": "linkedin.com/company/gong-io",
-        "url": "https://www.linkedin.com/company/gong-io/"
-      },
-      "kind": "company",
-      "source": "LinkedIn",
-      "ts": "2026-11-24T16:01:11.423000-08:00",
-      "category": "launch",
-      "summary": "Gong is now available in Korean, with more languages coming.",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531144922469445632/"
-    },
-    {
-      "company": "Nooks",
-      "slug": "nooks",
-      "author": {
-        "name": "Nooks",
-        "handle": "linkedin.com/company/nooksapp",
-        "url": "https://www.linkedin.com/company/nooksapp/"
-      },
-      "kind": "company",
-      "source": "LinkedIn",
-      "ts": "2026-11-24T13:41:20.585000-08:00",
-      "category": "launch",
-      "summary": "Nooks launched Org Charts, where its deal agents map the whole buying committee, and Warm Intros, which tell reps who on their team can get them an introduction.",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7531109728744161281/",
-      "engagement": {
-        "reactions": 18,
-        "comments": 2
-      }
     }
   ]
 }

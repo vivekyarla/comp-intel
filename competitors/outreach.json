@@ -2,9 +2,16 @@
   "name": "Outreach",
   "slug": "outreach",
   "website": "https://www.outreach.ai/",
-  "as_of": "2026-12-07",
+  "as_of": "2026-12-09",
   "positioning": "Agentic AI platform for revenue teams / revenue orchestration: Omni conversational agent, Agent Studio, purpose-built AI agents (Meeting Prep, Deal, Revenue/Research), Kaia CI, forecasting \u2014 insight to governed action. Primary web domain is outreach.ai (outreach.io 301s there).",
   "recent": [
+    {
+      "date": "2026-12-09",
+      "title": "Results release: AI ARR +545% YoY in Q3; MCP credit usage 22x Aug\u2013Nov",
+      "url": "https://www.morningstar.com/news/business-wire/20261209681368/outreach-ai-arr-grows-545-year-over-year-as-agentic-ai-becomes-the-engine-of-growth",
+      "summary": "Dec 9 Business Wire release: AI ARR +545% YoY and +51% QoQ in Q3 (no absolute figure); monthly MCP credit usage up 22x Aug\u2013Nov; AI agents drive majority of revenue growth; core pipeline on Outreach $806B; agents updated 16M+ account fields; Kaia call analysis up 76% YoY. 60+ MCP server tools and 26 connectors/integrations in seven months; MCP server in Claude, ChatGPT, Codex, Amazon Bedrock/AWS Marketplace, Microsoft Copilot, Gemini, Salesforce Agentforce. Customer MarginEdge replaced Gong with Outreach Kaia and connects Outreach to Claude via MCP. Quotes: Karen Chastain (VP Strategic Partnerships), Abhijit Mitra (CEO). Price list (https://www.outreach.ai/outreach-ai-action-summary, updated Aug 13): MCP Server 0.10 Amplify credits per tool call. Original: https://www.businesswire.com/news/home/20261209681368/en/Outreach-AI-ARR-Grows-545-Year-Over-Year-as-Agentic-AI-Becomes-the-Engine-of-Growth",
+      "source_type": "press"
+    },
     {
       "date": "2026-12-07",
       "title": "Live on the ServiceNow Store",
