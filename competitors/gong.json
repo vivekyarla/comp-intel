@@ -2,9 +2,16 @@
   "name": "Gong",
   "slug": "gong",
   "website": "https://www.gong.io/",
-  "as_of": "2026-12-03",
+  "as_of": "2026-12-10",
   "positioning": "Gong markets itself as a Revenue AI Operating System (Revenue AI OS): conversation/interaction data via the Gong Revenue Graph, applications (Engage, Forecast, Enable, Agents), and an agentic execution layer (Gong Revenue Harness) for governed custom agents. Self-label is Revenue AI / Revenue AI OS, not AI SDR or AI CRM.",
   "recent": [
+    {
+      "date": "2026-12-09",
+      "title": "Business of GTM: Gong meters MCP analysis tools, transcripts free",
+      "url": "https://businessofgtm.com/articles/gong-mcp-claude-chatgpt-paid-seats",
+      "summary": "Dec 9 analysis: of Gong's nine documented MCP tools, five (incl. search_conversations, get_transcript) use no credits; ask_account, ask_deal, generate_brief and research_conversations draw on a pooled 2,000 credits per paid seat per year, charged by data analyzed (per Gong help pages updated Nov 17: https://help.gong.io/docs/how-mcp-server-tools-and-apis-consume-credits). Reports CEO Amit Bendov said on LinkedIn that dozens more tools (forecasting, engagement, enablement) are coming 'in a couple of weeks' (post date not verified). Interpretation is the publication's.",
+      "source_type": "press"
+    },
     {
       "date": "2026-12-03",
       "title": "Vendavo Quoting integration with Gong",

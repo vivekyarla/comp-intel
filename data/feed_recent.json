@@ -1,7 +1,37 @@
 {
-  "as_of": "2026-12-09T08:46:07.960770-08:00",
+  "as_of": "2026-12-10T08:51:06.072094-08:00",
   "days": 14,
   "items": [
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Marc Benioff",
+        "handle": "@Benioff",
+        "url": "https://x.com/Benioff"
+      },
+      "kind": "founder",
+      "source": "X",
+      "ts": "2026-12-09T17:59:34-08:00",
+      "category": "metrics",
+      "summary": "Marc Benioff said Slack is the agent infrastructure for the enterprise, running on the Salesforce Trust Layer, with 270,000+ agents built and 1 billion MCP tool calls a week.",
+      "url": "https://x.com/Benioff/status/2130844843790536938"
+    },
+    {
+      "company": "Clay",
+      "slug": "clay",
+      "author": {
+        "name": "Clay",
+        "handle": "@clay",
+        "url": "https://x.com/clay"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-09T09:32:27-08:00",
+      "category": "metrics",
+      "summary": "Clay's 2026 recap (CLAYBACK) counts 62 billion enrichments, 6 billion AI runs, more than 1 billion CRM updates and 383 million adds to outbound sequences on its platform this year.",
+      "url": "https://x.com/clay/status/2130717221219365138"
+    },
     {
       "company": "Salesforce",
       "slug": "salesforce",
@@ -399,21 +429,6 @@
       "category": "funding",
       "summary": "Marc Benioff posted Salesforce's Cyber Week day-two numbers: 12.6M Agentforce AI conversations and actions, 14B Marketing Cloud messages and $1.15B in Commerce GMV.",
       "url": "https://x.com/Benioff/status/2126067629836423582"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Marc Benioff",
-        "handle": "@Benioff",
-        "url": "https://x.com/Benioff"
-      },
-      "kind": "founder",
-      "source": "X",
-      "ts": "2026-11-25T13:32:42-08:00",
-      "category": "funding",
-      "summary": "Marc Benioff posted Salesforce's Cyber Week day-one numbers: 5.57M agent conversations and actions, 2.8 trillion Zero Copy rows accessed, 6.9B messages and $554M in Commerce GMV.",
-      "url": "https://x.com/Benioff/status/2125704255931851162"
     }
   ]
 }

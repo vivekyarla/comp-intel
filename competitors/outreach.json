@@ -2,9 +2,16 @@
   "name": "Outreach",
   "slug": "outreach",
   "website": "https://www.outreach.ai/",
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "positioning": "Agentic AI platform for revenue teams / revenue orchestration: Omni conversational agent, Agent Studio, purpose-built AI agents (Meeting Prep, Deal, Revenue/Research), Kaia CI, forecasting \u2014 insight to governed action. Primary web domain is outreach.ai (outreach.io 301s there).",
   "recent": [
+    {
+      "date": "2026-12-10",
+      "title": "AI Sales Agent Trust Index (buyer survey)",
+      "url": "https://www.outreach.ai/company/newsroom/new-research-reveals-ai-sales-agents-are-reshaping-b2b-buying-decisions-and-revenue-team-expectations",
+      "summary": "Dec 10 release: commissioned survey of 500 U.S. B2B buyers who have dealt with AI sales agents. 71% say a positive agent interaction made them likelier to choose a vendor; 95% expect disclosure, 65% received it upfront; 93% want a way to give feedback; 94% want the option of a human; 56% trust agents to recommend solutions, 14% to finalize a purchase; 53% would drop a vendor after conflicting agent/human info; C-suite 90% vs associates 50% on positive influence. Quote: Abhijit Mitra (CEO). Also Dec 10: WeekCRM summarizes an Outreach LinkedIn post on ServiceNow (SDR team 300 to 1,500 users over two years; 30%+ opportunity conversion; scaling Kaia coaching): https://www.weekcrm.com/news/2026-12-10-outreach-reports-30-opportunity-conversion-at-servicenow",
+      "source_type": "press"
+    },
     {
       "date": "2026-12-09",
       "title": "Results release: AI ARR +545% YoY in Q3; MCP credit usage 22x Aug\u2013Nov",

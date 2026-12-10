@@ -1,37 +1,37 @@
 {
-  "as_of": "2026-12-09 morning ~8:50 AM PT",
-  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Tue Dec 8 after the morning run – Wed Dec 9 morning PT",
+  "as_of": "2026-12-10 morning ~9:15 AM PT",
+  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Wed Dec 9 after the morning run – Thu Dec 10 morning PT",
   "meaningful_signal": true,
   "market_briefing": {
-    "lede": "Google opened its Gemini agent to businesses worldwide this morning, and Salesforce launched Salesforce in Gemini in beta the same day, adding Gemini to the Claude, ChatGPT, Copilot and AWS Quick connections it already offers. Sales vendors are now putting numbers on that shift: Outreach says monthly MCP credit usage grew 22x from August to November.",
+    "lede": "Microsoft used Convergence on Dec 9 to put a Sales Development Agent into Dynamics 365 and to give Copilot Studio agents their own Microsoft 365 accounts, and Attio launched background agents that update CRM records after every call and email. Both work without a prompt; Attio's agents stage each change for the rep to approve.",
     "bullets": [
       {
-        "text": "In Salesforce in Gemini, sellers can build briefs, decks and follow-ups from live Salesforce data, and every Salesforce update needs the employee's approval before it is saved. Google's Gemini agent also adds \"minis\", coworker agents with their own identity, and lets admins add Anthropic's Claude models now, with OpenAI models in preview next week.",
+        "text": "Agent controls are moving into admin defaults. From Dec 9, Claude's Microsoft 365 write tools turn on with \"Always ask\" for older Team and Enterprise connections, and Claude Managed Agents can let a server-side check allow, deny or escalate each custom tool call. Microsoft lets admins set spending limits for Copilot Studio agents in the Microsoft 365 admin center.",
         "cites": [
           {
-            "label": "Salesforce",
-            "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/"
+            "label": "Claude changelog",
+            "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
           },
           {
-            "label": "Google",
-            "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+            "label": "Claude changelog",
+            "url": "https://claude.com/changelog/auto-mode-for-custom-tools"
+          },
+          {
+            "label": "Microsoft",
+            "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/"
           }
         ]
       },
       {
-        "text": "Outreach reports 545% year-over-year growth in AI ARR for Q3, and its MCP server now runs in Claude, ChatGPT, Codex, Copilot, Gemini and Agentforce. Each MCP tool call costs 0.10 Outreach credits. Clay's new $50-a-month Flex plan can also be run from Claude Code or Codex through the Clay CLI.",
+        "text": "Slack says MCP servers now handle 1 billion tool calls a week and developers built more than 270,000 agents in 10 weeks (internal metrics, November). On Nov 3 Salesforce put the weekly figure at 127 million.",
         "cites": [
           {
-            "label": "Business Wire",
-            "url": "https://www.morningstar.com/news/business-wire/20261209681368/outreach-ai-arr-grows-545-year-over-year-as-agentic-ai-becomes-the-engine-of-growth"
+            "label": "Slack",
+            "url": "https://slack.com/resources/why-use-slack/ai-agent-infrastructure"
           },
           {
-            "label": "Outreach",
-            "url": "https://www.outreach.ai/outreach-ai-action-summary"
-          },
-          {
-            "label": "Clay",
-            "url": "https://www.clay.com/blog/introducing-flex"
+            "label": "Salesforce",
+            "url": "https://www.salesforce.com/news/stories/slack-stats/"
           }
         ]
       }
@@ -39,220 +39,227 @@
   },
   "biggest_ai_news": [
     {
-      "title": "Google opens the Gemini agent to businesses worldwide",
-      "body": "Dec 9: Sundar Pichai said the agent now works inside Google Workspace, including Gmail, and connects to Jira, Microsoft 365, Salesforce, ServiceNow and Slack. It adds \"minis\" (in preview), coworker agents that have their own identity; team minis also get their own Workspace accounts. Admins can add Claude Opus 5.5 and Sonnet 5.5 today, and OpenAI models arrive in preview next week. Google says it has sold more than 100 million seats for knowledge work across its AI services.",
+      "title": "Microsoft gives Copilot Studio agents their own Microsoft 365 accounts",
+      "body": "Dec 9: agent accounts (Frontier preview) let supported agents work in Teams and Outlook under their own identity. Agent memory is GA, agents on the Copilot harness can use web apps through Edge, and the msagent CLI (preview) builds and deploys agents from the terminal.",
       "new": true,
       "cites": [
         {
-          "label": "Google",
-          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
+          "label": "Microsoft",
+          "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/"
         }
       ]
     },
     {
-      "title": "OpenAI details a Codex-assisted response to the .NET \"NemesIIS\" flaw",
-      "body": "Dec 8: Searchlight Cyber found the flaw using Codex and OpenAI's Daybreak models. On the Exchange server OpenAI tested, attackers could run code without signing in; on SharePoint they needed edit rights. The flaw was reported to Microsoft and CISA. Microsoft has released a patch and says the flaw affects more than Exchange and SharePoint.",
+      "title": "Anthropic adds Explore and an enterprise Security Center to Claude",
+      "body": "Dec 9: Explore (beta) lets Team and Enterprise users find and copy artifacts coworkers share; Security Center (GA) shows Enterprise owners where chat, Cowork and Claude Code settings stand; async tools (GA on the Messages API) let Claude keep working while a tool runs.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/explore-is-now-in-beta"
+        },
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/security-center-is-generally-available"
+        },
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/async-tools-keep-claude-working"
+        }
+      ]
+    },
+    {
+      "title": "Meta's Muse agent comes to Messenger and Facebook",
+      "body": "Dec 9: Muse, already in Instagram DMs and WhatsApp, now runs in Messenger and Facebook chats. Meta says more than 10 million people use it, mostly for shopping.",
+      "new": true,
+      "cites": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI adds warnings, chat endings and 24-hour pauses for violent conversations",
+      "body": "Dec 9: built with the group Moonshot, ChatGPT can now warn users, end a conversation, or pause an account for 24 hours when conversations show a persistent interest in violence.",
       "new": true,
       "cites": [
         {
           "label": "OpenAI",
-          "url": "https://openai.com/index/vulnerability-response-with-ai"
+          "url": "https://openai.com/index/violence-interventions-in-chatgpt/"
         }
       ]
     }
   ],
   "what_changed": [
     {
-      "title": "Salesforce and Google launch Geminiforce; Salesforce in Gemini is in beta",
-      "body": "Dec 9: Salesforce in Gemini, a plugin for the Gemini agent, is in beta now. It includes prebuilt sales skills, and sellers can create customer briefs, pitch decks and meeting follow-ups from live Salesforce data. Every Salesforce update is approved by the employee before it is saved and stays within their Salesforce permissions. Slack business context is available in Gemini today, Gemini in Slack is \"coming soon\", and Tableau in Gemini is available now. KPMG is a design partner and has identified more than 20 use cases. Separately, on Dec 8 Salesforce said Hunter, an outbound agent that finds buyers, researches prospects and drafts outreach, is in pilot, with a beta coming in Q1 2027.",
+      "title": "Microsoft adds a Sales Development Agent to Dynamics 365",
+      "body": "Dec 9 (Convergence): the Sales Development Agent, in public preview, \"researches, qualifies, and engages leads around the clock\". It is one of several new or updated preview agents across sales, service, ERP and field service. The Dynamics 365 Sales and Customer Service plugins for Copilot carry more than 57 business skills, and Agent 365 Business Analytics (Frontier preview) reports what agents cost and the value they deliver. Microsoft also says one enterprise working with congruentX is on track to move 20,000 users off Salesforce in about five months using Dynamics 365 Activate, which went GA for Salesforce migrations at Ignite.",
       "new": true,
       "cites": [
         {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/"
-        },
-        {
-          "label": "Salesforce on X",
-          "url": "https://x.com/salesforce/status/2130466412128833560"
+          "label": "Microsoft",
+          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/09/delivering-the-next-wave-of-agentic-business-processes-in-dynamics-365/"
         }
       ]
     },
     {
-      "title": "Outreach: AI ARR up 545% year over year; MCP credit usage up 22x",
-      "body": "Dec 9 press release: Outreach's AI ARR grew 545% year over year in Q3 and 51% quarter over quarter, and monthly MCP credit usage rose 22x from August to November. It says AI agents now drive most of its revenue growth, and that agents have updated more than 16 million account fields. In seven months Outreach added more than 60 tools to its MCP server and 26 connectors and integrations. The server is available in Claude, ChatGPT, Codex, Amazon Bedrock, Microsoft Copilot, Gemini and Salesforce Agentforce. Outreach names customer MarginEdge, which replaced Gong with Outreach Kaia. Outreach gave no absolute ARR figure. Its price list charges 0.10 credits per MCP tool call.",
+      "title": "Attio launches always-on agents",
+      "body": "Dec 9 press release: every person on a revenue team gets a background agent that reacts to new emails and finished calls without a prompt. It updates records, drafts replies and suggests tasks, staged for the person's approval. Attio says its own team accepted more than 10,000 agent CRM updates at 90% accuracy. Available now in early access for Attio Ultra customers. Attio says 36,000 companies use it and it has raised $116 million.",
       "new": true,
       "cites": [
         {
-          "label": "Business Wire",
-          "url": "https://www.morningstar.com/news/business-wire/20261209681368/outreach-ai-arr-grows-545-year-over-year-as-agentic-ai-becomes-the-engine-of-growth"
+          "label": "GlobeNewswire",
+          "url": "https://www.globenewswire.com/news-release/2026/12/09/3418393/0/en/attio-launches-always-on-agents-to-keep-deals-moving-all-day.html"
+        }
+      ]
+    },
+    {
+      "title": "Claude turns on Microsoft 365 write tools by default, with approval",
+      "body": "Dec 9 changelog: for Team and Enterprise organizations that added the Microsoft 365 connector before Nov 9, write tools that are off by default and not blocked by an admin gradually turn on set to \"Always ask\". Tools a member has set to \"Always allow\" can run without asking, including in some scheduled tasks. Separately, custom tools in Claude Managed Agents can now use an \"auto\" permission policy (beta) that allows, denies or escalates each call.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
         },
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/auto-mode-for-custom-tools"
+        }
+      ]
+    },
+    {
+      "title": "Outreach survey: buyers want agents disclosed and a human on request",
+      "body": "Dec 10 release of Outreach's AI Sales Agent Trust Index (commissioned survey of 500 U.S. B2B buyers): 71% say a good agent interaction made them likelier to pick a vendor; 95% expect disclosure that they are dealing with an agent but only 65% got it; 94% want the option of a human seller; 56% trust agents to recommend a solution but 14% to finalize a purchase; 53% would drop a vendor whose agent and human seller gave conflicting information.",
+      "new": true,
+      "cites": [
         {
           "label": "Outreach",
-          "url": "https://www.outreach.ai/outreach-ai-action-summary"
+          "url": "https://www.outreach.ai/company/newsroom/new-research-reveals-ai-sales-agents-are-reshaping-b2b-buying-decisions-and-revenue-team-expectations"
         }
       ]
     },
     {
-      "title": "Clay launches Flex, a $50-a-month plan",
-      "body": "Dec 8 launch post and blog: Flex is billed monthly and includes 500 data credits and 3,000 actions, every marketplace data provider, Claygent and the global agent, Sequencer for up to 1,000 leads a month, Workflows, and CLI, API and MCP access. Clay estimates one month covers about 2,500 work-email lookups or about 150 fully enriched contacts. Users can top up, and unused credits roll over for one month. Clay pitches it at founders, small teams and individuals doing low-volume outbound.",
+      "title": "Slack: 1 billion MCP tool calls a week, 270,000+ agents built",
+      "body": "Dec 9: Marc Benioff posted the figures, and Slack's agent-infrastructure page sources them to internal November metrics: more than 270,000 agents created in Slack in the last 10 weeks, 234,000 of them live, and 1 billion MCP tool calls a week. Salesforce's Nov 3 Slack stats gave 127 million weekly MCP tool calls.",
       "new": true,
       "cites": [
         {
-          "label": "Clay",
-          "url": "https://www.clay.com/blog/introducing-flex"
+          "label": "Marc Benioff on X",
+          "url": "https://x.com/Benioff/status/2130844843790536938"
         },
         {
-          "label": "Clay on X",
-          "url": "https://x.com/clay/status/2130366589849436571"
+          "label": "Slack",
+          "url": "https://slack.com/resources/why-use-slack/ai-agent-infrastructure"
+        },
+        {
+          "label": "Salesforce",
+          "url": "https://www.salesforce.com/news/stories/slack-stats/"
         }
       ]
     }
   ],
-  "quiet_note": "No launch, funding, M&A or pricing change from Gong, Nooks, Salesloft or Monaco dated Dec 8 – Dec 9. Salesforce's newsroom still has no notice that agent registration went GA, and no metering notice has been posted.",
+  "quiet_note": "No launch, funding, M&A or pricing change from Gong, Clay, Nooks, Salesloft or Monaco dated Dec 9 – Dec 10. Salesforce's pricing post is unchanged: still no metering notice, and Salesforce in Claude is still targeted for GA on Dec 14.",
   "market_direction": [
     {
       "kind": "up",
-      "label": "Accelerating (AI workspaces as the front end for CRM)",
-      "text": "Salesforce in Gemini (beta) joins Salesforce's plugins for Claude, ChatGPT, Copilot and AWS Quick. Outreach's MCP server is listed in seven AI platforms."
+      "label": "Accelerating (agents with their own accounts)",
+      "text": "Copilot Studio agent accounts get their own Microsoft 365 identity (Dec 9), following Google's team minis (Dec 9) and Salesforce's agent registration (scheduled GA Dec 8, unconfirmed)."
     },
     {
       "kind": "up",
-      "label": "Accelerating (MCP usage as billable volume)",
-      "text": "Outreach reports 22x growth in monthly MCP credit usage and charges per tool call. Salesforce will meter seatless agent actions once it gives notice."
+      "label": "Accelerating (background agents staging CRM work)",
+      "text": "Attio's always-on agents and Microsoft's Sales Development Agent both work without a prompt; Attio stages every change for approval."
+    },
+    {
+      "kind": "up",
+      "label": "Accelerating (MCP traffic through work hubs)",
+      "text": "Slack reports 1 billion MCP tool calls a week, up from 127 million in early November."
     },
     {
       "kind": "new",
-      "label": "New (coworker agents with their own accounts)",
-      "text": "Google's team minis get their own identity and Workspace accounts (Dec 9). Salesforce's registration also gives every agent its own identity."
-    },
-    {
-      "kind": "flat",
-      "label": "Holding (seat vs usage pricing split)",
-      "text": "Clay adds a $50 monthly plan with top-ups alongside Monaco's usage-only commit and Salesforce's seat allowances. No convergence."
+      "label": "New (buyer-side rules for sales agents)",
+      "text": "Outreach's survey puts numbers on disclosure (95% expect it) and human fallback (94% want it)."
     }
   ],
   "language_pulse": [
     {
-      "term": "Geminiforce",
-      "gloss": "The name of the expanded Salesforce–Google Cloud partnership that brings Salesforce, Slack and Tableau into the Gemini agent (Dec 9)."
+      "term": "Always-on agents",
+      "gloss": "Attio's background agents that act on new emails and calls without a prompt or schedule (Dec 9)."
     },
     {
-      "term": "Minis",
-      "gloss": "Google's coworker agents inside the Gemini agent, for personal or team tasks, each with its own identity (Dec 9)."
+      "term": "Agentic system of record",
+      "gloss": "Microsoft's description of Dynamics 365 behind Copilot and agents (Dec 9)."
     },
     {
-      "term": "Headless architecture",
-      "gloss": "Outreach's term for running its agent workflows inside other AI tools through MCP (Dec 9)."
+      "term": "Agent accounts",
+      "gloss": "Copilot Studio agents with their own Microsoft 365 identity in Teams and Outlook (Frontier preview, Dec 9)."
     },
     {
-      "term": "Vertical harness",
-      "gloss": "Monaco co-founder Shek Viswanathan's term, used with \"skills\", for what revenue software needs beyond a system of record (Dec 8)."
+      "term": "AgentOps",
+      "gloss": "Slack's term for admin approval, audit and monitoring of every agent in the workspace (Dec 9)."
     }
   ],
   "competitive_moves": [
     {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "text": "Launches Salesforce in Gemini in beta as part of Geminiforce with Google Cloud (Dec 9). Its Hunter outbound agent is in pilot, with a beta in Q1 2027 (Dec 8).",
-      "cites": [
-        {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/"
-        },
-        {
-          "label": "Salesforce on X",
-          "url": "https://x.com/salesforce/status/2130466412128833560"
-        }
-      ]
-    },
-    {
       "company": "Outreach",
       "slug": "outreach",
-      "text": "Reports Q3 AI ARR up 545% year over year and monthly MCP credit usage up 22x from August to November (Dec 9).",
+      "text": "Publishes its AI Sales Agent Trust Index: 95% of buyers expect agent disclosure, 65% received it (Dec 10).",
       "cites": [
         {
-          "label": "Business Wire",
-          "url": "https://www.morningstar.com/news/business-wire/20261209681368/outreach-ai-arr-grows-545-year-over-year-as-agentic-ai-becomes-the-engine-of-growth"
+          "label": "Outreach",
+          "url": "https://www.outreach.ai/company/newsroom/new-research-reveals-ai-sales-agents-are-reshaping-b2b-buying-decisions-and-revenue-team-expectations"
         }
       ]
     },
     {
-      "company": "Clay",
-      "slug": "clay",
-      "text": "Launches Flex, a $50-a-month entry plan with credits, Sequencer and agent and CLI access (Dec 8).",
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "text": "Benioff pitches Slack as agent infrastructure: 270,000+ agents built and 1 billion MCP tool calls a week (Dec 9).",
       "cites": [
         {
-          "label": "Clay",
-          "url": "https://www.clay.com/blog/introducing-flex"
+          "label": "Marc Benioff on X",
+          "url": "https://x.com/Benioff/status/2130844843790536938"
+        },
+        {
+          "label": "Slack",
+          "url": "https://slack.com/resources/why-use-slack/ai-agent-infrastructure"
         }
       ]
     }
   ],
   "watch": [
     {
-      "title": "Salesforce in Claude on Dec 14, and OpenAI models in the Gemini agent next week",
-      "body": "Salesforce in Claude is targeted for GA on Dec 14, and OpenAI models are due in preview inside the Gemini agent next week. Also watch for Salesforce's first 30-day metering notice for agent actions, which would set the earliest date seatless agents are billed.",
+      "title": "Salesforce in Claude GA on Dec 14",
+      "body": "Salesforce's rollout still targets Dec 14 for Salesforce in Claude GA; beta connections keep working until early March. Still no 30-day metering notice for agent actions, so no agent action is billed yet.",
       "cites": [
         {
           "label": "Salesforce",
           "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
-        },
-        {
-          "label": "Google",
-          "url": "https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/"
         }
       ]
     }
   ],
   "interpretation": {
-    "fact": "Google opened the Gemini agent to businesses worldwide on Dec 9, and Salesforce launched Salesforce in Gemini in beta, with every update approved by the employee. Salesforce said its Hunter outbound agent is in pilot, with a beta in Q1 2027. Outreach reported Q3 AI ARR up 545% year over year and monthly MCP credit usage up 22x since August, and it charges 0.10 credits per MCP tool call. Clay launched a $50-a-month Flex plan that can be run from Claude Code or Codex.",
-    "interpretation": "The general AI workspaces (Gemini, Claude, ChatGPT, Copilot) are becoming where sellers work, and sales vendors are competing on how much of their product works inside them. Outreach's growth figures suggest MCP traffic from those workspaces is now a billable revenue line rather than just an integration. Clay's $50 plan, usable from coding agents, lowers the entry price for teams that build their own GTM workflows."
+    "fact": "On Dec 9 Microsoft put a Sales Development Agent into Dynamics 365 (public preview) and gave Copilot Studio agents their own Microsoft 365 accounts (Frontier preview); Attio launched always-on agents in early access; Claude began turning on Microsoft 365 write tools set to \"Always ask\"; Slack reported 1 billion MCP tool calls a week. On Dec 10 Outreach published a survey in which 95% of buyers expect AI-agent disclosure and 65% received it.",
+    "interpretation": "The big platforms are now shipping their own SDR-style agents and giving agents named accounts, so a standalone sales agent's edge rests more on outcomes than on access. Approval-first defaults (Attio, Claude's Microsoft 365 tools, Salesforce in Gemini) suggest buyers will judge agents on how they hand work to people, which matches what Outreach's respondents say they want."
   },
   "feed": [
     {
       "company": "Salesforce",
       "slug": "salesforce",
       "author": {
-        "name": "Salesforce",
-        "handle": "@salesforce",
-        "url": "https://x.com/salesforce"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-12-09T06:32:16-08:00",
-      "category": "partnership",
-      "summary": "Salesforce introduced Geminiforce with Google Cloud: Salesforce context and sales workflows in the Gemini agent, Slack and Gemini working across each other, and Tableau data in Gemini, with every Salesforce update approved by the user.",
-      "url": "https://x.com/salesforce/status/2130671878368829536"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Salesforce",
-        "handle": "@salesforce",
-        "url": "https://x.com/salesforce"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-12-08T16:55:49-08:00",
-      "category": "launch",
-      "summary": "Salesforce said Hunter, an outbound sales agent that spots new buyers, researches prospects and drafts outreach, is in pilot, with a beta coming in Q1 2027.",
-      "url": "https://x.com/salesforce/status/2130466412128833560"
-    },
-    {
-      "company": "Monaco",
-      "slug": "monaco",
-      "author": {
-        "name": "Shek Viswanathan",
-        "handle": "@abishekv",
-        "url": "https://x.com/abishekv"
+        "name": "Marc Benioff",
+        "handle": "@Benioff",
+        "url": "https://x.com/Benioff"
       },
       "kind": "founder",
       "source": "X",
-      "ts": "2026-12-08T10:50:05-08:00",
-      "category": "take",
-      "summary": "Monaco co-founder Shek Viswanathan argued that CRMs and systems of record will become commodity infrastructure and that revenue software should do the research, outreach and pipeline work itself.",
-      "url": "https://x.com/abishekv/status/2130374371386720414"
+      "ts": "2026-12-09T17:59:34-08:00",
+      "category": "metrics",
+      "summary": "Marc Benioff said Slack is the agent infrastructure for the enterprise, running on the Salesforce Trust Layer, with 270,000+ agents built and 1 billion MCP tool calls a week.",
+      "url": "https://x.com/Benioff/status/2130844843790536938"
     },
     {
       "company": "Clay",
@@ -264,10 +271,10 @@
       },
       "kind": "company",
       "source": "X",
-      "ts": "2026-12-08T10:19:09-08:00",
-      "category": "pricing",
-      "summary": "Clay introduced Flex, a $50-a-month plan for building lists, finding emails and mobile numbers and sending campaigns with Sequencer, from Clay's global agent or via the Clay CLI in Claude Code or Codex.",
-      "url": "https://x.com/clay/status/2130366589849436571"
+      "ts": "2026-12-09T09:32:27-08:00",
+      "category": "metrics",
+      "summary": "Clay's 2026 recap (CLAYBACK) counts 62 billion enrichments, 6 billion AI runs, more than 1 billion CRM updates and 383 million adds to outbound sequences on its platform this year.",
+      "url": "https://x.com/clay/status/2130717221219365138"
     }
   ]
 }

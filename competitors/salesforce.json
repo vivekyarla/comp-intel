@@ -2,9 +2,23 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-10",
+      "title": "Salesforce products, incl. Agentforce 360, in AWS Marketplace Singapore from Dec 14",
+      "url": "https://www.salesforce.com/ap/news/press-releases/2026/12/10/salesforce-products-including-agentforce-now-available-in-aws-marketplace-in-singapore/",
+      "summary": "Dec 10 (Singapore) release: Agentforce 360, Data 360, Sales Cloud, Service Cloud, Slack and Tableau Next purchasable through AWS Marketplace in Singapore from Dec 14, 2026 (consolidated billing, custom pricing). Quote: Vernon Cheo, Country GM Singapore.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Slack as agent infrastructure: 270K+ agents built, 1B MCP tool calls/week",
+      "url": "https://slack.com/resources/why-use-slack/ai-agent-infrastructure",
+      "summary": "Dec 9 Benioff X post (https://x.com/Benioff/status/2130844843790536938) and Slack page: 270K+ agents created in Slack in the last 10 weeks, 234K live; MCP servers handle 1B tool calls/week (internal Slack metrics, Nov 2026); up from 127M weekly MCP tool calls in the Nov 3 Slack stats post. Page pitches governed agent identity, MCP gateway scoped to the person, AgentOps (admin approval, audit logs, observability), Agent-to-Agent protocols 'coming soon'. Partners named: OpenAI, Anthropic, Cognition, Vercel, Lovable, xAI. Pricing post unchanged as of Dec 10: no metering notice; Salesforce in Claude GA still targeted Dec 14.",
+      "source_type": "social"
+    },
     {
       "date": "2026-12-09",
       "title": "Geminiforce with Google Cloud: Salesforce in Gemini beta",

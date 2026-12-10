@@ -2,9 +2,16 @@
   "name": "Clay",
   "slug": "clay",
   "website": "https://www.clay.com/",
-  "as_of": "2026-12-09",
+  "as_of": "2026-12-10",
   "positioning": "GTM infrastructure for growth: data marketplace + Audiences data layer, Claygents/Account Agents, Workflows orchestration, and execution (sequencer/ads). Positions as AI growth engine / self-learning revenue engine for GTM engineers \u2014 not classic AI SDR or AI CRM.",
   "recent": [
+    {
+      "date": "2026-12-09",
+      "title": "CLAYBACK 2026 usage recap",
+      "url": "https://x.com/clay/status/2130717221219365138",
+      "summary": "Dec 9 X/LinkedIn post: 62B enrichments, 6B AI runs, 1B+ CRM updates, 383M adds to outbound sequences, 61.8M signals fired in 2026; peak minute 251,406 successful runs (Oct 26, 11:17am ET). Personal recaps at clayback.clay.com.",
+      "source_type": "social"
+    },
     {
       "date": "2026-12-08",
       "title": "Flex: $50/month plan",
