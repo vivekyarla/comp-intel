@@ -2,7 +2,7 @@
   "name": "Gong",
   "slug": "gong",
   "website": "https://www.gong.io/",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "positioning": "Gong markets itself as a Revenue AI Operating System (Revenue AI OS): conversation/interaction data via the Gong Revenue Graph, applications (Engage, Forecast, Enable, Agents), and an agentic execution layer (Gong Revenue Harness) for governed custom agents. Self-label is Revenue AI / Revenue AI OS, not AI SDR or AI CRM.",
   "recent": [
     {
@@ -13,11 +13,25 @@
       "source_type": "press"
     },
     {
+      "date": "2026-12-04",
+      "title": "GongCue: 9B-parameter decision model for sales conversations",
+      "url": "https://www.gong.io/blog/gongcue-fast-decision-model-sales-conversations",
+      "summary": "Gong Labs research post (Dec 4): reads a call once, answers each question in ~0.13s as a calibrated probability, with a pointer head returning supporting transcript lines; beats production on 4 of 8 tasks by 9-21 points; ~11x faster per question at 41 questions per call; moving into production as a shared service. Added Dec 11 (older signal, not in Today).",
+      "source_type": "blog"
+    },
+    {
       "date": "2026-12-03",
       "title": "Vendavo Quoting integration with Gong",
       "url": "https://www.prnewswire.com/news-releases/vendavo-extends-quoting-with-gong-integration-introduces-the-ai-rebates-assistant-and-advances-ai-in-analytics-price-optimization--channel-data-management-302955729.html",
       "summary": "Dec 3: reps generate a Vendavo quote from a Gong call transcript; products, quantities and terms carry over with Vendavo pricing guardrails and approvals.",
       "source_type": "press"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Gong Playback 2026",
+      "url": "https://www.gong.io/blog/gong-playback-2026",
+      "summary": "Gong Labs year recap (Dec 2): 20.6M calls across 3,800 companies (Jan 1-Nov 10, 2026); 63 emails and 2 calls per won deal on average; 219,000 people used agents in Gong this year; AI agents came up in nearly half of conversations. Added Dec 11 (older signal, not in Today).",
+      "source_type": "blog"
     },
     {
       "date": "2026-12-02",

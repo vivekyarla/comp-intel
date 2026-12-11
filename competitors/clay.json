@@ -2,9 +2,16 @@
   "name": "Clay",
   "slug": "clay",
   "website": "https://www.clay.com/",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "positioning": "GTM infrastructure for growth: data marketplace + Audiences data layer, Claygents/Account Agents, Workflows orchestration, and execution (sequencer/ads). Positions as AI growth engine / self-learning revenue engine for GTM engineers \u2014 not classic AI SDR or AI CRM.",
   "recent": [
+    {
+      "date": "2026-12-10",
+      "title": "Audiences syncs Microsoft Dynamics 365 contacts",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536859837079568384/",
+      "summary": "Dec 10 LinkedIn post: Dynamics 365 users can sync all contacts or one saved view into Clay Audiences (alongside HubSpot lists and Salesforce queries); reuse data Clay already found; tag segments; admins can delete records by segment or by email via the privacy API.",
+      "source_type": "social"
+    },
     {
       "date": "2026-12-09",
       "title": "CLAYBACK 2026 usage recap",

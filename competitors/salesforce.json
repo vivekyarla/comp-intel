@@ -2,9 +2,30 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-11",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-10",
+      "title": "Barclays conference: seats + Flex Credits + Agentic ELA; help.salesforce.com moved to Fin",
+      "url": "https://www.investing.com/news/transcripts/salesforce-at-barclays-tech-conference-ai-push-lifts-growth-plan-93CH-5079995",
+      "summary": "Dec 10 Barclays Global Technology Conference (Investing.com transcript, AI-assisted): CFO says customers still want seat predictability; hybrid of seats, Flex Credits (consumption) and an Agentic ELA for enterprise agents; enterprise agents reaching data via MCP are incremental monetization; agents accessing Salesforce up 6x on top of a prior 6x; help.salesforce.com moved from Agentforce to Fin within ~60 days; 15,000+ sellers, 'Go-to-Market 2.0', FY2030 $63B target. Pricing post unchanged as of Dec 11: no metering notice; Salesforce in Claude GA still targeted Dec 14.",
+      "source_type": "press"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Agentforce sessions down ~6 hours on USA744 and USA1056 (resolved)",
+      "url": "https://status.salesforce.com/incidents/20004640",
+      "summary": "Trust incident: 4:19-10:19 pm UTC Dec 10 (8:19 AM-2:19 PM PT). Agentforce sessions could not start; Agentforce and Prompt Studio impacted on USA744 and USA1056. Fix deployed; full investigation promised.",
+      "source_type": "status"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Salesforce MCP Server listed as GA",
+      "url": "https://www.salesforce.com/blog/salesforce-mcp/",
+      "summary": "Salesforce MCP guide (dated Dec 3) calls the Salesforce MCP Server GA: five tools (Discover, Describe, Dispatch, Dispatch Read Only, Display), 28,000+ APIs, ~1,700 Salesforce-authored skills, built on Agent Scopes and Agentic Identity. Dec 10 SalesforceDevs X post repeats 'now generally available' (https://x.com/SalesforceDevs/status/2131131892254564460). Dec 3 AIforce release had said GA 'expected in December'.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-10",
       "title": "Salesforce products, incl. Agentforce 360, in AWS Marketplace Singapore from Dec 14",
@@ -111,13 +132,6 @@
       "source_type": "newsroom"
     },
     {
-      "date": "2026-11-30",
-      "title": "Field Service Headless Toolkit (beta): setup in a conversation via Headless360 MCP",
-      "url": "https://www.salesforce.com/blog/field-service-headless-setup/",
-      "summary": "Nov 30 blog: admins describe their business and an agent proposes a Field Service configuration, creating nothing until approved; 13 pre-built skills across Foundations, Work Management, Dispatch and Mobile exposed through the Headless360 (H360) MCP Server.",
-      "source_type": "blog"
-    },
-    {
       "date": "2026-12-01",
       "title": "Missionforce Foundry: sovereign model and agent platform for government and regulated industries",
       "url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/",
@@ -130,6 +144,13 @@
       "url": "https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/",
       "summary": "Dec 1: Donor Engagement Agent (pre-meeting briefs, voice notes logged to Nonprofit Cloud, follow-up tasks), Donor Support Agent and Applicant and Grantee Support Agent; via Max Edition or the Agentforce for Nonprofit add-on plus Experience Cloud portal.",
       "source_type": "newsroom"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Field Service Headless Toolkit (beta): setup in a conversation via Headless360 MCP",
+      "url": "https://www.salesforce.com/blog/field-service-headless-setup/",
+      "summary": "Nov 30 blog: admins describe their business and an agent proposes a Field Service configuration, creating nothing until approved; 13 pre-built skills across Foundations, Work Management, Dispatch and Mobile exposed through the Headless360 (H360) MCP Server.",
+      "source_type": "blog"
     },
     {
       "date": "2026-11-30",

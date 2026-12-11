@@ -1,37 +1,33 @@
 {
-  "as_of": "2026-12-10 morning ~9:15 AM PT",
-  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Wed Dec 9 after the morning run – Thu Dec 10 morning PT",
+  "as_of": "2026-12-11 morning ~9:30 AM PT",
+  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Thu Dec 10 after the morning run – Fri Dec 11 morning PT",
   "meaningful_signal": true,
   "market_briefing": {
-    "lede": "Microsoft used Convergence on Dec 9 to put a Sales Development Agent into Dynamics 365 and to give Copilot Studio agents their own Microsoft 365 accounts, and Attio launched background agents that update CRM records after every call and email. Both work without a prompt; Attio's agents stage each change for the rep to approve.",
+    "lede": "Agents that act before anyone asks are leaving preview. Anthropic made Claude Duet, which works from a user's email and calendar, available without a waitlist on Dec 10, and Lightfield launched a CRM assistant that does low-risk work on its own and brings anything that leaves the company to the rep as a draft.",
     "bullets": [
       {
-        "text": "Agent controls are moving into admin defaults. From Dec 9, Claude's Microsoft 365 write tools turn on with \"Always ask\" for older Team and Enterprise connections, and Claude Managed Agents can let a server-side check allow, deny or escalate each custom tool call. Microsoft lets admins set spending limits for Copilot Studio agents in the Microsoft 365 admin center.",
+        "text": "Salesforce's CFO told a Barclays conference on Dec 10 that seats stay, with Flex Credits for consumption and an \"Agentic ELA\" for enterprise agents that reach Salesforce data through MCP. She also said help.salesforce.com moved from Agentforce to Fin, which Salesforce acquired. Metering still has not started.",
         "cites": [
           {
-            "label": "Claude changelog",
-            "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
+            "label": "Investing.com transcript",
+            "url": "https://www.investing.com/news/transcripts/salesforce-at-barclays-tech-conference-ai-push-lifts-growth-plan-93CH-5079995"
           },
           {
-            "label": "Claude changelog",
-            "url": "https://claude.com/changelog/auto-mode-for-custom-tools"
-          },
-          {
-            "label": "Microsoft",
-            "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/"
+            "label": "Salesforce",
+            "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
           }
         ]
       },
       {
-        "text": "Slack says MCP servers now handle 1 billion tool calls a week and developers built more than 270,000 agents in 10 weeks (internal metrics, November). On Nov 3 Salesforce put the weekly figure at 127 million.",
+        "text": "Connectors and skills are being built to work across agents. Microsoft's Copilot connectors now serve any agent runtime through Work IQ APIs, including ChatGPT and Claude, and Gemini in Chrome now imports skills in the open SKILL.md format and applies them on its own (both Dec 10).",
         "cites": [
           {
-            "label": "Slack",
-            "url": "https://slack.com/resources/why-use-slack/ai-agent-infrastructure"
+            "label": "Microsoft",
+            "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/microsoft-copilot-connectors-update-november-2026/4580344"
           },
           {
-            "label": "Salesforce",
-            "url": "https://www.salesforce.com/news/stories/slack-stats/"
+            "label": "Google",
+            "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
           }
         ]
       }
@@ -39,192 +35,184 @@
   },
   "biggest_ai_news": [
     {
-      "title": "Microsoft gives Copilot Studio agents their own Microsoft 365 accounts",
-      "body": "Dec 9: agent accounts (Frontier preview) let supported agents work in Teams and Outlook under their own identity. Agent memory is GA, agents on the Copilot harness can use web apps through Edge, and the msagent CLI (preview) builds and deploys agents from the terminal.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Microsoft",
-          "url": "https://www.microsoft.com/en-us/copilot/blog/copilot-studio/new-and-improved-mcp-apps-msagent-cli-and-other-powerful-agent-capabilities-in-microsoft-copilot-studio/"
-        }
-      ]
-    },
-    {
-      "title": "Anthropic adds Explore and an enterprise Security Center to Claude",
-      "body": "Dec 9: Explore (beta) lets Team and Enterprise users find and copy artifacts coworkers share; Security Center (GA) shows Enterprise owners where chat, Cowork and Claude Code settings stand; async tools (GA on the Messages API) let Claude keep working while a tool runs.",
+      "title": "Claude Duet leaves research preview",
+      "body": "Dec 10: Anthropic's proactive work agent is open to Pro, Max, Ultra and Team subscribers in more than 150 countries (not the EEA, UK or Switzerland). It turns on for Team plans Dec 17 unless an owner keeps it off, and it asks about a third less often before email, calendar and document work.",
       "new": true,
       "cites": [
         {
           "label": "Claude changelog",
-          "url": "https://claude.com/changelog/explore-is-now-in-beta"
+          "url": "https://claude.com/changelog/claude-duet-out-of-research-preview"
         },
         {
-          "label": "Claude changelog",
-          "url": "https://claude.com/changelog/security-center-is-generally-available"
-        },
-        {
-          "label": "Claude changelog",
-          "url": "https://claude.com/changelog/async-tools-keep-claude-working"
+          "label": "Anthropic",
+          "url": "https://claude.com/resources/articles/claude-duet-waitlist-lifted"
         }
       ]
     },
     {
-      "title": "Meta's Muse agent comes to Messenger and Facebook",
-      "body": "Dec 9: Muse, already in Instagram DMs and WhatsApp, now runs in Messenger and Facebook chats. Meta says more than 10 million people use it, mostly for shopping.",
+      "title": "Google ships Gemini Transcribe 1 and Transcribe Live 1",
+      "body": "Dec 10: new speech-to-text models for live phone calls (8kHz) and recordings up to 8 hours, with word-level timestamps and up to 1,000 custom terms per request. Available in the Gemini API and generally available to businesses.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+        }
+      ]
+    },
+    {
+      "title": "Gemini in Chrome applies skills on its own and imports SKILL.md",
+      "body": "Dec 10: skills can carry reference files, can be built by chatting, are scanned by VirusTotal before saving, and run automatically when relevant; Gemini asks before sensitive actions such as sending an email.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Google",
+          "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/"
+        }
+      ]
+    },
+    {
+      "title": "Meta removes third-party agents from WhatsApp on Dec 14",
+      "body": "Dec 10: Instinct says its agent leaves WhatsApp except in Europe, Brazil and Turkey and has launched on RCS and Android; Twin got the same notice. The UK CMA opened an investigation this week.",
       "new": true,
       "cites": [
         {
           "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI adds warnings, chat endings and 24-hour pauses for violent conversations",
-      "body": "Dec 9: built with the group Moonshot, ChatGPT can now warn users, end a conversation, or pause an account for 24 hours when conversations show a persistent interest in violence.",
-      "new": true,
-      "cites": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/violence-interventions-in-chatgpt/"
+          "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/"
         }
       ]
     }
   ],
   "what_changed": [
     {
-      "title": "Microsoft adds a Sales Development Agent to Dynamics 365",
-      "body": "Dec 9 (Convergence): the Sales Development Agent, in public preview, \"researches, qualifies, and engages leads around the clock\". It is one of several new or updated preview agents across sales, service, ERP and field service. The Dynamics 365 Sales and Customer Service plugins for Copilot carry more than 57 business skills, and Agent 365 Business Analytics (Frontier preview) reports what agents cost and the value they deliver. Microsoft also says one enterprise working with congruentX is on track to move 20,000 users off Salesforce in about five months using Dynamics 365 Activate, which went GA for Salesforce migrations at Ignite.",
+      "title": "Lightfield launches a proactive CRM assistant",
+      "body": "Dec 10: the Lightfield assistant reads every new email, meeting and record change, judges each against what a healthy deal looks like, and sends the one thing that matters. It does lookups, drafts and prep on its own; anything that leaves the company, can't be undone or touches a teammate's records comes to the user as a draft to approve. It stops sending nudges a user never acts on, and runs on what Lightfield calls a temporal context graph.",
       "new": true,
       "cites": [
         {
-          "label": "Microsoft",
-          "url": "https://www.microsoft.com/en-us/dynamics-365/blog/business-leader/2026/12/09/delivering-the-next-wave-of-agentic-business-processes-in-dynamics-365/"
+          "label": "Lightfield",
+          "url": "https://lightfield.app/blog/introducing-lightfield-assistant"
         }
       ]
     },
     {
-      "title": "Attio launches always-on agents",
-      "body": "Dec 9 press release: every person on a revenue team gets a background agent that reacts to new emails and finished calls without a prompt. It updates records, drafts replies and suggests tasks, staged for the person's approval. Attio says its own team accepted more than 10,000 agent CRM updates at 90% accuracy. Available now in early access for Attio Ultra customers. Attio says 36,000 companies use it and it has raised $116 million.",
+      "title": "Salesforce CFO: seats plus consumption, \"Agentic ELA\" for enterprise agents",
+      "body": "Dec 10, Barclays Global Technology Conference: Salesforce's CFO said customers still want the predictability of seats, that enterprise agents reaching Salesforce data through MCP are incremental revenue, and that Salesforce offers Flex Credits and an Agentic ELA (enterprise license) for agent use. She said agents accessing Salesforce grew 6x on top of a 6x rise the quarter before, and that help.salesforce.com moved from Agentforce to Fin within about 60 days. Salesforce's pricing post is unchanged: no metering notice yet.",
       "new": true,
       "cites": [
         {
-          "label": "GlobeNewswire",
-          "url": "https://www.globenewswire.com/news-release/2026/12/09/3418393/0/en/attio-launches-always-on-agents-to-keep-deals-moving-all-day.html"
-        }
-      ]
-    },
-    {
-      "title": "Claude turns on Microsoft 365 write tools by default, with approval",
-      "body": "Dec 9 changelog: for Team and Enterprise organizations that added the Microsoft 365 connector before Nov 9, write tools that are off by default and not blocked by an admin gradually turn on set to \"Always ask\". Tools a member has set to \"Always allow\" can run without asking, including in some scheduled tasks. Separately, custom tools in Claude Managed Agents can now use an \"auto\" permission policy (beta) that allows, denies or escalates each call.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Claude changelog",
-          "url": "https://claude.com/changelog/microsoft-365-write-tools-turning-on"
-        },
-        {
-          "label": "Claude changelog",
-          "url": "https://claude.com/changelog/auto-mode-for-custom-tools"
-        }
-      ]
-    },
-    {
-      "title": "Outreach survey: buyers want agents disclosed and a human on request",
-      "body": "Dec 10 release of Outreach's AI Sales Agent Trust Index (commissioned survey of 500 U.S. B2B buyers): 71% say a good agent interaction made them likelier to pick a vendor; 95% expect disclosure that they are dealing with an agent but only 65% got it; 94% want the option of a human seller; 56% trust agents to recommend a solution but 14% to finalize a purchase; 53% would drop a vendor whose agent and human seller gave conflicting information.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Outreach",
-          "url": "https://www.outreach.ai/company/newsroom/new-research-reveals-ai-sales-agents-are-reshaping-b2b-buying-decisions-and-revenue-team-expectations"
-        }
-      ]
-    },
-    {
-      "title": "Slack: 1 billion MCP tool calls a week, 270,000+ agents built",
-      "body": "Dec 9: Marc Benioff posted the figures, and Slack's agent-infrastructure page sources them to internal November metrics: more than 270,000 agents created in Slack in the last 10 weeks, 234,000 of them live, and 1 billion MCP tool calls a week. Salesforce's Nov 3 Slack stats gave 127 million weekly MCP tool calls.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Marc Benioff on X",
-          "url": "https://x.com/Benioff/status/2130844843790536938"
-        },
-        {
-          "label": "Slack",
-          "url": "https://slack.com/resources/why-use-slack/ai-agent-infrastructure"
+          "label": "Investing.com transcript",
+          "url": "https://www.investing.com/news/transcripts/salesforce-at-barclays-tech-conference-ai-push-lifts-growth-plan-93CH-5079995"
         },
         {
           "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/slack-stats/"
+          "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+        }
+      ]
+    },
+    {
+      "title": "Salesforce MCP Server is generally available",
+      "body": "Salesforce's guide calls the Salesforce MCP Server GA, with five tools (Discover, Describe, Dispatch, Dispatch Read Only, Display), 28,000+ APIs and about 1,700 Salesforce-authored skills. Salesforce Developers repeated it on X on Dec 10. Earlier briefs had it as due in December.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Salesforce",
+          "url": "https://www.salesforce.com/blog/salesforce-mcp/"
+        },
+        {
+          "label": "Salesforce Developers on X",
+          "url": "https://x.com/SalesforceDevs/status/2131131892254564460"
+        }
+      ]
+    },
+    {
+      "title": "Agentforce sessions down for six hours on two instances",
+      "body": "Dec 10, 8:19 AM – 2:19 PM PT: Agentforce sessions could not start on instances USA744 and USA1056 (Agentforce and Prompt Studio affected) until Salesforce deployed a fix; a full investigation is promised.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Salesforce Trust",
+          "url": "https://status.salesforce.com/incidents/20004640"
+        }
+      ]
+    },
+    {
+      "title": "Clay Audiences syncs Microsoft Dynamics 365 contacts",
+      "body": "Dec 10 (Clay on LinkedIn): Dynamics 365 users can sync all contacts, or one saved view, straight into Clay Audiences, alongside HubSpot lists and Salesforce queries. Segments can be tagged, and admins can delete records by segment or by email through the privacy API.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Clay on LinkedIn",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536859837079568384/"
         }
       ]
     }
   ],
-  "quiet_note": "No launch, funding, M&A or pricing change from Gong, Clay, Nooks, Salesloft or Monaco dated Dec 9 – Dec 10. Salesforce's pricing post is unchanged: still no metering notice, and Salesforce in Claude is still targeted for GA on Dec 14.",
+  "quiet_note": "No launch, funding, M&A or pricing change from Gong, Nooks, Outreach, Salesloft or Monaco dated Dec 10 – Dec 11 beyond what the Dec 10 brief covered. Salesforce in Claude is still targeted for GA on Dec 14.",
   "market_direction": [
     {
       "kind": "up",
-      "label": "Accelerating (agents with their own accounts)",
-      "text": "Copilot Studio agent accounts get their own Microsoft 365 identity (Dec 9), following Google's team minis (Dec 9) and Salesforce's agent registration (scheduled GA Dec 8, unconfirmed)."
+      "label": "Accelerating (proactive agents out of preview)",
+      "text": "Claude Duet drops its waitlist and turns on for Team plans Dec 17; Lightfield's assistant follows Attio's always-on agents (Dec 9). Both CRM products stage outward actions for approval."
+    },
+    {
+      "kind": "flat",
+      "label": "Holding (seats plus consumption)",
+      "text": "Salesforce's CFO restates a hybrid of seats, Flex Credits and an Agentic ELA; no metering has started."
     },
     {
       "kind": "up",
-      "label": "Accelerating (background agents staging CRM work)",
-      "text": "Attio's always-on agents and Microsoft's Sales Development Agent both work without a prompt; Attio stages every change for approval."
-    },
-    {
-      "kind": "up",
-      "label": "Accelerating (MCP traffic through work hubs)",
-      "text": "Slack reports 1 billion MCP tool calls a week, up from 127 million in early November."
+      "label": "Accelerating (portable connectors and skills)",
+      "text": "Microsoft opens Copilot connectors to any runtime through Work IQ; Chrome imports SKILL.md skills, after the Dec 7 Interoperable Context pledge."
     },
     {
       "kind": "new",
-      "label": "New (buyer-side rules for sales agents)",
-      "text": "Outreach's survey puts numbers on disclosure (95% expect it) and human fallback (94% want it)."
+      "label": "New (platforms closing doors to rival agents)",
+      "text": "Meta removes third-party personal agents from WhatsApp in most countries on Dec 14."
     }
   ],
   "language_pulse": [
     {
-      "term": "Always-on agents",
-      "gloss": "Attio's background agents that act on new emails and calls without a prompt or schedule (Dec 9)."
+      "term": "Agentic ELA",
+      "gloss": "Salesforce CFO's term for an enterprise license covering agent use, alongside seats and Flex Credits (Dec 10)."
     },
     {
-      "term": "Agentic system of record",
-      "gloss": "Microsoft's description of Dynamics 365 behind Copilot and agents (Dec 9)."
+      "term": "Push, not pull",
+      "gloss": "Lightfield's framing for context sent to the right person before anyone asks (Dec 10)."
     },
     {
-      "term": "Agent accounts",
-      "gloss": "Copilot Studio agents with their own Microsoft 365 identity in Teams and Outlook (Frontier preview, Dec 9)."
+      "term": "Temporal context graph",
+      "gloss": "Lightfield's model of each customer interaction with why it happened and what surrounded it (Dec 10)."
     },
     {
-      "term": "AgentOps",
-      "gloss": "Slack's term for admin approval, audit and monitoring of every agent in the workspace (Dec 9)."
+      "term": "Work IQ",
+      "gloss": "Microsoft's layer that serves Microsoft 365 and connector context to any agent runtime over MCP, A2A and REST (Dec 10)."
     }
   ],
   "competitive_moves": [
     {
-      "company": "Outreach",
-      "slug": "outreach",
-      "text": "Publishes its AI Sales Agent Trust Index: 95% of buyers expect agent disclosure, 65% received it (Dec 10).",
+      "company": "Clay",
+      "slug": "clay",
+      "text": "Audiences now syncs Microsoft Dynamics 365 contacts, all or one saved view (Dec 10).",
       "cites": [
         {
-          "label": "Outreach",
-          "url": "https://www.outreach.ai/company/newsroom/new-research-reveals-ai-sales-agents-are-reshaping-b2b-buying-decisions-and-revenue-team-expectations"
+          "label": "Clay on LinkedIn",
+          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536859837079568384/"
         }
       ]
     },
     {
       "company": "Salesforce",
       "slug": "salesforce",
-      "text": "Benioff pitches Slack as agent infrastructure: 270,000+ agents built and 1 billion MCP tool calls a week (Dec 9).",
+      "text": "CFO pitches seats plus Flex Credits and an Agentic ELA at Barclays and says help.salesforce.com moved to Fin; Agentforce sessions were down six hours on two instances (Dec 10).",
       "cites": [
         {
-          "label": "Marc Benioff on X",
-          "url": "https://x.com/Benioff/status/2130844843790536938"
+          "label": "Investing.com transcript",
+          "url": "https://www.investing.com/news/transcripts/salesforce-at-barclays-tech-conference-ai-push-lifts-growth-plan-93CH-5079995"
         },
         {
-          "label": "Slack",
-          "url": "https://slack.com/resources/why-use-slack/ai-agent-infrastructure"
+          "label": "Salesforce Trust",
+          "url": "https://status.salesforce.com/incidents/20004640"
         }
       ]
     }
@@ -232,7 +220,7 @@
   "watch": [
     {
       "title": "Salesforce in Claude GA on Dec 14",
-      "body": "Salesforce's rollout still targets Dec 14 for Salesforce in Claude GA; beta connections keep working until early March. Still no 30-day metering notice for agent actions, so no agent action is billed yet.",
+      "body": "Still targeted for Sunday Dec 14 in Salesforce's pricing post (unchanged as of Dec 11); beta connections keep working until early March. Still no 30-day metering notice. Monday's run checks whether GA landed.",
       "cites": [
         {
           "label": "Salesforce",
@@ -242,39 +230,39 @@
     }
   ],
   "interpretation": {
-    "fact": "On Dec 9 Microsoft put a Sales Development Agent into Dynamics 365 (public preview) and gave Copilot Studio agents their own Microsoft 365 accounts (Frontier preview); Attio launched always-on agents in early access; Claude began turning on Microsoft 365 write tools set to \"Always ask\"; Slack reported 1 billion MCP tool calls a week. On Dec 10 Outreach published a survey in which 95% of buyers expect AI-agent disclosure and 65% received it.",
-    "interpretation": "The big platforms are now shipping their own SDR-style agents and giving agents named accounts, so a standalone sales agent's edge rests more on outcomes than on access. Approval-first defaults (Attio, Claude's Microsoft 365 tools, Salesforce in Gemini) suggest buyers will judge agents on how they hand work to people, which matches what Outreach's respondents say they want."
+    "fact": "On Dec 10 Anthropic took Claude Duet out of research preview, Lightfield launched a proactive CRM assistant, Microsoft opened Copilot connectors to other agent runtimes through Work IQ, and Google shipped Gemini Transcribe 1 and Chrome skill updates. Salesforce's CFO described a seats-plus-consumption model with an Agentic ELA, Agentforce was down six hours on two instances, and Salesforce's MCP Server is listed as GA; Clay Audiences added Microsoft Dynamics 365 sync.",
+    "interpretation": "Proactive agents from model vendors now reach the inbox and calendar directly, so CRM-native assistants are leaning on deal context and approval rules as their edge. Salesforce keeps seats central while building paid routes for agents that reach its data, and moving its own help site from Agentforce to Fin shows it will use the product it acquired over the one it built."
   },
   "feed": [
     {
       "company": "Salesforce",
       "slug": "salesforce",
       "author": {
-        "name": "Marc Benioff",
-        "handle": "@Benioff",
-        "url": "https://x.com/Benioff"
+        "name": "Salesforce Developers",
+        "handle": "@SalesforceDevs",
+        "url": "https://x.com/SalesforceDevs"
       },
-      "kind": "founder",
+      "kind": "company",
       "source": "X",
-      "ts": "2026-12-09T17:59:34-08:00",
-      "category": "metrics",
-      "summary": "Marc Benioff said Slack is the agent infrastructure for the enterprise, running on the Salesforce Trust Layer, with 270,000+ agents built and 1 billion MCP tool calls a week.",
-      "url": "https://x.com/Benioff/status/2130844843790536938"
+      "ts": "2026-12-10T13:00:12-08:00",
+      "category": "product",
+      "summary": "Salesforce Developers said the Salesforce MCP Server is now generally available, giving coding agents Salesforce org context, and announced an AIforce AMA on connecting a coding agent to an org.",
+      "url": "https://x.com/SalesforceDevs/status/2131131892254564460"
     },
     {
       "company": "Clay",
       "slug": "clay",
       "author": {
         "name": "Clay",
-        "handle": "@clay",
-        "url": "https://x.com/clay"
+        "handle": "linkedin.com/company/grow-with-clay",
+        "url": "https://www.linkedin.com/company/grow-with-clay/"
       },
       "kind": "company",
-      "source": "X",
-      "ts": "2026-12-09T09:32:27-08:00",
-      "category": "metrics",
-      "summary": "Clay's 2026 recap (CLAYBACK) counts 62 billion enrichments, 6 billion AI runs, more than 1 billion CRM updates and 383 million adds to outbound sequences on its platform this year.",
-      "url": "https://x.com/clay/status/2130717221219365138"
+      "source": "LinkedIn",
+      "ts": "2026-12-10T10:30:13-08:00",
+      "category": "product",
+      "summary": "Clay said Microsoft Dynamics 365 users can now sync contacts, all of them or one saved view, straight into Clay Audiences.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536859837079568384/"
     }
   ]
 }

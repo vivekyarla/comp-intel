@@ -1,7 +1,37 @@
 {
-  "as_of": "2026-12-10T08:51:06.072094-08:00",
+  "as_of": "2026-12-11T08:45:18.697563-08:00",
   "days": 14,
   "items": [
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce Developers",
+        "handle": "@SalesforceDevs",
+        "url": "https://x.com/SalesforceDevs"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-10T13:00:12-08:00",
+      "category": "product",
+      "summary": "Salesforce Developers said the Salesforce MCP Server is now generally available, giving coding agents Salesforce org context, and announced an AIforce AMA on connecting a coding agent to an org.",
+      "url": "https://x.com/SalesforceDevs/status/2131131892254564460"
+    },
+    {
+      "company": "Clay",
+      "slug": "clay",
+      "author": {
+        "name": "Clay",
+        "handle": "linkedin.com/company/grow-with-clay",
+        "url": "https://www.linkedin.com/company/grow-with-clay/"
+      },
+      "kind": "company",
+      "source": "LinkedIn",
+      "ts": "2026-12-10T10:30:13-08:00",
+      "category": "product",
+      "summary": "Clay said Microsoft Dynamics 365 users can now sync contacts, all of them or one saved view, straight into Clay Audiences.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536859837079568384/"
+    },
     {
       "company": "Salesforce",
       "slug": "salesforce",
@@ -414,21 +444,6 @@
       "category": "take",
       "summary": "Salesforce said Black Friday online sales hit $82.7B globally; sites with AI shopper agents grew sales 11% vs 4.8% for sites without.",
       "url": "https://x.com/salesforce/status/2126731582048489955"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Marc Benioff",
-        "handle": "@Benioff",
-        "url": "https://x.com/Benioff"
-      },
-      "kind": "founder",
-      "source": "X",
-      "ts": "2026-11-26T13:36:38-08:00",
-      "category": "funding",
-      "summary": "Marc Benioff posted Salesforce's Cyber Week day-two numbers: 12.6M Agentforce AI conversations and actions, 14B Marketing Cloud messages and $1.15B in Commerce GMV.",
-      "url": "https://x.com/Benioff/status/2126067629836423582"
     }
   ]
 }
