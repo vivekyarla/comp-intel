@@ -2,9 +2,37 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-14",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-14",
+      "title": "Salesforce in Claude still beta on its Dec 14 GA target",
+      "url": "https://appexchange.salesforce.com/appxListingDetail?listingId=plugin-salesforce-in-claude",
+      "summary": "As of Dec 14 ~8:45 AM PT: AgentExchange listing shows BETA, 'General Availability Coming Soon', beta closed to new requests, last updated 12/08/2026. No GA post on the newsroom or Claude changelog. SalesforceDevs promoted a live Salesforce in Claude session for Dec 15, 10 a.m. ET (https://x.com/SalesforceDevs/status/2132490932448629148). Pricing post unchanged: Dec 14 'targeted'; no metering until 30 days' written notice; no notice yet. No RCA yet on the Dec 10 Agentforce outage.",
+      "source_type": "site"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "SharkNinja 'Glimpse' pilot: live video and voice guidance on Agentforce",
+      "url": "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/",
+      "summary": "Built with Salesforce AI Research on Gemini and the Agentforce Video Harness; AutoBarista buyers point a phone camera at the machine for spoken, step-by-step setup grounded in product docs. Limited US pilot starts this week; came out of the AI Foundry incubation program; early measures are usage and return visits, deflection later.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Paige employee service agent (IT/HR) blog",
+      "url": "https://www.salesforce.com/blog/paige-employee-service-agent/",
+      "summary": "Blog (Dec 14): Paige resolves IT and HR requests in Slack, Teams or other channels (access requests, password resets via Okta, hardware, onboarding/offboarding); deterministic steps defined in Agent Script. 'Resolve, not deflect' framing. Not GTM; noted for language.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Salesforce products incl. Agentforce in AWS Marketplace for New Zealand",
+      "url": "https://www.salesforce.com/au/news/press-releases/2026/12/14/salesforce-available-aws-marketplace-new-zealand/",
+      "summary": "Dec 14 press release: Salesforce products including Agentforce available via AWS Marketplace to NZ customers (follows Singapore listing live Dec 14).",
+      "source_type": "newsroom"
+    },
     {
       "date": "2026-12-10",
       "title": "Barclays conference: seats + Flex Credits + Agentic ELA; help.salesforce.com moved to Fin",

@@ -2,9 +2,16 @@
   "name": "Monaco",
   "slug": "monaco",
   "website": "https://www.monaco.com/",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-14",
   "positioning": "AI-native revenue engine / all-in-one sales platform for startups (seed\u2013Series A): replaces legacy CRM + point solutions; agents build TAM, run outbound, capture interactions, manage pipeline; white-glove / forward-deployed sales exec onboarding. Domain: monaco.com (NOT monaco.ai, which is a different site).",
   "recent": [
+    {
+      "date": "2026-12-12",
+      "title": "Agent-run CRM migration from HubSpot or Salesforce in under an hour",
+      "url": "https://www.monaco.com/blog/replacing-your-crm",
+      "summary": "Dec 12 blog (Oliver Salman): agents read HubSpot/Salesforce via a read-only key, propose a full migration plan (stages, fields, owners, custom objects; flag stale fields) in under an hour; after approval data loads in under an hour; workflows rebuilt and tested; email/meeting history rebuilt from connected inboxes. Same day Sam Blond on X: 'We migrate customers off of Hubspot and Salesforce every day... we replace the full suite of sales tools + sales labor (headcount)' (https://x.com/samdblond/status/2131807763567427937).",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-07",
       "title": "Pricing terms published: $10,000 credit commit, usage-based, no seats",
