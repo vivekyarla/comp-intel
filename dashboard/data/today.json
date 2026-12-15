@@ -1,37 +1,33 @@
 {
-  "as_of": "2026-12-14 morning ~8:45 AM PT",
-  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Fri Dec 11 after the morning run – Mon Dec 14 morning PT",
+  "as_of": "2026-12-15 morning ~9:00 AM PT",
+  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Mon Dec 14 after the morning run – Tue Dec 15 morning PT",
   "meaningful_signal": true,
   "market_briefing": {
-    "lede": "GTM vendors were quiet over the weekend; the platforms moved. OpenAI's GPT-6.3 Astra, released Friday, takes call audio and video directly instead of working from transcripts, and Meta's cutoff of third-party agents on WhatsApp took effect Monday in most countries.",
+    "lede": "OpenAI's own usage data says agents now produce most enterprise AI output, and the open question is who controls where those agents run. On Dec 14 a UK regulator ordered WhatsApp kept open to rival agents, and Anthropic gave enterprise admins an API to publish, version and roll back Claude plugins.",
     "bullets": [
       {
-        "text": "Salesforce in Claude had not reached GA as of Monday morning, its Dec 14 target. The AgentExchange listing still says beta and \"General Availability Coming Soon\" (last updated Dec 8), and Salesforce Developers is promoting a live Salesforce in Claude session on Dec 15. The pricing post is unchanged, with still no 30-day metering notice.",
+        "text": "OpenAI says agentic products (Codex, ChatGPT Work, Dots) made 76% of enterprise output tokens in November, up from 38% in May. The top 10% of firms now use 8.1× as much per user as the median, up from 4.9×. Regular plugin use is 23% at those top firms and skills 42%, against almost all OpenAI staff. The same post tells buyers to give each agent its own identity and decide which actions need human approval.",
+        "cites": [
+          {
+            "label": "OpenAI",
+            "url": "https://openai.com/index/enterprise-ai-in-2027/"
+          }
+        ]
+      },
+      {
+        "text": "Salesforce in Claude was still listed as beta on Dec 15, a day past its Dec 14 GA target, and the pricing post still has no 30-day metering notice. A Dec 14 Salesforce engineering post says Agentforce now checks external MCP tools against admin-approved schema signatures at runtime.",
         "cites": [
           {
             "label": "AgentExchange",
             "url": "https://appexchange.salesforce.com/appxListingDetail?listingId=plugin-salesforce-in-claude"
           },
           {
-            "label": "Salesforce Developers on X",
-            "url": "https://x.com/SalesforceDevs/status/2132490932448629148"
-          },
-          {
             "label": "Salesforce",
             "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
-          }
-        ]
-      },
-      {
-        "text": "The WSJ reports that OpenAI's enterprise sales missed its November target by 42% and corporate revenue grew 1% month over month (via TechCrunch, Dec 12). OpenAI's Astra pitch is lower cost per task at unchanged list prices.",
-        "cites": [
-          {
-            "label": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
           },
           {
-            "label": "OpenAI",
-            "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+            "label": "Salesforce Engineering",
+            "url": "https://engineering.salesforce.com/rebuilding-the-brain-of-agentforce-inside-its-next-generation-ai-reasoning-engine/"
           }
         ]
       }
@@ -39,51 +35,122 @@
   },
   "biggest_ai_news": [
     {
-      "title": "OpenAI ships GPT-6.3 Astra",
-      "body": "Dec 11: new flagship in ChatGPT, Codex and the API at unchanged prices ($8/$40 per million tokens). It understands audio and video directly through the Responses and Agents APIs (OpenAI's example: finding where a voice agent interrupts a caller), and a persistent mode works on one request for up to 24 hours.",
+      "title": "OpenAI launches Skydive",
+      "body": "Dec 14: real-time voice-and-text computer use in the ChatGPT macOS app. OpenAI says it finishes OSWorld tasks in about 2 minutes versus 11 before, at similar accuracy. Available to Pro users outside the EEA, UK and Switzerland, and to Business Premium users worldwide (5 hours a week).",
       "new": true,
       "cites": [
         {
           "label": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
+          "url": "https://openai.com/index/meet-skydive/"
         },
         {
-          "label": "ChatGPT release notes",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
         }
       ]
     },
     {
-      "title": "WhatsApp third-party agent cutoff takes effect",
-      "body": "Dec 14: general-purpose third-party assistants such as Instinct are off WhatsApp in the US, India and most markets; Europe, Brazil and Turkey stay open under regulator orders while Meta expands its own Muse assistant.",
-      "new": false,
+      "title": "Google relaunches the Gemini agent",
+      "body": "Dec 14: one continuous Agent thread that sends morning briefings from Gmail and Calendar, calls businesses, signs in through Password Manager and checks out with Google Pay. Free in the US, Canada, Australia and South Korea; TechCrunch counts this as Google's third consumer-agent overhaul in seven months.",
+      "new": true,
       "cites": [
         {
-          "label": "Firstpost",
-          "url": "https://www.firstpost.com/tech/whatsapp-to-block-third-party-ai-assistants-in-india-starting-today-what-changes-for-users-14066537.html"
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/"
         },
         {
-          "label": "Engadget",
-          "url": "https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/"
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/"
         }
       ]
     },
     {
-      "title": "Claude admins can block \"Always allow\" for connector actions",
-      "body": "Dec 12: on Claude Desktop through third-party clouds such as Bedrock, admins can stop users from letting connectors change things in other apps without asking; Dispatch in Cowork was retired Dec 11.",
+      "title": "Claude Plugins API goes GA; model router in beta",
+      "body": "Dec 14: Claude Enterprise admins can publish plugins, pin or roll back the version members get, and set who can use each plugin from their own release pipelines. Auto, a model router that picks the model and effort level for each chat, is in beta.",
       "new": true,
       "cites": [
         {
           "label": "Claude changelog",
-          "url": "https://claude.com/changelog/also-shipped-december-7-2026"
+          "url": "https://claude.com/changelog/plugins-api-is-generally-available"
+        },
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog"
+        }
+      ]
+    },
+    {
+      "title": "Nvidia reportedly pauses China shipments of export-compliant chips",
+      "body": "Dec 15 (Reuters via TechCrunch): shipments of four inference chips, including the L20 and RTX Pro 6000D, are suspended and planned RTX Pro 5500 shipments are cancelled. Nvidia had not commented.",
+      "new": true,
+      "cites": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/"
         }
       ]
     }
   ],
   "what_changed": [
     {
-      "title": "Salesforce in Claude not yet GA on its Dec 14 target",
-      "body": "As of Monday morning PT the AgentExchange listing still shows BETA, \"General Availability Coming Soon\", beta closed to new requests, last updated Dec 8. No GA post on Salesforce's newsroom or Claude's changelog. Salesforce Developers is promoting a live Salesforce in Claude session on Dec 15 at 10 a.m. ET. The Dec 2 pricing post is unchanged: Dec 14 \"targeted\", no metering until 30 days' written notice.",
+      "title": "UK orders Meta to keep rival AI agents on WhatsApp",
+      "body": "Dec 14: the CMA imposed interim measures the same day Meta's third-party agent cutoff took effect. Meta must let rival agents message UK users on the WhatsApp Business Platform on terms no worse than on Dec 8 while the CMA investigates. Meta says the Business API is not a key distribution channel.",
+      "new": true,
+      "cites": [
+        {
+          "label": "GOV.UK (CMA)",
+          "url": "https://www.gov.uk/government/news/cma-orders-meta-to-allow-rival-ai-agents-access-to-whatsapp"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+        }
+      ]
+    },
+    {
+      "title": "OpenAI: agents now 76% of enterprise output",
+      "body": "Dec 15: OpenAI's enterprise report puts the share from agentic products at 76% of output tokens in November, up from 38% in May. Agents produce more than half of output in every industry it studied, but nearly half of output in business, admin and legal roles still comes from plain ChatGPT chat. ChatGPT Enterprise admins can now sign in to compare their org's usage against these benchmarks. OpenAI notes that token volume does not measure business value or cost.",
+      "new": true,
+      "cites": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/enterprise-ai-in-2027/"
+        }
+      ]
+    },
+    {
+      "title": "Skydive makes computer use real-time",
+      "body": "Dec 14: Skydive streams a live view of the desktop and the user's voice to the model instead of working screenshot by screenshot. It pauses for review before actions such as sending a message, and a probe on the model's internal activations screens actions in real time. It draws on existing ChatGPT and Codex limits: 5 hours a week on Pro 100 and 25 on Pro 500.",
+      "new": true,
+      "cites": [
+        {
+          "label": "OpenAI",
+          "url": "https://openai.com/index/meet-skydive/"
+        },
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/"
+        }
+      ]
+    },
+    {
+      "title": "Claude plugins move into admin release pipelines",
+      "body": "Dec 14: with the Plugins API now GA, Claude Enterprise admins can list, publish, version and restrict plugins and download a version's files for review, using an Enterprise Admin API key with read:plugins or write:plugins scope.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/plugins-api-is-generally-available"
+        },
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog"
+        }
+      ]
+    },
+    {
+      "title": "Salesforce in Claude still beta past its GA target",
+      "body": "As of Dec 15 morning the AgentExchange listing still says BETA and \"General Availability Coming Soon\", last updated Dec 8. The pricing post is unchanged, and metering cannot start until 30 days after written notice. A Dec 14 engineering post says Agentforce now runs voice and text on one reasoning engine. Admins approve each MCP tool, and at runtime the engine flags any tool whose schema has changed since approval.",
       "new": true,
       "cites": [
         {
@@ -91,142 +158,108 @@
           "url": "https://appexchange.salesforce.com/appxListingDetail?listingId=plugin-salesforce-in-claude"
         },
         {
-          "label": "Salesforce Developers on X",
-          "url": "https://x.com/SalesforceDevs/status/2132490932448629148"
-        },
-        {
           "label": "Salesforce",
           "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
-        }
-      ]
-    },
-    {
-      "title": "GPT-6.3 Astra reads calls and video natively",
-      "body": "Dec 11: OpenAI says Astra processes sound as tokens, so it picks up tone and overlapping speakers a transcript misses, and can replay a short exchange. Rolling out in ChatGPT Work and Codex for Plus, Pro, Business and Enterprise and through the Responses and Agents APIs; usage limits tripled for Plus, Pro and Business.",
-      "new": true,
-      "cites": [
-        {
-          "label": "OpenAI",
-          "url": "https://openai.com/index/introducing-gpt-6-3-astra"
         },
         {
-          "label": "ChatGPT release notes",
-          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes"
-        }
-      ]
-    },
-    {
-      "title": "Salesforce pilots live video and voice guidance on Agentforce",
-      "body": "Dec 14: SharkNinja's Glimpse, built with Salesforce AI Research on Gemini and the Agentforce Video Harness, lets AutoBarista buyers point a phone camera at the machine and get spoken setup help. Limited US pilot starting this week; success is measured first by use and return visits, with contact-center deflection later.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/"
-        }
-      ]
-    },
-    {
-      "title": "Monaco pitches agent-run CRM migrations off HubSpot and Salesforce",
-      "body": "Dec 12: Monaco says its agents read a HubSpot or Salesforce org with a read-only key, propose a migration plan in under an hour, and load the data in under an hour after approval. The same day CEO Sam Blond replied to an investor weighing HubSpot renewals that Monaco migrates customers off HubSpot and Salesforce every day and replaces sales tools plus headcount.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Monaco",
-          "url": "https://www.monaco.com/blog/replacing-your-crm"
-        },
-        {
-          "label": "Sam Blond on X",
-          "url": "https://x.com/samdblond/status/2131807763567427937"
-        }
-      ]
-    },
-    {
-      "title": "Report: OpenAI enterprise sales missed November target by 42%",
-      "body": "Dec 12 (WSJ via TechCrunch): corporate sales grew a reported 1% month over month and consumer 6%; spending from GitHub, Jane Street and OpenRouter reportedly fell.",
-      "new": true,
-      "cites": [
-        {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+          "label": "Salesforce Engineering",
+          "url": "https://engineering.salesforce.com/rebuilding-the-brain-of-agentforce-inside-its-next-generation-ai-reasoning-engine/"
         }
       ]
     }
   ],
-  "quiet_note": "No launch, funding, M&A or pricing change from Gong, Clay, Nooks, Outreach or Salesloft dated Dec 11 – Dec 14. No root-cause update yet on the Dec 10 Agentforce outage.",
+  "quiet_note": "No launch, funding, M&A or pricing change from Gong, Clay, Nooks, Outreach, Salesloft or Monaco dated Dec 14 – Dec 15.",
   "market_direction": [
     {
       "kind": "up",
-      "label": "Accelerating (models that hear the call)",
-      "text": "GPT-6.3 Astra takes audio and video directly, after Google's Gemini Transcribe 1 (Dec 10); the call-recording layer gets cheaper to build on."
+      "label": "Accelerating (agents as the default enterprise workload)",
+      "text": "OpenAI reports agentic products at 76% of enterprise output tokens, double May's share."
+    },
+    {
+      "kind": "up",
+      "label": "Accelerating (computer use fast enough to watch)",
+      "text": "Skydive works from a live screen feed, and Google's new Gemini agent signs in and checks out for users."
+    },
+    {
+      "kind": "up",
+      "label": "Accelerating (regulators keeping channels open to rival agents)",
+      "text": "The UK CMA blocked Meta's WhatsApp cutoff for UK users during its probe."
     },
     {
       "kind": "flat",
       "label": "Holding (Salesforce partner-surface rollout)",
-      "text": "Salesforce in Claude is still beta on its GA target date and metering has not started."
-    },
-    {
-      "kind": "up",
-      "label": "Accelerating (platforms closing doors to rival agents)",
-      "text": "Meta's WhatsApp cutoff is now in effect outside Europe, Brazil and Turkey."
-    },
-    {
-      "kind": "up",
-      "label": "Accelerating (AI-native CRMs courting switchers)",
-      "text": "Monaco markets one-hour agent-run migrations, after Lightfield's contract buy-out (Nov 16)."
+      "text": "Salesforce in Claude is still beta past its target date; no metering notice yet."
     },
     {
       "kind": "new",
-      "label": "New (enterprise AI revenue under scrutiny)",
-      "text": "Reported OpenAI enterprise miss puts cost per outcome ahead of capability in the pitch."
+      "label": "New (plugins shipped like software)",
+      "text": "Claude Enterprise admins can now version and roll back plugins from their release pipelines."
     }
   ],
   "language_pulse": [
     {
-      "term": "Persistent mode",
-      "gloss": "OpenAI's setting that lets GPT-6.3 Astra work on one request for hours, up to 24 in the API (Dec 11)."
+      "term": "Frontier firms",
+      "gloss": "OpenAI's top 10% of enterprise customers by output tokens per user, now 8.1× the median (Dec 15)."
     },
     {
-      "term": "Agentforce Video Harness",
-      "gloss": "Salesforce AI Research's live camera-and-voice layer behind the SharkNinja Glimpse pilot (Dec 14)."
+      "term": "Agentic enterprise",
+      "gloss": "OpenAI's label for 2027: persistent agents pursue goals over time while employees set direction (Dec 15)."
     },
     {
-      "term": "Forward Deployed Account Executive",
-      "gloss": "Monaco's title for the GTM veterans it staffs alongside its agents (Dec 11)."
+      "term": "Tool schema signature",
+      "gloss": "Agentforce's runtime check that an external MCP tool has not changed since an admin approved it (Dec 14)."
     },
     {
-      "term": "Resolve, not deflect",
-      "gloss": "Salesforce's framing for Paige, its employee service agent for IT and HR requests (Dec 14)."
+      "term": "Check-and-repair loop",
+      "gloss": "Nooks' term for sending structured defect findings back to the model so it fixes its own email draft (Dec 14)."
     }
   ],
   "competitive_moves": [
     {
       "company": "Salesforce",
       "slug": "salesforce",
-      "text": "Salesforce in Claude still beta on its Dec 14 GA target, with a live session set for Dec 15; Agentforce live video and voice pilot with SharkNinja (Dec 14).",
+      "text": "Salesforce in Claude still beta on Dec 15; engineering post details Agentforce's unified voice-and-text reasoning engine with admin-approved MCP tools and runtime schema checks (Dec 14).",
       "cites": [
         {
           "label": "AgentExchange",
           "url": "https://appexchange.salesforce.com/appxListingDetail?listingId=plugin-salesforce-in-claude"
         },
         {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/"
+          "label": "Salesforce Engineering",
+          "url": "https://engineering.salesforce.com/rebuilding-the-brain-of-agentforce-inside-its-next-generation-ai-reasoning-engine/"
+        }
+      ]
+    },
+    {
+      "company": "Outreach",
+      "slug": "outreach",
+      "text": "2026 usage review (Dec 14): 64% of Amplify customers used AI agents in an average month; Revenue Agent sourced about 25% of prospects contacted each month; Kaia analyzed 4.4M calls, up 76%.",
+      "cites": [
+        {
+          "label": "Outreach",
+          "url": "https://www.outreach.ai/resources/blog/outreach-2026-year-in-review"
         }
       ]
     },
     {
       "company": "Monaco",
       "slug": "monaco",
-      "text": "Claims agent-run migrations from HubSpot or Salesforce, with a plan and the data load each under an hour; CEO pitches replacing tools plus headcount (Dec 12).",
+      "text": "Says customers have closed over $2.9B with the platform since its February launch (company claim on X, Dec 14).",
       "cites": [
         {
-          "label": "Monaco",
-          "url": "https://www.monaco.com/blog/replacing-your-crm"
-        },
+          "label": "Monaco on X",
+          "url": "https://x.com/MonacoGTM/status/2132555885922980271"
+        }
+      ]
+    },
+    {
+      "company": "Nooks",
+      "slug": "nooks",
+      "text": "Says 96% of agent-drafted emails go out unedited; a prompt restructure cut drafts failing a quality check from 20% to 11.8% in a live A/B test (Dec 14).",
+      "cites": [
         {
-          "label": "Sam Blond on X",
-          "url": "https://x.com/samdblond/status/2131807763567427937"
+          "label": "Nooks",
+          "url": "https://www.nooks.ai/blog-posts/how-we-cut-ai-email-defects"
         }
       ]
     }
@@ -234,38 +267,38 @@
   "watch": [
     {
       "title": "Salesforce in Claude GA and the metering notice",
-      "body": "GA was targeted for Dec 14 and has not been announced as of Monday morning; Salesforce Developers hosts a Salesforce in Claude session Dec 15. A 30-day metering notice would start the paid clock for agents reaching Salesforce. Claude Duet also turns on by default for Team plans Dec 17.",
+      "body": "GA is now past its Dec 14 target with no new date. A 30-day metering notice would start the paid clock for agents reaching Salesforce; Premium Agentic Security is targeted for Jan 21.",
       "cites": [
+        {
+          "label": "AgentExchange",
+          "url": "https://appexchange.salesforce.com/appxListingDetail?listingId=plugin-salesforce-in-claude"
+        },
         {
           "label": "Salesforce",
           "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
-        },
-        {
-          "label": "Salesforce Developers on X",
-          "url": "https://x.com/SalesforceDevs/status/2132490932448629148"
         }
       ]
     }
   ],
   "interpretation": {
-    "fact": "OpenAI released GPT-6.3 Astra on Dec 11 with native audio and video understanding and a persistent mode at unchanged prices; the WSJ (via TechCrunch) reported OpenAI's enterprise sales missed November targets by 42%. Meta's WhatsApp cutoff of third-party assistants took effect Dec 14 outside Europe, Brazil and Turkey. Salesforce in Claude is still listed as beta on its Dec 14 GA target; Salesforce piloted live video and voice guidance with SharkNinja; Monaco published one-hour agent-run CRM migration claims.",
-    "interpretation": "When frontier models listen to calls directly, raw transcription and summary stop being a moat for conversation-intelligence products; the value moves to deal context, workflow and write-back. Salesforce's Dec 2 timeline is slipping at its first public date; until the metering notice lands, agents reach Salesforce at no extra charge."
+    "fact": "On Dec 14 the UK CMA ordered Meta to keep rival AI agents on WhatsApp for UK users during its investigation; OpenAI launched Skydive; Google relaunched its Gemini agent; Anthropic made the Claude Plugins API GA. On Dec 15 OpenAI reported agentic products at 76% of enterprise output tokens and an 8.1× usage gap between top and median firms, and Reuters reported Nvidia paused some China chip shipments. Salesforce in Claude remains in beta past its Dec 14 GA target.",
+    "interpretation": "As agents become most of the work, control points move to distribution and admin: who can reach users (WhatsApp), which plugin version runs (Claude), and which tools an agent may call (Agentforce schema checks). Releasing usage benchmarks right after a reported enterprise sales miss reads as OpenAI pushing expansion inside existing customers."
   },
   "feed": [
     {
       "company": "Monaco",
       "slug": "monaco",
       "author": {
-        "name": "Sam Blond",
-        "handle": "@samdblond",
-        "url": "https://x.com/samdblond"
+        "name": "Monaco",
+        "handle": "@MonacoGTM",
+        "url": "https://x.com/MonacoGTM"
       },
-      "kind": "founder",
+      "kind": "company",
       "source": "X",
-      "ts": "2026-12-12T09:45:52-08:00",
+      "ts": "2026-12-14T11:18:38-08:00",
       "category": "positioning",
-      "summary": "Sam Blond said Monaco migrates customers off HubSpot and Salesforce every day and replaces the sales tool suite plus sales headcount, replying to an investor weighing HubSpot renewals.",
-      "url": "https://x.com/samdblond/status/2131807763567427937"
+      "summary": "Monaco said its customers have closed over $2.9B with the platform since it launched in February.",
+      "url": "https://x.com/MonacoGTM/status/2132555885922980271"
     }
   ]
 }

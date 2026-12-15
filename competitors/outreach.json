@@ -2,9 +2,16 @@
   "name": "Outreach",
   "slug": "outreach",
   "website": "https://www.outreach.ai/",
-  "as_of": "2026-12-10",
+  "as_of": "2026-12-15",
   "positioning": "Agentic AI platform for revenue teams / revenue orchestration: Omni conversational agent, Agent Studio, purpose-built AI agents (Meeting Prep, Deal, Revenue/Research), Kaia CI, forecasting \u2014 insight to governed action. Primary web domain is outreach.ai (outreach.io 301s there).",
   "recent": [
+    {
+      "date": "2026-12-14",
+      "title": "2026 Year in Review: 64% of Amplify customers used AI agents",
+      "url": "https://www.outreach.ai/resources/blog/outreach-2026-year-in-review",
+      "summary": "Usage data from ~2,500 accounts, Nov 2025\u2013Oct 2026: $806B Outreach-supported pipeline (+5%); 33.2M prospects reached; ~391K weekly users and ~926K sequences (flat). 64% of Amplify customers used at least one AI credit per month (avg of last 3 months); Research Agent updated account fields 16M+ times across 200+ customers; Revenue Agent sourced ~25% of prospects contacted monthly; ~1M AI-drafted emails; 450K questions to AI (Omni + assists); Kaia analyzed 4.4M calls (+76%). CSMs retitled GTM AI Advisors.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-10",
       "title": "AI Sales Agent Trust Index (buyer survey)",

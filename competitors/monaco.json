@@ -2,9 +2,16 @@
   "name": "Monaco",
   "slug": "monaco",
   "website": "https://www.monaco.com/",
-  "as_of": "2026-12-14",
+  "as_of": "2026-12-15",
   "positioning": "AI-native revenue engine / all-in-one sales platform for startups (seed\u2013Series A): replaces legacy CRM + point solutions; agents build TAM, run outbound, capture interactions, manage pipeline; white-glove / forward-deployed sales exec onboarding. Domain: monaco.com (NOT monaco.ai, which is a different site).",
   "recent": [
+    {
+      "date": "2026-12-14",
+      "title": "Claims customers closed $2.9B+ on the platform since February launch",
+      "url": "https://x.com/MonacoGTM/status/2132555885922980271",
+      "summary": "@MonacoGTM reply (Dec 14): 'Pipeline is helpful, but Monaco customers have closed over $2.9B with the platform since we launched in February.' Company claim, unaudited.",
+      "source_type": "x"
+    },
     {
       "date": "2026-12-12",
       "title": "Agent-run CRM migration from HubSpot or Salesforce in under an hour",

@@ -2,9 +2,16 @@
   "name": "Nooks",
   "slug": "nooks",
   "website": "https://www.nooks.ai/",
-  "as_of": "2026-12-08",
+  "as_of": "2026-12-15",
   "positioning": "Revenue Agent Platform / revenue infrastructure for reps and agents: AI prospecting, dialing, sequencing, deal follow-up, coaching, with Nooks Labs research on long-horizon agents. Self-label: Revenue Agent Platform; execution layer for humans + AI agents.",
   "recent": [
+    {
+      "date": "2026-12-14",
+      "title": "Engineering: AI email defects cut 41%; 96% of drafts sent unedited",
+      "url": "https://www.nooks.ai/blog-posts/how-we-cut-ai-email-defects",
+      "summary": "Lin Zhang (Dec 14): agents draft hundreds of thousands of emails per week; 96% sent unedited. Two-stage research model + compose model with cited brief. Restructured compose prompt (platform rules > 5-tier instruction hierarchy > evidence; escaped inputs) cut drafts failing a deterministic check from 20% to 11.8% in a live workspace-randomized A/B. Check-and-repair loop: 94% of repair calls return a clean draft.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-08",
       "title": "Blog: price per token doesn't show what sales AI costs",
@@ -41,6 +48,13 @@
       "source_type": "company_blog"
     },
     {
+      "date": "2026-09-27",
+      "title": "Homepage: 'Revenue infrastructure for reps and agents'; Nooks Labs",
+      "url": "https://www.nooks.ai/",
+      "summary": "As of 2026-09-27, nooks.ai positions as one execution layer across outbound/inbound/deal/expansion/coaching; highlights Nooks Labs applied AI research trained on 1B+ sales interactions; AI Prospecting/Dialing/Sequencing product pillars.",
+      "source_type": "company_website"
+    },
+    {
       "date": "2026-09-24",
       "title": "Nooks Labs: Cracking the hard problem \u2014 sales agents that actually work",
       "url": "https://www.nooks.ai/blog-posts/building-agents-for-sales",
@@ -53,13 +67,6 @@
       "url": "https://www.nooks.ai/blog-posts/loreal-lynch-gtm-now-ai-sales",
       "summary": "Company blog recap of GTM Now podcast: expects AI to prompt reps within 1\u20132 years; frames 10x productivity as a hiring argument; stresses infrastructure (data, governance, dialing) as the hard part of scaling agents.",
       "source_type": "company_blog"
-    },
-    {
-      "date": "2026-09-27",
-      "title": "Homepage: 'Revenue infrastructure for reps and agents'; Nooks Labs",
-      "url": "https://www.nooks.ai/",
-      "summary": "As of 2026-09-27, nooks.ai positions as one execution layer across outbound/inbound/deal/expansion/coaching; highlights Nooks Labs applied AI research trained on 1B+ sales interactions; AI Prospecting/Dialing/Sequencing product pillars.",
-      "source_type": "company_website"
     },
     {
       "date": "2026-08-26",
