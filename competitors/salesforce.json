@@ -2,9 +2,23 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-16",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-16",
+      "title": "Marketing Cloud expansion: Palmata, Listen Labs, Campaign Agent GA, marketing skills in ChatGPT",
+      "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+      "summary": "Dec 16: Marketing Cloud portfolio now includes Palmata (AI discovery/AEO; 23,000+ buyer prompts analyzed internally, +17% positive AI brand perception in 30 days) and Listen Labs (AI-run customer interviews, Listen Twins), both available now. Piper for Marketing from Qualified GA; Campaign Agent GA in Marketing Cloud Next; 15 Marketing Cloud skills in beta in the Salesforce in ChatGPT plugin; MCP support across Marketing Cloud Next, Engagement, Palmata and Contentful. Data 360 goal-based segmentation and agentic activation expected in beta Feb 2027; OpenAI ads CAPI integration available now.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Salesforce in Claude GA, expands to Marketing, Revenue Cloud and B2B Commerce",
+      "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+      "summary": "Dec 15 (one day after the Dec 14 target): GA on Claude Team and Enterprise plans; new prebuilt skills for Marketing, Revenue Cloud (quotes, orders, approvals, assets, catalogs) and B2B Commerce; artifact templates (pipeline dashboards, deal rooms, account briefs) on AgentExchange; Agent Identity (own identity, accountable owner, scoped access) and Agent Tracing (Beta) for individual tool calls. Requires Flex Credits; admins enable connector in Salesforce Go and register the agent. Customers cited: BACA Systems (over half of employees use it), Legora (50%+ of opportunities created/updated in Claude). Pricing post unchanged as of Dec 16: no metering notice yet; Premium Agentic Security still targeted Jan 21; enterprise/partner agents February.",
+      "source_type": "newsroom"
+    },
     {
       "date": "2026-12-15",
       "title": "Salesforce in Claude still beta a day past its Dec 14 GA target",

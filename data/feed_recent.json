@@ -1,7 +1,43 @@
 {
-  "as_of": "2026-12-15T08:47:34.014642-08:00",
+  "as_of": "2026-12-16T08:43:57.994082-08:00",
   "days": 14,
   "items": [
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce",
+        "handle": "@salesforce",
+        "url": "https://x.com/salesforce"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-16T05:02:32-08:00",
+      "category": "launch",
+      "summary": "Salesforce added Palmata (AI brand visibility) and Listen Labs (AI customer research) to Marketing Cloud.",
+      "url": "https://x.com/salesforce/status/2133186012259999808",
+      "also": {
+        "LinkedIn": "https://www.linkedin.com/feed/update/urn:li:activity:7538951706676621312/"
+      }
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce",
+        "handle": "@salesforce",
+        "url": "https://x.com/salesforce"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-15T14:12:31-08:00",
+      "category": "launch",
+      "summary": "Salesforce in Claude is generally available, with skills for marketing, quotes and orders, B2B commerce and CRM dashboards.",
+      "url": "https://x.com/salesforce/status/2132962030965399641",
+      "also": {
+        "LinkedIn": "https://www.linkedin.com/feed/update/urn:li:activity:7538727763592024064/"
+      }
+    },
     {
       "company": "Monaco",
       "slug": "monaco",
@@ -354,21 +390,6 @@
       "category": "launch",
       "summary": "Clay announced Workflows is generally available.",
       "url": "https://x.com/clay/status/2128172401141674166"
-    },
-    {
-      "company": "Nooks",
-      "slug": "nooks",
-      "author": {
-        "name": "Nooks",
-        "handle": "linkedin.com/company/nooksapp",
-        "url": "https://www.linkedin.com/company/nooksapp/"
-      },
-      "kind": "company",
-      "source": "LinkedIn",
-      "ts": "2026-12-02T08:11:46-08:00",
-      "category": "launch",
-      "summary": "Nooks launched Conversation Intelligence and Cowork, both generally available: call data usable in Claude, ChatGPT or any AI tool via API and MCP with no credits or extra fees, plus a desktop companion that coaches live with no meeting bot.",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7533925893409247233/"
     }
   ]
 }
