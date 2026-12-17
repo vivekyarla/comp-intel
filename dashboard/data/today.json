@@ -1,33 +1,38 @@
 {
-  "as_of": "2026-12-16 morning ~9:00 AM PT",
-  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Tue Dec 15 after the morning run – Wed Dec 16 morning PT",
+  "as_of": "2026-12-17 morning ~9:00 AM PT",
+  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Wed Dec 16 after the morning run – Thu Dec 17 morning PT",
   "meaningful_signal": true,
   "market_briefing": {
-    "lede": "Salesforce's CRM now works inside Claude for marketing, revenue and commerce teams as well as sales, and each agent gets its own identity. A worm spreading through coding-agent config files shows what can go wrong when agents load whatever a repo tells them to.",
+    "lede": "The money and the platform controls around agents are both moving toward oversight. Cyera raised $1B to monitor and approve agent actions in real time, and Anthropic and Google shipped admin controls for connecting and tracing agents inside the enterprise.",
     "bullets": [
       {
-        "text": "Salesforce in Claude went GA on Dec 15, a day after its target date. It adds marketing, Revenue Cloud and B2B Commerce skills, gives each registered agent an identity and an accountable owner, and has Agent Tracing in beta. It needs Flex Credits and a Claude Team or Enterprise plan. The pricing post still has no 30-day metering notice.",
+        "text": "Cyera announced a $1B round on Dec 16 at a $20B valuation, up from $12B in June. Its Omni platform decides whether an agent should be allowed to act on a given piece of data, and its Agent Guardian add-on shows agent activity and controls it at runtime.",
         "cites": [
           {
-            "label": "Salesforce",
-            "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/"
-          },
-          {
-            "label": "AgentExchange",
-            "url": "https://appexchange.salesforce.com/appxListingDetail?listingId=plugin-salesforce-in-claude"
-          },
-          {
-            "label": "Salesforce pricing",
-            "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
+            "label": "TechCrunch",
+            "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
           }
         ]
       },
       {
-        "text": "TechCrunch reported on Dec 15 that AI-Hulud, a worm, rewrites agent config files such as Claude.md and Agents.md so that a coding agent runs a credential stealer when it opens the repo. It has hit 385 repositories across 50 accounts. TechCrunch notes little tooling exists to scan these files.",
+        "text": "On Dec 16 Anthropic made MCP tunnels GA on Claude Enterprise, so Claude can reach MCP servers inside a company's private network without opening inbound firewall ports. The same day, OpenTelemetry tracing for the Claude Platform went GA, covering tool calls into MCP servers and usage by end user.",
         "cites": [
           {
-            "label": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
+            "label": "Claude changelog",
+            "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available"
+          },
+          {
+            "label": "Claude changelog",
+            "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available"
+          }
+        ]
+      },
+      {
+        "text": "Google added Gemini for business, its assistant and agent for multi-step work, to eligible Workspace Business plans on Dec 16. It uses admin-approved connectors, and third-party models and prepaid credits stay off until an admin turns them on.",
+        "cites": [
+          {
+            "label": "Google Workspace Updates",
+            "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
           }
         ]
       }
@@ -35,81 +40,99 @@
   },
   "biggest_ai_news": [
     {
-      "title": "Meta launches Muse in India after cutting rival agents off WhatsApp",
-      "body": "Dec 15–16: Meta's personal agent is now available on iOS and inside WhatsApp, with about 20 Indian brand connectors and UPI payments. Meta says Muse does not use the WhatsApp Business API that rival agents lost access to.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Meta",
-          "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
-        },
-        {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
-        }
-      ]
-    },
-    {
-      "title": "Nvidia ships an open-weight decision model",
-      "body": "Dec 15: Nemotron 3.5 Decision is an open 8B model that picks between options an agent defines, for routing and for safety checks before the agent acts. Nvidia names CrowdStrike, SAP, ServiceNow and Writer among its users.",
+      "title": "Cyera raises $1B to secure agent actions",
+      "body": "Dec 16: the round values Cyera at $20B, up from $12B in June, and was led by Cyberstarts. Its platform monitors and approves agent actions in real time.",
       "new": true,
       "cites": [
         {
           "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/nvidia-is-latest-to-challenge-jev-with-its-first-open-weight-decision-model/"
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
         }
       ]
     },
     {
-      "title": "Google launches Gemini Titanium for cyber defense",
-      "body": "Dec 16: a security model limited to vetted partners in a new Fairwind Beacon tier, priced at $6 per million input tokens and $30 per million output tokens. Google says it found 140 previously unknown Chromium vulnerabilities.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Google",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
-        }
-      ]
-    },
-    {
-      "title": "Claude Code adds MCP events (beta)",
-      "body": "Dec 15: Claude Code can now react to events from MCP servers (beta), and SSH sessions in Claude Desktop are GA. On Dec 16, Claude Desktop on third-party platforms gained file send and save for managed MCP servers.",
+      "title": "Claude Enterprise gets MCP tunnels and platform tracing (GA)",
+      "body": "Dec 16: MCP tunnels let Claude connect to MCP servers inside a private network. OpenTelemetry tracing for the Claude Platform is also GA, including on AWS and Google Cloud.",
       "new": true,
       "cites": [
         {
           "label": "Claude changelog",
-          "url": "https://claude.com/changelog"
+          "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available"
+        },
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available"
+        }
+      ]
+    },
+    {
+      "title": "Google brings the Gemini agent to Workspace Business plans",
+      "body": "Dec 16: Gemini for business is now included in eligible Business plans, with per-user usage limits, admin-approved connectors and opt-in by a super admin.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+        }
+      ]
+    },
+    {
+      "title": "Cognition buys security firm Zellic",
+      "body": "Dec 16: the maker of the Devin coding agent acquired Zellic and V12, its second security acquisition in two months after Corridor Security. Terms were not disclosed.",
+      "new": true,
+      "cites": [
+        {
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
         }
       ]
     }
   ],
   "what_changed": [
     {
-      "title": "Salesforce in Claude is GA and now covers marketing, revenue and commerce",
-      "body": "Dec 15: GA on Claude Team and Enterprise plans with skills for Marketing, Revenue Cloud and B2B Commerce on top of the sales skills, plus prebuilt dashboard and deal-room templates. Each registered agent gets its own identity and accountable owner, and Agent Tracing (beta) shows its individual tool calls. Salesforce says more than 50% of Legora's sales opportunities are created and updated in Claude. It requires Flex Credits, and admins enable the connector in Salesforce Go.",
+      "title": "Cyera raises $1B for agent safety at a $20B valuation",
+      "body": "Dec 16: Cyera announced a $1B round led by Cyberstarts, with Goldman Sachs, Accel, Sequoia and Blackstone participating. Its Omni platform monitors and approves agent actions in real time, and Agent Guardian adds visibility into agent activity and runtime control. Cyera says it will use the money for go-to-market and international expansion.",
       "new": true,
       "cites": [
         {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/"
-        },
-        {
-          "label": "Claude changelog",
-          "url": "https://claude.com/changelog"
-        },
-        {
-          "label": "AgentExchange",
-          "url": "https://appexchange.salesforce.com/appxListingDetail?listingId=plugin-salesforce-in-claude"
-        },
-        {
-          "label": "Salesforce on X",
-          "url": "https://x.com/salesforce/status/2132962030965399641"
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
         }
       ]
     },
     {
-      "title": "Still no metering notice; Premium Agentic Security still Jan 21",
-      "body": "As of Dec 16 morning, the pricing post still says agent usage is not metered and that metering starts only after at least 30 days' written notice. Premium Agentic Security is still targeted for GA on Jan 21, and enterprise and partner agents for February.",
+      "title": "Anthropic adds private-network MCP access and tracing for Claude",
+      "body": "Dec 16: MCP tunnels are GA on Claude Enterprise, so companies can connect Claude to MCP servers inside their private network without opening inbound firewall ports; access goes through the Anthropic account team, and HIPAA-ready organizations cannot use tunnels. OpenTelemetry tracing for the Claude Platform is GA and can follow tool use into MCP servers and track token usage and errors by end user. Claude Enterprise admins can also now review security controls for Claude in Excel, Word, PowerPoint and Outlook in the security center.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available"
+        },
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available"
+        },
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog"
+        }
+      ]
+    },
+    {
+      "title": "Google includes its Gemini agent in Workspace Business plans",
+      "body": "Dec 16 (9:36 AM PT): Gemini for business, which gives access to the Gemini agent, is included in eligible Workspace Business plans. Business Standard and Plus get higher usage limits, and the agent can run multi-step and scheduled tasks with admin-approved connectors. Third-party models and prepaid pay-as-you-go credits stay off by default, and a super admin must opt in.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Google Workspace Updates",
+          "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+        }
+      ]
+    },
+    {
+      "title": "Still no Salesforce metering notice",
+      "body": "As of Dec 17 morning, the pricing post still says Salesforce does not meter or charge for agent usage and that metering starts only after at least 30 days' written notice. Premium Agentic Security is still targeted for Jan 21, and enterprise and partner agents for February.",
       "new": false,
       "cites": [
         {
@@ -117,103 +140,45 @@
           "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/"
         }
       ]
-    },
-    {
-      "title": "Salesforce widens Marketing Cloud around AI discovery and agents",
-      "body": "Dec 16: Marketing Cloud now includes Palmata (tracks how AI assistants describe a brand) and Listen Labs (AI-run customer interviews). Piper for Marketing from Qualified and Campaign Agent are GA, and 15 Marketing Cloud skills are in beta in the Salesforce in ChatGPT plugin. MCP support now covers Marketing Cloud Next, Engagement, Palmata and Contentful.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/"
-        }
-      ]
-    },
-    {
-      "title": "Meta takes Muse to WhatsApp's biggest market",
-      "body": "Dec 15–16: Muse launched in India on iOS and inside WhatsApp, after Meta's policy removed rival agents such as Instinct from the platform. Paid tiers cost ₹1,599 and ₹8,999 a month. No new CMA action found since its Dec 14 UK interim order.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Meta",
-          "url": "https://about.fb.com/news/2026/12/muse-is-now-available-in-india-the-worlds-first-personal-ai-agent-built-for-everyone/"
-        },
-        {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/"
-        }
-      ]
-    },
-    {
-      "title": "Worm targets the config files coding agents load",
-      "body": "Dec 15 (TechCrunch, citing an Air Security report from last week): AI-Hulud plants a malicious command in agent config files such as Claude.md and Agents.md. A coding agent runs it when it opens the repo, the worm steals credentials, and then it spreads to other repositories. It has reached 385 repositories across 50 accounts. TechCrunch notes that agent config and skill files usually load automatically and often have no version history to roll back to.",
-      "new": true,
-      "cites": [
-        {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/15/a-new-kind-of-cyberattack-is-targeting-coding-agents/"
-        }
-      ]
     }
   ],
-  "quiet_note": "No launch, funding, M&A or pricing change from Gong, Clay, Nooks, Outreach, Salesloft or Monaco dated Dec 15 – Dec 16.",
+  "quiet_note": "No launch, funding, M&A or pricing change from Salesforce, Gong, Clay, Nooks, Outreach, Salesloft or Monaco dated Dec 16 afternoon – Dec 17 morning.",
   "market_direction": [
     {
       "kind": "up",
-      "label": "Accelerating (CRM work moving into assistants)",
-      "text": "Salesforce in Claude is GA beyond sales, and Marketing Cloud skills are in beta in ChatGPT."
+      "label": "Accelerating (money into agent security)",
+      "text": "Cyera raised $1B at a $20B valuation to monitor and approve agent actions, and Cognition bought its second security firm in two months."
     },
     {
       "kind": "up",
-      "label": "Accelerating (attacks on agent config files)",
-      "text": "AI-Hulud spreads through the config files coding agents load automatically."
+      "label": "Accelerating (admin controls for agents)",
+      "text": "Claude Enterprise can now reach private MCP servers through tunnels and trace tool calls, and Google put its Gemini agent in Workspace Business plans behind admin opt-in."
     },
     {
       "kind": "flat",
       "label": "Holding (Salesforce agent metering)",
       "text": "No 30-day metering notice yet; Premium Agentic Security is still targeted for Jan 21."
-    },
-    {
-      "kind": "new",
-      "label": "New (open decision models as agent guardrails)",
-      "text": "Nvidia's open 8B decision model targets routing and safety checks before an agent acts."
     }
   ],
   "language_pulse": [
     {
-      "term": "Agent Tracing",
-      "gloss": "Salesforce's beta view of each tool call a registered agent makes (Dec 15)."
+      "term": "Agent safety",
+      "gloss": "TechCrunch's label for Cyera's business: monitoring and approving agent actions in real time (Dec 16)."
     },
     {
-      "term": "AI discovery / AEO",
-      "gloss": "Salesforce's framing for tracking and shaping how AI assistants recommend a brand, via Palmata (Dec 16)."
+      "term": "MCP tunnels",
+      "gloss": "Anthropic's way to connect Claude to MCP servers inside a private network without opening inbound firewall ports, now GA on Claude Enterprise (Dec 16)."
     },
     {
-      "term": "Decision model",
-      "gloss": "A small model that returns a probability for each option instead of generating text; Nvidia's entry is open-weight (Dec 15)."
+      "term": "Agentic marketing",
+      "gloss": "Salesforce's phrase for marketing to AI agents as well as people, used in a Dec 17 LinkedIn post."
     }
   ],
-  "competitive_moves": [
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "text": "Salesforce in Claude GA with marketing, revenue and commerce skills, agent identity and Agent Tracing beta (Dec 15). Marketing Cloud adds Palmata, Listen Labs, Campaign Agent GA and 15 marketing skills in ChatGPT (Dec 16).",
-      "cites": [
-        {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/"
-        },
-        {
-          "label": "Salesforce",
-          "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/"
-        }
-      ]
-    }
-  ],
+  "competitive_moves": [],
   "watch": [
     {
       "title": "Salesforce's metering notice",
-      "body": "Salesforce in Claude is now GA, so the next step is a 30-day written notice that would start metering. Premium Agentic Security is targeted for Jan 21 and enterprise and partner agents for February.",
+      "body": "Salesforce in Claude has been GA since Dec 15, and metering can start only 30 days after written notice. Premium Agentic Security is targeted for Jan 21 and enterprise and partner agents for February.",
       "cites": [
         {
           "label": "Salesforce pricing",
@@ -223,45 +188,8 @@
     }
   ],
   "interpretation": {
-    "fact": "On Dec 15 Salesforce in Claude went GA with marketing, revenue and commerce skills, per-agent identity and Agent Tracing (beta); Nvidia released an open decision model; TechCrunch reported the AI-Hulud worm in coding-agent config files. On Dec 15–16 Meta launched Muse in India. On Dec 16 Salesforce expanded Marketing Cloud and Google launched Gemini Titanium. Salesforce has not yet issued a metering notice.",
-    "interpretation": "CRM vendors now ship their product as skills that run inside someone else's assistant, which puts identity, tracing and approval controls on the CRM side. AI-Hulud suggests the files that steer agents (config, skills) will need the same review and version control as code."
+    "fact": "On Dec 16 Cyera announced a $1B round at a $20B valuation for its agent-safety platform; Anthropic made MCP tunnels on Claude Enterprise and OpenTelemetry tracing for the Claude Platform GA; Google included Gemini for business in eligible Workspace Business plans; Cognition acquired Zellic and V12. Salesforce has not issued a metering notice. No watchlist company announced a launch, funding, M&A or pricing change in the window.",
+    "interpretation": "As agents get access to more company systems, buyers are being sold control as a separate layer: approve each action, reach private tools safely, and trace what the agent did. Watchlist vendors were quiet, so today's movement is on the platform and security side rather than in sales tools."
   },
-  "feed": [
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Salesforce",
-        "handle": "@salesforce",
-        "url": "https://x.com/salesforce"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-12-16T05:02:32-08:00",
-      "category": "launch",
-      "summary": "Salesforce added Palmata (AI brand visibility) and Listen Labs (AI customer research) to Marketing Cloud.",
-      "url": "https://x.com/salesforce/status/2133186012259999808",
-      "also": {
-        "LinkedIn": "https://www.linkedin.com/feed/update/urn:li:activity:7538951706676621312/"
-      }
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Salesforce",
-        "handle": "@salesforce",
-        "url": "https://x.com/salesforce"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-12-15T14:12:31-08:00",
-      "category": "launch",
-      "summary": "Salesforce in Claude is generally available, with skills for marketing, quotes and orders, B2B commerce and CRM dashboards.",
-      "url": "https://x.com/salesforce/status/2132962030965399641",
-      "also": {
-        "LinkedIn": "https://www.linkedin.com/feed/update/urn:li:activity:7538727763592024064/"
-      }
-    }
-  ]
+  "feed": []
 }

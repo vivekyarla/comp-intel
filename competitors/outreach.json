@@ -2,9 +2,23 @@
   "name": "Outreach",
   "slug": "outreach",
   "website": "https://www.outreach.ai/",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-17",
   "positioning": "Agentic AI platform for revenue teams / revenue orchestration: Omni conversational agent, Agent Studio, purpose-built AI agents (Meeting Prep, Deal, Revenue/Research), Kaia CI, forecasting \u2014 insight to governed action. Primary web domain is outreach.ai (outreach.io 301s there).",
   "recent": [
+    {
+      "date": "2026-12-17",
+      "title": "2026 Nucleo Award winners announced",
+      "url": "https://www.outreach.ai/company/newsroom/outreach-announces-2026-nucleo-award-winners-celebrating-customers-redefining-modern-revenue-teams-with-agentic-ai",
+      "summary": "Dec 17 customer awards. Winners include ServiceNow (pilot: prep time cut 88%, from 3,000+ hours to 357), SolarWinds, MarginEdge, Cohesity and Avis Budget Group. Customer recognition, not a product change.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "AI x CxO conversation with Forrester's Anthony McPartlin on 2027 AI strategy",
+      "url": "https://www.outreach.ai/resources/blog/ai-in-revenue-2027-predictions",
+      "summary": "Dec 16 blog: CXO Conversation Series opener. McPartlin expects 2027 buyers to ask harder questions about revenue impact, and says a good go-to-market AI strategy starts with the business strategy, with the CRO owning it, RevOps as operational architect and the CIO on governance. Thought leadership.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-14",
       "title": "2026 Year in Review: 64% of Amplify customers used AI agents",

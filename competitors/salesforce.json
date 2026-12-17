@@ -2,9 +2,37 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-16",
+  "as_of": "2026-12-17",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-17",
+      "title": "Pricing post recheck: still no metering notice",
+      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "summary": "As of Dec 17 morning the Dec 2 pricing post is unchanged: 'We don't meter or charge for agent usage today. Metering starts only after we give you at least 30 days' written notice.' Premium Agentic Security still targeted Jan 21; enterprise and partner agents February.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Koa Decisions (Preview) tops Artificial Analysis Decision Index",
+      "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview",
+      "summary": "Dec 17: third-party benchmark. Koa Decisions (Preview), available via the Agentforce Labs API and free in preview with rate limits, scores 81 on the Decision Index v2.1, ahead of GLiDE v1.3 and Gemini Decision 2. Koa Decisions itself was introduced Nov 6.",
+      "source_type": "benchmark"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Architect blog: Personal Agent Protocol (Poppy) gateway for customers' personal agents",
+      "url": "https://www.salesforce.com/blog/personal-agent-protocol-gateway/",
+      "summary": "Dec 16 (7:20 PM PT): Salesforce Architect Relations built a reference gateway (MuleSoft Omni Gateway with a custom policy, Experience Cloud site with an Agentforce Service Agent) that gives a customer's personal agent limited, revocable access without sharing a password, using the open Poppy spec, and shows how to record that a personal agent acted for a customer. Reference build, not a product launch.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Salesforce leaders' 2027 predictions: agents at work, at home, and the human premium",
+      "url": "https://www.salesforce.com/news/stories/future-of-salesforce/",
+      "summary": "Published Dec 16 8:30 AM PT (before the Dec 16 morning run). Predictions include companies writing more for agents than people, 'managers of agents' as a career path, personal agents as the new digital front door reached through open agent protocols, and a premium on human-made work.",
+      "source_type": "newsroom"
+    },
     {
       "date": "2026-12-16",
       "title": "Marketing Cloud expansion: Palmata, Listen Labs, Campaign Agent GA, marketing skills in ChatGPT",
