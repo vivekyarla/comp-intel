@@ -1,38 +1,42 @@
 {
-  "as_of": "2026-12-17 morning ~9:00 AM PT",
-  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Wed Dec 16 after the morning run – Thu Dec 17 morning PT",
+  "as_of": "2026-12-18 morning ~9:00 AM PT",
+  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Thu Dec 17 after the morning run – Fri Dec 18 morning PT",
   "meaningful_signal": true,
   "market_briefing": {
-    "lede": "The money and the platform controls around agents are both moving toward oversight. Cyera raised $1B to monitor and approve agent actions in real time, and Anthropic and Google shipped admin controls for connecting and tracing agents inside the enterprise.",
+    "lede": "Application vendors are training their own models for one job, and the tools that build software are splitting work across parallel agents and swappable models. Fin, which Salesforce owns, shipped a customer-service model pre-trained from scratch, and Salesforce and Perplexity both released coding agents that plan a build and run parts of it in parallel.",
     "bullets": [
       {
-        "text": "Cyera announced a $1B round on Dec 16 at a $20B valuation, up from $12B in June. Its Omni platform decides whether an agent should be allowed to act on a given piece of data, and its Agent Guardian add-on shows agent activity and controls it at runtime.",
+        "text": "On Dec 17 Fin introduced Apex 3, which it calls the first large language model both pre-trained and post-trained from scratch for customer service. Fin says Apex 3 has answered most Fin conversations for the past month, with 50% fewer hallucinations than Apex 2, and argues that vertical models trained for one job will beat general-purpose ones on that job.",
         "cites": [
           {
-            "label": "TechCrunch",
-            "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
-          }
-        ]
-      },
-      {
-        "text": "On Dec 16 Anthropic made MCP tunnels GA on Claude Enterprise, so Claude can reach MCP servers inside a company's private network without opening inbound firewall ports. The same day, OpenTelemetry tracing for the Claude Platform went GA, covering tool calls into MCP servers and usage by end user.",
-        "cites": [
-          {
-            "label": "Claude changelog",
-            "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available"
+            "label": "Fin",
+            "url": "https://fin.ai/blog/apex-3"
           },
           {
-            "label": "Claude changelog",
-            "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available"
+            "label": "Salesforce on X",
+            "url": "https://x.com/salesforce/status/2133658749604938128"
           }
         ]
       },
       {
-        "text": "Google added Gemini for business, its assistant and agent for multi-step work, to eligible Workspace Business plans on Dec 16. It uses admin-approved connectors, and third-party models and prepaid credits stay off until an admin turns them on.",
+        "text": "The same day, Salesforce put Orchestrate into open beta in Agentforce Vibes. It turns one prompt into an execution plan the user approves, then runs parallel sub-agents to build a multi-part Salesforce app, with task-level review of changes before deployment.",
         "cites": [
           {
-            "label": "Google Workspace Updates",
-            "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+            "label": "Salesforce Developers Blog",
+            "url": "https://developer.salesforce.com/blogs/2026/12/build-complex-apps-faster-with-orchestrate-beta-in-agentforce-vibes"
+          }
+        ]
+      },
+      {
+        "text": "Perplexity launched Perplexity for Engineering on Dec 17, a coding agent in its Mac app and CLI. The task's context lives outside the model, so an engineer can switch to another provider's model mid-task, and one model can write code while another reviews it.",
+        "cites": [
+          {
+            "label": "9to5Mac",
+            "url": "https://9to5mac.com/2026/12/17/perplexity-for-enginee"
+          },
+          {
+            "label": "TNW",
+            "url": "https://thenextweb.com/news/perplexity-for-engineering-coding-agent-claude-code-codex"
           }
         ]
       }
@@ -40,99 +44,103 @@
   },
   "biggest_ai_news": [
     {
-      "title": "Cyera raises $1B to secure agent actions",
-      "body": "Dec 16: the round values Cyera at $20B, up from $12B in June, and was led by Cyberstarts. Its platform monitors and approves agent actions in real time.",
+      "title": "Google introduces Gemini Helium for high-volume work",
+      "body": "Dec 18: a fast, lower-cost model for high-volume workloads, parallel sub-agents and coding, available in the Gemini API, AI Studio, the Gemini app and Search. Google says it matches Gemini Hydrogen's top intelligence score while using over 40% fewer output tokens.",
       "new": true,
       "cites": [
         {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
         }
       ]
     },
     {
-      "title": "Claude Enterprise gets MCP tunnels and platform tracing (GA)",
-      "body": "Dec 16: MCP tunnels let Claude connect to MCP servers inside a private network. OpenTelemetry tracing for the Claude Platform is also GA, including on AWS and Google Cloud.",
+      "title": "Perplexity launches a coding agent that switches models mid-task",
+      "body": "Dec 17: Perplexity for Engineering runs in the Mac app and CLI for Pro and Max subscribers. Perplexity says its CLI tops Artificial Analysis's Coding Agent Index at 60.2, a tenth of a point ahead of GitHub Copilot.",
       "new": true,
       "cites": [
         {
-          "label": "Claude changelog",
-          "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available"
+          "label": "9to5Mac",
+          "url": "https://9to5mac.com/2026/12/17/perplexity-for-enginee"
         },
         {
-          "label": "Claude changelog",
-          "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available"
+          "label": "TNW",
+          "url": "https://thenextweb.com/news/perplexity-for-engineering-coding-agent-claude-code-codex"
         }
       ]
     },
     {
-      "title": "Google brings the Gemini agent to Workspace Business plans",
-      "body": "Dec 16: Gemini for business is now included in eligible Business plans, with per-user usage limits, admin-approved connectors and opt-in by a super admin.",
+      "title": "Microsoft adds OpenAI's GPT-6.3 Astra to Copilot",
+      "body": "Dec 17: Astra is available in Copilot Cowork, Word, Excel, PowerPoint and Copilot Studio, with usage-based billing and admin control over access and spending.",
       "new": true,
       "cites": [
         {
-          "label": "Google Workspace Updates",
-          "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+          "label": "Microsoft",
+          "url": "https://techcommunity.microsoft.com/blog/microsoft-copilot-blog/available-today-openais-gpt-6-3-astra-in-microsoft-copilot/4583376"
         }
       ]
     },
     {
-      "title": "Cognition buys security firm Zellic",
-      "body": "Dec 16: the maker of the Devin coding agent acquired Zellic and V12, its second security acquisition in two months after Corridor Security. Terms were not disclosed.",
+      "title": "OpenAI adds live video to ChatGPT voice mode",
+      "body": "Dec 18: GPT-Live-1.2 can see through the phone camera or a shared screen and is now the default voice model for Plus, Pro, Business and Enterprise users.",
       "new": true,
       "cites": [
         {
           "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/"
+          "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/"
         }
       ]
     }
   ],
   "what_changed": [
     {
-      "title": "Cyera raises $1B for agent safety at a $20B valuation",
-      "body": "Dec 16: Cyera announced a $1B round led by Cyberstarts, with Goldman Sachs, Accel, Sequoia and Blackstone participating. Its Omni platform monitors and approves agent actions in real time, and Agent Guardian adds visibility into agent activity and runtime control. Cyera says it will use the money for go-to-market and international expansion.",
+      "title": "Fin ships Apex 3, a customer-service model trained from scratch",
+      "body": "Dec 17: Fin, which Salesforce owns, introduced Apex 3, its first model pre-trained from scratch. Fin reports 12.3% more hard resolutions, 50% fewer hallucinations and 19% faster responses than Apex 2, and says Apex 3 has handled most Fin conversations for the past month. Salesforce promoted the launch on X the same day.",
       "new": true,
       "cites": [
         {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/"
+          "label": "Fin",
+          "url": "https://fin.ai/blog/apex-3"
+        },
+        {
+          "label": "Salesforce on X",
+          "url": "https://x.com/salesforce/status/2133658749604938128"
         }
       ]
     },
     {
-      "title": "Anthropic adds private-network MCP access and tracing for Claude",
-      "body": "Dec 16: MCP tunnels are GA on Claude Enterprise, so companies can connect Claude to MCP servers inside their private network without opening inbound firewall ports; access goes through the Anthropic account team, and HIPAA-ready organizations cannot use tunnels. OpenTelemetry tracing for the Claude Platform is GA and can follow tool use into MCP servers and track token usage and errors by end user. Claude Enterprise admins can also now review security controls for Claude in Excel, Word, PowerPoint and Outlook in the security center.",
+      "title": "Orchestrate enters open beta in Agentforce Vibes",
+      "body": "Dec 17: Orchestrate builds multi-part Salesforce apps from a single prompt. It asks clarifying questions, writes an execution plan for the user to approve before any files change, dispatches parallel sub-agents, and lets the user review changes task by task before deploying to an org.",
       "new": true,
       "cites": [
         {
-          "label": "Claude changelog",
-          "url": "https://claude.com/changelog/mcp-tunnels-is-generally-available"
-        },
-        {
-          "label": "Claude changelog",
-          "url": "https://claude.com/changelog/opentelemetry-for-claude-platform-is-generally-available"
-        },
-        {
-          "label": "Claude changelog",
-          "url": "https://claude.com/changelog"
+          "label": "Salesforce Developers Blog",
+          "url": "https://developer.salesforce.com/blogs/2026/12/build-complex-apps-faster-with-orchestrate-beta-in-agentforce-vibes"
         }
       ]
     },
     {
-      "title": "Google includes its Gemini agent in Workspace Business plans",
-      "body": "Dec 16 (9:36 AM PT): Gemini for business, which gives access to the Gemini agent, is included in eligible Workspace Business plans. Business Standard and Plus get higher usage limits, and the agent can run multi-step and scheduled tasks with admin-approved connectors. Third-party models and prepaid pay-as-you-go credits stay off by default, and a super admin must opt in.",
+      "title": "Anthropic adds admin usage reports and zero data retention for companies building on Claude",
+      "body": "Dec 17: Smart Reports MCP (beta) lets Claude Enterprise admins ask Claude in a chat how their organization uses it and compare the answers with data from their own connectors, such as a CRM. Companies building products on Claude can now offer eligible customers zero data retention with Enterprise Frontier Safeguards (beta). Certified queries and live sharing in Claude Data are GA; on most Enterprise plans certified queries turn on by default Jan 6, 2027.",
       "new": true,
       "cites": [
         {
-          "label": "Google Workspace Updates",
-          "url": "https://workspaceupdates.googleblog.com/2026/12/bringing-gemini-agent-and-new-admin-controls-to-Google-Workspace-Business-plans.html"
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/smart-reports-mcp"
+        },
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/enterprise-frontier-safeguards-for-platforms-beta"
+        },
+        {
+          "label": "Claude changelog",
+          "url": "https://claude.com/changelog/claude-data-certified-queries-live-sharing-ga"
         }
       ]
     },
     {
       "title": "Still no Salesforce metering notice",
-      "body": "As of Dec 17 morning, the pricing post still says Salesforce does not meter or charge for agent usage and that metering starts only after at least 30 days' written notice. Premium Agentic Security is still targeted for Jan 21, and enterprise and partner agents for February.",
+      "body": "As of Dec 18 morning, the pricing post still says Salesforce does not meter or charge for agent usage and that metering starts only after at least 30 days' written notice. Premium Agentic Security is still targeted for Jan 21, and enterprise and partner agents for February.",
       "new": false,
       "cites": [
         {
@@ -142,17 +150,17 @@
       ]
     }
   ],
-  "quiet_note": "No launch, funding, M&A or pricing change from Salesforce, Gong, Clay, Nooks, Outreach, Salesloft or Monaco dated Dec 16 afternoon – Dec 17 morning.",
+  "quiet_note": "No launch, funding, M&A or pricing change from Gong, Clay, Nooks, Outreach, Salesloft or Monaco dated Dec 17 morning – Dec 18 morning.",
   "market_direction": [
     {
       "kind": "up",
-      "label": "Accelerating (money into agent security)",
-      "text": "Cyera raised $1B at a $20B valuation to monitor and approve agent actions, and Cognition bought its second security firm in two months."
+      "label": "Accelerating (vendors training their own vertical models)",
+      "text": "Fin released Apex 3, pre-trained from scratch for customer service, and says domain-trained models beat general-purpose ones on that job."
     },
     {
       "kind": "up",
-      "label": "Accelerating (admin controls for agents)",
-      "text": "Claude Enterprise can now reach private MCP servers through tunnels and trace tool calls, and Google put its Gemini agent in Workspace Business plans behind admin opt-in."
+      "label": "Accelerating (parallel and multi-model coding agents)",
+      "text": "Salesforce's Orchestrate beta plans a build and runs parallel sub-agents, and Perplexity for Engineering lets engineers switch models mid-task."
     },
     {
       "kind": "flat",
@@ -162,19 +170,35 @@
   ],
   "language_pulse": [
     {
-      "term": "Agent safety",
-      "gloss": "TechCrunch's label for Cyera's business: monitoring and approving agent actions in real time (Dec 16)."
+      "term": "Trained from scratch for customer service",
+      "gloss": "Fin's claim for Apex 3: the first LLM both pre-trained and post-trained specifically for customer service (Dec 17)."
     },
     {
-      "term": "MCP tunnels",
-      "gloss": "Anthropic's way to connect Claude to MCP servers inside a private network without opening inbound firewall ports, now GA on Claude Enterprise (Dec 16)."
+      "term": "Orchestrate",
+      "gloss": "Salesforce's plan-then-build mode in Agentforce Vibes, with parallel sub-agents and task-level change review, in open beta (Dec 17)."
     },
     {
-      "term": "Agentic marketing",
-      "gloss": "Salesforce's phrase for marketing to AI agents as well as people, used in a Dec 17 LinkedIn post."
+      "term": "Parallel sub-agents",
+      "gloss": "Used by Salesforce for Orchestrate (Dec 17) and by Google for Gemini Helium's high-volume workloads (Dec 18)."
     }
   ],
-  "competitive_moves": [],
+  "competitive_moves": [
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "text": "Fin, which Salesforce owns, launched Apex 3, a customer-service model pre-trained from scratch (Dec 17). Orchestrate entered open beta in Agentforce Vibes, building Salesforce apps from one prompt with an approved plan and parallel sub-agents (Dec 17).",
+      "cites": [
+        {
+          "label": "Fin",
+          "url": "https://fin.ai/blog/apex-3"
+        },
+        {
+          "label": "Salesforce Developers Blog",
+          "url": "https://developer.salesforce.com/blogs/2026/12/build-complex-apps-faster-with-orchestrate-beta-in-agentforce-vibes"
+        }
+      ]
+    }
+  ],
   "watch": [
     {
       "title": "Salesforce's metering notice",
@@ -188,8 +212,39 @@
     }
   ],
   "interpretation": {
-    "fact": "On Dec 16 Cyera announced a $1B round at a $20B valuation for its agent-safety platform; Anthropic made MCP tunnels on Claude Enterprise and OpenTelemetry tracing for the Claude Platform GA; Google included Gemini for business in eligible Workspace Business plans; Cognition acquired Zellic and V12. Salesforce has not issued a metering notice. No watchlist company announced a launch, funding, M&A or pricing change in the window.",
-    "interpretation": "As agents get access to more company systems, buyers are being sold control as a separate layer: approve each action, reach private tools safely, and trace what the agent did. Watchlist vendors were quiet, so today's movement is on the platform and security side rather than in sales tools."
+    "fact": "On Dec 17 Fin, which Salesforce owns, introduced Apex 3, a customer-service model pre-trained from scratch, and Salesforce put Orchestrate into open beta in Agentforce Vibes. Anthropic released Smart Reports MCP for Claude Enterprise admins and zero data retention with Enterprise Frontier Safeguards for companies building on Claude. On Dec 17 Microsoft added GPT-6.3 Astra to Copilot and Perplexity launched Perplexity for Engineering; on Dec 18 Google introduced Gemini Helium and OpenAI added live video to ChatGPT voice mode. Salesforce has not issued a metering notice. Gong, Clay, Nooks, Outreach, Salesloft and Monaco announced no launch, funding, M&A or pricing change in the window.",
+    "interpretation": "The competitive pitch is moving from which frontier model a product uses to whether the vendor owns a model tuned for one job, as Fin argues with Apex 3. At the same time, coding and build tools are treating models as interchangeable parts behind a plan, with parallel sub-agents doing the work. Both trends put pressure on GTM products to show results on the specific job rather than on the model brand."
   },
-  "feed": []
+  "feed": [
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce",
+        "handle": "@salesforce",
+        "url": "https://x.com/salesforce"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-17T12:21:02-08:00",
+      "category": "launch",
+      "summary": "Salesforce said its Fin team released Apex 3, a customer-service LLM trained from scratch, which has handled most Fin conversations for the past month with 50% fewer hallucinations than Apex 2.",
+      "url": "https://x.com/salesforce/status/2133658749604938128"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce Developers",
+        "handle": "@SalesforceDevs",
+        "url": "https://x.com/SalesforceDevs"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-17T10:30:04-08:00",
+      "category": "launch",
+      "summary": "Salesforce Developers said Orchestrate in Agentforce Vibes is in open beta, building Salesforce apps from a single prompt with execution plans, parallel sub-agents and task-level change reviews.",
+      "url": "https://x.com/SalesforceDevs/status/2133630826709475794"
+    }
+  ]
 }

@@ -2,9 +2,16 @@
   "name": "Monaco",
   "slug": "monaco",
   "website": "https://www.monaco.com/",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-18",
   "positioning": "AI-native revenue engine / all-in-one sales platform for startups (seed\u2013Series A): replaces legacy CRM + point solutions; agents build TAM, run outbound, capture interactions, manage pipeline; white-glove / forward-deployed sales exec onboarding. Domain: monaco.com (NOT monaco.ai, which is a different site).",
   "recent": [
+    {
+      "date": "2026-12-17",
+      "title": "Co-founder thread: rep-built lookalikes agent books meetings at 9%+ contact-to-meeting",
+      "url": "https://x.com/abishekv/status/2133630572404834313",
+      "summary": "Dec 17 X thread by co-founder Shek Viswanathan: Monaco moved its best sales rep into engineering; his lookalikes agent targets companies with the customer's problem rather than firmographic lookalikes, and he wrote its evals. Company claim; no launch.",
+      "source_type": "x"
+    },
     {
       "date": "2026-12-14",
       "title": "Claims customers closed $2.9B+ on the platform since February launch",

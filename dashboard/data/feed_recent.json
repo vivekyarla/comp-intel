@@ -1,7 +1,37 @@
 {
-  "as_of": "2026-12-17T08:52:34.566054-08:00",
+  "as_of": "2026-12-18T08:48:17.795843-08:00",
   "days": 14,
   "items": [
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce",
+        "handle": "@salesforce",
+        "url": "https://x.com/salesforce"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-17T12:21:02-08:00",
+      "category": "launch",
+      "summary": "Salesforce said its Fin team released Apex 3, a customer-service LLM trained from scratch, which has handled most Fin conversations for the past month with 50% fewer hallucinations than Apex 2.",
+      "url": "https://x.com/salesforce/status/2133658749604938128"
+    },
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "author": {
+        "name": "Salesforce Developers",
+        "handle": "@SalesforceDevs",
+        "url": "https://x.com/SalesforceDevs"
+      },
+      "kind": "company",
+      "source": "X",
+      "ts": "2026-12-17T10:30:04-08:00",
+      "category": "launch",
+      "summary": "Salesforce Developers said Orchestrate in Agentforce Vibes is in open beta, building Salesforce apps from a single prompt with execution plans, parallel sub-agents and task-level change reviews.",
+      "url": "https://x.com/SalesforceDevs/status/2133630826709475794"
+    },
     {
       "company": "Salesforce",
       "slug": "salesforce",
@@ -202,85 +232,6 @@
       "category": "take",
       "summary": "Nooks said its 2027 sales plan takes it from 45 AEs to 130, built as one human + agent team; its CRO and VP of RevOps walk through the capacity model live on Dec 8 at 9 AM PT.",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7535776880357003264/"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Marc Benioff",
-        "handle": "@Benioff",
-        "url": "https://x.com/Benioff"
-      },
-      "kind": "founder",
-      "source": "X",
-      "ts": "2026-12-03T18:10:33-08:00",
-      "category": "launch",
-      "summary": "Marc Benioff announced SOV-Omni-1-Mini, an open-weight (Apache 2.0) voice model that reasons from speech and calls tools, now on Hugging Face.",
-      "url": "https://x.com/Benioff/status/2128673280483852751"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Marc Benioff",
-        "handle": "@Benioff",
-        "url": "https://x.com/Benioff"
-      },
-      "kind": "founder",
-      "source": "X",
-      "ts": "2026-12-03T17:31:35-08:00",
-      "category": "take",
-      "summary": "Marc Benioff posted Slack's cyber week numbers: 250K third-party agents live, 1.5B MCP tool calls and 5M+ people working alongside agents.",
-      "url": "https://x.com/Benioff/status/2128663473496432865"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Salesforce",
-        "handle": "linkedin.com/company/salesforce",
-        "url": "https://www.linkedin.com/company/salesforce/"
-      },
-      "kind": "company",
-      "source": "LinkedIn",
-      "ts": "2026-12-03T14:36:58.922000-08:00",
-      "category": "launch",
-      "summary": "Salesforce's AIforce Ecosystem uses its Headless Toolkit to build apps, update deals, and create dashboards with existing data.",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7534385221534810114/",
-      "engagement": {
-        "reactions": 348,
-        "comments": 30
-      }
-    },
-    {
-      "company": "Monaco",
-      "slug": "monaco",
-      "author": {
-        "name": "Sam Blond",
-        "handle": "@samdblond",
-        "url": "https://x.com/samdblond"
-      },
-      "kind": "founder",
-      "source": "X",
-      "ts": "2026-12-03T11:40:23-08:00",
-      "category": "take",
-      "summary": "Monaco CEO Sam Blond shared the company's guide to creative marketing campaigns and said Monaco went from 0 to $25M in its first year.",
-      "url": "https://x.com/samdblond/status/2128575090036203881"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Salesforce News & Insights",
-        "handle": "@SalesforceNews",
-        "url": "https://x.com/SalesforceNews"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-12-03T09:01:28-08:00",
-      "category": "partnership",
-      "summary": "Salesforce announced the expansion of its AIforce Ecosystem with Legora, Lovable, Gamma, Replit and Vercel.",
-      "url": "https://x.com/SalesforceNews/status/2128535097028628568"
     }
   ]
 }

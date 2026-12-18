@@ -2,9 +2,37 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-18",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-18",
+      "title": "Pricing post recheck: still no metering notice",
+      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "summary": "As of Dec 18 morning the Dec 2 pricing post is unchanged: 'We don't meter or charge for agent usage today. Metering starts only after we give you at least 30 days' written notice.' Premium Agentic Security still targeted Jan 21; enterprise and partner agents February.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Fin launches Apex 3, a customer-service LLM pre-trained from scratch",
+      "url": "https://fin.ai/blog/apex-3",
+      "summary": "Dec 17: Fin, which Salesforce owns, introduced Apex 3, its first model pre-trained from scratch and, per Fin, the first LLM both pre-trained and post-trained for customer service. Fin reports 12.3% more hard resolutions, 50% fewer hallucinations and 19% faster responses than Apex 2; Apex Flash 3 resolves 8.4% more calls with 31% fewer hallucinations than Apex Flash 2. Apex 3 has answered most Fin conversations for the past month. Salesforce X post: https://x.com/salesforce/status/2133658749604938128",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Orchestrate (open beta) in Agentforce Vibes",
+      "url": "https://developer.salesforce.com/blogs/2026/12/build-complex-apps-faster-with-orchestrate-beta-in-agentforce-vibes",
+      "summary": "Dec 17 Salesforce Developers blog: Orchestrate builds multi-part Salesforce apps from one prompt; asks clarifying questions, produces an execution plan the user approves before files change, runs parallel sub-agents, and allows task-level review before deployment. X: https://x.com/SalesforceDevs/status/2133630826709475794",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Salesforce story: headless AI got sellers ready for 11 acquired products in 36 hours",
+      "url": "https://www.salesforce.com/news/stories/headless-ai-sales-readiness/",
+      "summary": "Dec 17 internal case study from Salesforce's Global Field Readiness team: agentic micro-learning in Slack with source-verified answers, pitch videos and a pitch coach, built on a headless architecture with MCP servers and human approval gates. Not a product launch.",
+      "source_type": "newsroom"
+    },
     {
       "date": "2026-12-17",
       "title": "Pricing post recheck: still no metering notice",
