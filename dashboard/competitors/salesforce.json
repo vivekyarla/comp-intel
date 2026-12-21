@@ -2,21 +2,634 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-10-15",
+  "as_of": "2026-12-21",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-21",
+      "title": "Pricing post recheck: still no metering notice",
+      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "summary": "As of Dec 21 morning the Dec 2 pricing post is unchanged: 'We don't meter or charge for agent usage today. Metering starts only after we give you at least 30 days' written notice.' Premium Agentic Security still targeted Jan 21; enterprise and partner agents February.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Salesforce story: Rapid Iteration Squads (RISFest) \u2014 201 teams, 33 solutions live in 5 days",
+      "url": "https://www.salesforce.com/news/stories/inside-rapid-iteration-squads/",
+      "summary": "Dec 18 newsroom story: in the second week of December, 1,684 Salesforce employees in 201 small squads (business owner, captain, builders directing AI agents) built AI solutions in a week; 33 went live within 5 days and 44 more were on track. Internal way-of-working story, not a product launch.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Pricing post recheck: still no metering notice",
+      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "summary": "As of Dec 18 morning the Dec 2 pricing post is unchanged: 'We don't meter or charge for agent usage today. Metering starts only after we give you at least 30 days' written notice.' Premium Agentic Security still targeted Jan 21; enterprise and partner agents February.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Fin launches Apex 3, a customer-service LLM pre-trained from scratch",
+      "url": "https://fin.ai/blog/apex-3",
+      "summary": "Dec 17: Fin, which Salesforce owns, introduced Apex 3, its first model pre-trained from scratch and, per Fin, the first LLM both pre-trained and post-trained for customer service. Fin reports 12.3% more hard resolutions, 50% fewer hallucinations and 19% faster responses than Apex 2; Apex Flash 3 resolves 8.4% more calls with 31% fewer hallucinations than Apex Flash 2. Apex 3 has answered most Fin conversations for the past month. Salesforce X post: https://x.com/salesforce/status/2133658749604938128",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Orchestrate (open beta) in Agentforce Vibes",
+      "url": "https://developer.salesforce.com/blogs/2026/12/build-complex-apps-faster-with-orchestrate-beta-in-agentforce-vibes",
+      "summary": "Dec 17 Salesforce Developers blog: Orchestrate builds multi-part Salesforce apps from one prompt; asks clarifying questions, produces an execution plan the user approves before files change, runs parallel sub-agents, and allows task-level review before deployment. X: https://x.com/SalesforceDevs/status/2133630826709475794",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Salesforce story: headless AI got sellers ready for 11 acquired products in 36 hours",
+      "url": "https://www.salesforce.com/news/stories/headless-ai-sales-readiness/",
+      "summary": "Dec 17 internal case study from Salesforce's Global Field Readiness team: agentic micro-learning in Slack with source-verified answers, pitch videos and a pitch coach, built on a headless architecture with MCP servers and human approval gates. Not a product launch.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Pricing post recheck: still no metering notice",
+      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "summary": "As of Dec 17 morning the Dec 2 pricing post is unchanged: 'We don't meter or charge for agent usage today. Metering starts only after we give you at least 30 days' written notice.' Premium Agentic Security still targeted Jan 21; enterprise and partner agents February.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-17",
+      "title": "Koa Decisions (Preview) tops Artificial Analysis Decision Index",
+      "url": "https://artificialanalysis.ai/articles/salesforce-koa-decisions-preview",
+      "summary": "Dec 17: third-party benchmark. Koa Decisions (Preview), available via the Agentforce Labs API and free in preview with rate limits, scores 81 on the Decision Index v2.1, ahead of GLiDE v1.3 and Gemini Decision 2. Koa Decisions itself was introduced Nov 6.",
+      "source_type": "benchmark"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Architect blog: Personal Agent Protocol (Poppy) gateway for customers' personal agents",
+      "url": "https://www.salesforce.com/blog/personal-agent-protocol-gateway/",
+      "summary": "Dec 16 (7:20 PM PT): Salesforce Architect Relations built a reference gateway (MuleSoft Omni Gateway with a custom policy, Experience Cloud site with an Agentforce Service Agent) that gives a customer's personal agent limited, revocable access without sharing a password, using the open Poppy spec, and shows how to record that a personal agent acted for a customer. Reference build, not a product launch.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Salesforce leaders' 2027 predictions: agents at work, at home, and the human premium",
+      "url": "https://www.salesforce.com/news/stories/future-of-salesforce/",
+      "summary": "Published Dec 16 8:30 AM PT (before the Dec 16 morning run). Predictions include companies writing more for agents than people, 'managers of agents' as a career path, personal agents as the new digital front door reached through open agent protocols, and a premium on human-made work.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-16",
+      "title": "Marketing Cloud expansion: Palmata, Listen Labs, Campaign Agent GA, marketing skills in ChatGPT",
+      "url": "https://www.salesforce.com/news/stories/expanded-marketing-cloud-portfolio-ai-era/",
+      "summary": "Dec 16: Marketing Cloud portfolio now includes Palmata (AI discovery/AEO; 23,000+ buyer prompts analyzed internally, +17% positive AI brand perception in 30 days) and Listen Labs (AI-run customer interviews, Listen Twins), both available now. Piper for Marketing from Qualified GA; Campaign Agent GA in Marketing Cloud Next; 15 Marketing Cloud skills in beta in the Salesforce in ChatGPT plugin; MCP support across Marketing Cloud Next, Engagement, Palmata and Contentful. Data 360 goal-based segmentation and agentic activation expected in beta Feb 2027; OpenAI ads CAPI integration available now.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Salesforce in Claude GA, expands to Marketing, Revenue Cloud and B2B Commerce",
+      "url": "https://www.salesforce.com/news/stories/salesforce-in-claude-ga-announcement/",
+      "summary": "Dec 15 (one day after the Dec 14 target): GA on Claude Team and Enterprise plans; new prebuilt skills for Marketing, Revenue Cloud (quotes, orders, approvals, assets, catalogs) and B2B Commerce; artifact templates (pipeline dashboards, deal rooms, account briefs) on AgentExchange; Agent Identity (own identity, accountable owner, scoped access) and Agent Tracing (Beta) for individual tool calls. Requires Flex Credits; admins enable connector in Salesforce Go and register the agent. Customers cited: BACA Systems (over half of employees use it), Legora (50%+ of opportunities created/updated in Claude). Pricing post unchanged as of Dec 16: no metering notice yet; Premium Agentic Security still targeted Jan 21; enterprise/partner agents February.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-15",
+      "title": "Salesforce in Claude still beta a day past its Dec 14 GA target",
+      "url": "https://appexchange.salesforce.com/appxListingDetail?listingId=plugin-salesforce-in-claude",
+      "summary": "As of Dec 15 ~9 AM PT: AgentExchange listing still BETA, 'General Availability Coming Soon', beta closed to new requests, last updated 12/08/2026. Pricing post unchanged (Dec 14 'targeted'; metering only after 30 days' written notice; none yet). Salesforce marketing a Kawasaki Engines USA Salesforce in Claude customer carousel on X/LinkedIn (Dec 14).",
+      "source_type": "site"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Engineering: unified Agentforce reasoning engine; MCP tool approval + runtime schema-signature checks",
+      "url": "https://engineering.salesforce.com/rebuilding-the-brain-of-agentforce-inside-its-next-generation-ai-reasoning-engine/",
+      "summary": "Deepak Tundagura Q&A (Dec 14): three reasoning engines (text, voice, partner) replaced by one Python graph engine with plugin nodes and OpenTelemetry; build once, deploy to voice/web/SMS/WhatsApp. Agent Script enforces deterministic steps (e.g. authentication) outside the LLM. MCP controls: admins approve individual tools at design time; at runtime the engine compares tool schema signatures against approved versions. Weekly sessions on the unified engine more than doubled. Roadmap: durable state, memory, async execution, checkpointing for long-running agents.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Salesforce in Claude still beta on its Dec 14 GA target",
+      "url": "https://appexchange.salesforce.com/appxListingDetail?listingId=plugin-salesforce-in-claude",
+      "summary": "As of Dec 14 ~8:45 AM PT: AgentExchange listing shows BETA, 'General Availability Coming Soon', beta closed to new requests, last updated 12/08/2026. No GA post on the newsroom or Claude changelog. SalesforceDevs promoted a live Salesforce in Claude session for Dec 15, 10 a.m. ET (https://x.com/SalesforceDevs/status/2132490932448629148). Pricing post unchanged: Dec 14 'targeted'; no metering until 30 days' written notice; no notice yet. No RCA yet on the Dec 10 Agentforce outage.",
+      "source_type": "site"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "SharkNinja 'Glimpse' pilot: live video and voice guidance on Agentforce",
+      "url": "https://www.salesforce.com/news/stories/sharkninja-agentforce-live-video-voice-guidance/",
+      "summary": "Built with Salesforce AI Research on Gemini and the Agentforce Video Harness; AutoBarista buyers point a phone camera at the machine for spoken, step-by-step setup grounded in product docs. Limited US pilot starts this week; came out of the AI Foundry incubation program; early measures are usage and return visits, deflection later.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Paige employee service agent (IT/HR) blog",
+      "url": "https://www.salesforce.com/blog/paige-employee-service-agent/",
+      "summary": "Blog (Dec 14): Paige resolves IT and HR requests in Slack, Teams or other channels (access requests, password resets via Okta, hardware, onboarding/offboarding); deterministic steps defined in Agent Script. 'Resolve, not deflect' framing. Not GTM; noted for language.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-14",
+      "title": "Salesforce products incl. Agentforce in AWS Marketplace for New Zealand",
+      "url": "https://www.salesforce.com/au/news/press-releases/2026/12/14/salesforce-available-aws-marketplace-new-zealand/",
+      "summary": "Dec 14 press release: Salesforce products including Agentforce available via AWS Marketplace to NZ customers (follows Singapore listing live Dec 14).",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Barclays conference: seats + Flex Credits + Agentic ELA; help.salesforce.com moved to Fin",
+      "url": "https://www.investing.com/news/transcripts/salesforce-at-barclays-tech-conference-ai-push-lifts-growth-plan-93CH-5079995",
+      "summary": "Dec 10 Barclays Global Technology Conference (Investing.com transcript, AI-assisted): CFO says customers still want seat predictability; hybrid of seats, Flex Credits (consumption) and an Agentic ELA for enterprise agents; enterprise agents reaching data via MCP are incremental monetization; agents accessing Salesforce up 6x on top of a prior 6x; help.salesforce.com moved from Agentforce to Fin within ~60 days; 15,000+ sellers, 'Go-to-Market 2.0', FY2030 $63B target. Pricing post unchanged as of Dec 11: no metering notice; Salesforce in Claude GA still targeted Dec 14.",
+      "source_type": "press"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Agentforce sessions down ~6 hours on USA744 and USA1056 (resolved)",
+      "url": "https://status.salesforce.com/incidents/20004640",
+      "summary": "Trust incident: 4:19-10:19 pm UTC Dec 10 (8:19 AM-2:19 PM PT). Agentforce sessions could not start; Agentforce and Prompt Studio impacted on USA744 and USA1056. Fix deployed; full investigation promised.",
+      "source_type": "status"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Salesforce MCP Server listed as GA",
+      "url": "https://www.salesforce.com/blog/salesforce-mcp/",
+      "summary": "Salesforce MCP guide (dated Dec 3) calls the Salesforce MCP Server GA: five tools (Discover, Describe, Dispatch, Dispatch Read Only, Display), 28,000+ APIs, ~1,700 Salesforce-authored skills, built on Agent Scopes and Agentic Identity. Dec 10 SalesforceDevs X post repeats 'now generally available' (https://x.com/SalesforceDevs/status/2131131892254564460). Dec 3 AIforce release had said GA 'expected in December'.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-10",
+      "title": "Salesforce products, incl. Agentforce 360, in AWS Marketplace Singapore from Dec 14",
+      "url": "https://www.salesforce.com/ap/news/press-releases/2026/12/10/salesforce-products-including-agentforce-now-available-in-aws-marketplace-in-singapore/",
+      "summary": "Dec 10 (Singapore) release: Agentforce 360, Data 360, Sales Cloud, Service Cloud, Slack and Tableau Next purchasable through AWS Marketplace in Singapore from Dec 14, 2026 (consolidated billing, custom pricing). Quote: Vernon Cheo, Country GM Singapore.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Slack as agent infrastructure: 270K+ agents built, 1B MCP tool calls/week",
+      "url": "https://slack.com/resources/why-use-slack/ai-agent-infrastructure",
+      "summary": "Dec 9 Benioff X post (https://x.com/Benioff/status/2130844843790536938) and Slack page: 270K+ agents created in Slack in the last 10 weeks, 234K live; MCP servers handle 1B tool calls/week (internal Slack metrics, Nov 2026); up from 127M weekly MCP tool calls in the Nov 3 Slack stats post. Page pitches governed agent identity, MCP gateway scoped to the person, AgentOps (admin approval, audit logs, observability), Agent-to-Agent protocols 'coming soon'. Partners named: OpenAI, Anthropic, Cognition, Vercel, Lovable, xAI. Pricing post unchanged as of Dec 10: no metering notice; Salesforce in Claude GA still targeted Dec 14.",
+      "source_type": "social"
+    },
+    {
+      "date": "2026-12-09",
+      "title": "Geminiforce with Google Cloud: Salesforce in Gemini beta",
+      "url": "https://www.salesforce.com/news/stories/geminiforce-announcement/",
+      "summary": "Dec 9 release: expanded Google Cloud partnership connecting Salesforce, Slack and Tableau with the Gemini agent. Salesforce in Gemini (plugin with prebuilt sales skills; briefs, decks, follow-ups from live Salesforce data; every update approved by the employee within Salesforce permissions): beta now. Slack context in Gemini: today; Gemini in Slack: coming soon. Tableau in Gemini: available now. KPMG strategic design partner (20+ use cases). Quotes: Karthik Narain (Google Cloud), Miguel Milano. Google's same-day Gemini agent expansion: https://blog.google/company-news/inside-google/message-ceo/gemini-agent-expansion/",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Hunter outbound sales agent in pilot; beta Q1 2027",
+      "url": "https://x.com/salesforce/status/2130466412128833560",
+      "summary": "Dec 8 @salesforce post: Hunter spots new buyers, researches prospects and drafts outreach; now in pilot, beta coming Q1 2027. Previously listed in Winter '27 release highlights as Hunter (Sales Agent). Still no newsroom notice (as of Dec 9 morning) that agent registration went GA on Dec 8, and no metering notice.",
+      "source_type": "social"
+    },
+    {
+      "date": "2026-12-08",
+      "title": "Agent registration / personal agents reach Dec 8 GA date; metering not started",
+      "url": "https://roimconsulting.com/blog/salesforce-agent-registration-personal-agents/",
+      "summary": "Dec 8 is the scheduled GA for personal agents, agent registration, Agent Identity and Scoped Access (Headless Toolkit, agents acting for one employee). Existing personal agents must be registered by Mar 8, 2027; registration replaces External Client App setup; presenting an agent as an ordinary integration is not permitted under terms. Included actions per user/month: 200 (Starter/Pro Suite), 500 (Enterprise/Unlimited), 5,000 (Core/Advanced), 12,500 (Max/Agentforce 1). Seatless agents: $0.01 standard / $0.10 advanced action via Flex Credits once metered; metering only after 30 days' written notice. Targets: Salesforce in Claude Dec 14, Premium Agentic Security Jan 21, enterprise/partner agents Feb 2027. As of Dec 8 morning no Salesforce GA announcement in the newsroom; ROIM Consulting (Dec 8, this url) says registration is live. Salesforce rollout post: https://www.salesforce.com/news/stories/agents-pricing-packaging-update/ . Help article: https://help.salesforce.com/s/articleView?id=005360285&language=en_US&type=1",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Q3 FY27 investor webinar: agent pricing fully live in Q1; third-party agents pay for infrastructure",
+      "url": "https://stockanalysis.com/stocks/crm/transcripts/825762-investor-update/",
+      "summary": "Dec 7 webinar (Miguel Milano, Alexa Vignone, Patrick Stokes). Vignone: new pricing fully launched and operationalized in Q1. Milano: Salesforce's own agents use the infrastructure free; third-party agents must pay, a 'third mega motion' not necessarily fully baked into the $63B FY2030 target; 50% of Agentforce bookings come from customers 'refilling the tank' (Flex Credits); 'hyperscaler for work'. Q3 top-10 deal TCV +175% to $1.6B; 7 of top 10 included new seats. Stokes: seatless actions cost more because of compute/inference cost. No Agentforce ARR figure given. Event: https://investor.salesforce.com/events-and-presentations/events/event-details/2026/Q3-FY27-Webinar-Customer-Success--Monetization-2026-6Z_Wmr4hIO/default.aspx",
+      "source_type": "investor"
+    },
+    {
+      "date": "2026-12-07",
+      "title": "Hunter sales agent detailed; broad availability Q1 2027 (was Nov '26 GA)",
+      "url": "https://www.salesforce.com/blog/hunter-sales-agent/",
+      "summary": "Dec 7 blog (Kristopher Billmaier): Hunter covers Find/Engage/Advance/Close from outbound research to proposals; drafts cadences across email, LinkedIn and voice for rep approval; long-running goals tracked with account/opportunity data. Autolearning studies calls, emails and notes behind won/lost deals (Momentum or another recorder), writes editable learnings files, nightly learning loop. ZoomInfo, Demandbase, Apollo data enabled in-product without pre-existing contracts. Perk: 3x call volume, 2x reply rates, 60% of NA pipeline. Pilot now; broad availability Q1 2027 (Sep 11 story said GA Nov '26).",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-06",
+      "title": "IA6 data center outage (resolved)",
+      "url": "https://status.salesforce.com/incidents/20004623",
+      "summary": "Dec 6: firewall issue cut outbound connectivity and login for some customers on the IA6 data center; resolved 1:15 PM EST (10:15 AM PT) after a power cycle.",
+      "source_type": "status"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "AIforce Ecosystem expands to Legora, Lovable, Gamma, Replit, Vercel",
+      "url": "https://www.salesforce.com/news/stories/aiforce-ecosystem-announcement/",
+      "summary": "Dec 3: Headless Toolkit (Salesforce MCP Server, Metadata Grounding, UI Semantics, Headless Experience Layer, Agent Registration and Identity) opened to AI-native partners; also Atlassian, Factory, Granola, Meta, Parallel, Profound, Rillet, Rippling. Dec 2 agent pricing extends to partner-built experiences and partner MCP servers. MCP Server GA expected Dec 2026; agent identity and basic observability GA Dec 8 at no cost; premium governance Jan 21, 2027; enterprise/partner agents Feb 2027. New AgentExchange AIforce collection.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "SOV-Omni-1-Mini open-weight voice model",
+      "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-omni-1-mini",
+      "summary": "Apache 2.0 speech understanding and reasoning model from the Missionforce Sovereign AI team (Gemma 4 31B backbone); speech-to-action (e.g. update a CRM record by voice) and speech-to-speech; #1 open-weight on tau-Voice 2.0, Audio MultiChallenge, VoiceBench per release.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Stock after Q3: -4.9% close, +2.8% Dec 4 morning",
+      "url": "https://thenextweb.com/news/salesforce-forecast-misses-agentforce-arr-shares",
+      "summary": "Closed Dec 3 at $182.88 (-4.9%) after >10% premarket drop; $187.99 (+2.8%) Dec 4 morning per StreetInsider. Management cited Informatica comparison, early renewals and more consumption pricing for slower cRPO guide; several brokers cut targets, most kept buy ratings.",
+      "source_type": "press"
+    },
+    {
+      "date": "2026-12-03",
+      "title": "Agent Identity and Agent Memory",
+      "url": "https://www.salesforce.com/news/stories/agent-identity-business-context/",
+      "summary": "Dec 3 (World Tour NYC): Agent Identity + Scoped Access gives each agent its own identity, never exceeding the represented user's permissions (GA Dec 8 via Headless Toolkit; org-level agents early 2027). Agent Memory on Data 360 adds a knowledge graph and shared governed memory usable by Agentforce, custom agents and Claude/ChatGPT/Copilot/Gemini via API, SDK, MCP (GA now); Context Assembly; internal benchmark +32% task success, 22% cost savings; 100+ early adopters.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Q3 FY27 results: revenue $11.63B (+13%), weak Q4 guide, no Agentforce ARR",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/",
+      "summary": "Revenue $11.63B (+13%, incl. $470M Informatica) vs $11.47B LSEG; non-GAAP EPS $4.14; cRPO $33.6B (+14%); FCF $1.47B (-33%). Q4 guide $12.14B-$12.29B (8-10%) and ~9% cRPO, below estimates; FY27 raised to $46.25B-$46.40B. Shares down >10% premarket Dec 3 (CNBC). No Agentforce ARR disclosed; 7.2B AWUs in Q3 (now incl. Fin and Qualified); MCP calls >6x Q/Q; Slackbot 2M+ MAU; premium license mix ~6%. Monetization webinar Dec 7.",
+      "source_type": "ir"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "ChatGPTforce: Salesforce and OpenAI expand partnership",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/02/chatgptforce-announcement/",
+      "summary": "Enhanced Salesforce in ChatGPT plugin (beta): voice, Sales/Revenue/Marketing Cloud skills (pipeline risk, follow-ups, quotes routed for approval, campaigns) over the new Salesforce MCP server; OpenAI dots work deals in ChatGPT and Slack; Tableau plugin; MuleSoft MCP Bridge; Data 360 conversions to ChatGPT ads; GPT-Live in Slack Voice, Fin Voice and Piper. Requires ChatGPT Business/Enterprise. Salesforce adopts ChatGPT Enterprise and Codex.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-02",
+      "title": "Pricing for outside agents: personal agents included, enterprise agents metered",
+      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "summary": "Included agent actions per user/month (pooled): Starter/Pro Suite 200, Enterprise/Unlimited 500, Core/Advanced 5,000, Max/Agentforce 1 12,500; overage via Flex Credits. Enterprise agents: $0.01 standard / $0.10 advanced action (Flow/Apex triggers count as advanced). Discover/Describe free. Mandatory agent registration; disguising agents as integrations barred. Personal agents + registration GA Dec 8 (register by Mar 8, 2027); Salesforce in Claude GA Dec 14; Premium Agentic Security Jan 21; enterprise/partner agents Feb. Metering only after 30 days' notice.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Missionforce Foundry: sovereign model and agent platform for government and regulated industries",
+      "url": "https://www.salesforce.com/news/press-releases/2026/12/01/missionforce-foundry-launch/",
+      "summary": "Dec 1: train and fine-tune models (incl. open-weight), build agents and apps inside the customer's own boundary, including classified and air-gapped environments; mission ontology with built-in permissions and lineage; federated data connectivity. Expanded NVIDIA collaboration adds Nemotron open models and CUDA-X. EMBERPOINT exploring it for wildfire response.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-01",
+      "title": "Three nonprofit fundraising agents GA",
+      "url": "https://www.salesforce.com/news/stories/nonprofit-fundraising-agents/",
+      "summary": "Dec 1: Donor Engagement Agent (pre-meeting briefs, voice notes logged to Nonprofit Cloud, follow-up tasks), Donor Support Agent and Applicant and Grantee Support Agent; via Max Edition or the Agentforce for Nonprofit add-on plus Experience Cloud portal.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Field Service Headless Toolkit (beta): setup in a conversation via Headless360 MCP",
+      "url": "https://www.salesforce.com/blog/field-service-headless-setup/",
+      "summary": "Nov 30 blog: admins describe their business and an agent proposes a Field Service configuration, creating nothing until approved; 13 pre-built skills across Foundations, Work Management, Dispatch and Mobile exposed through the Headless360 (H360) MCP Server.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Benioff: Agentforce and Fin passed 40M Cyber Week conversations",
+      "url": "https://x.com/Benioff/status/2127478057321848859",
+      "summary": "Nov 30: Agentforce 32.8M conversations & actions through Sunday plus 3.03M by 8 AM PT Monday; Fin 8.3M conversations, 1.8M resolutions; $4.7B Commerce Cloud GMV and 42.9B Marketing Cloud messages week to date. Company-reported.",
+      "source_type": "social"
+    },
+    {
+      "date": "2026-11-30",
+      "title": "Salesforce plugin for AWS Quick (beta), AWS agents in Slack, $8B AWS Marketplace sales",
+      "url": "https://www.salesforce.com/news/stories/salesforce-aws-trusted-business-context-for-ai/",
+      "summary": "Nov 30 at AWS re:Invent: Salesforce plugin for AWS Quick in beta, powered by AIforce, with prebuilt skills (call to summary, action items, email, Slack update, updated record; pipeline health; deal updates) within existing permissions. Tableau and Informatica plugins for Quick; zero-copy Data 360\u2013AWS sharing; AWS incident agents in Slack; Informatica in Kiro (preview). Salesforce says it passed $8B in AWS Marketplace sales. Informatica separately added headless MCP servers for Bedrock AgentCore, AWS Agent Registry and Quick, plus an India cloud PoD.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-11-29",
+      "title": "Cyber Week-to-date platform numbers (Benioff on X)",
+      "url": "https://x.com/Benioff/status/2127119072580210898",
+      "summary": "Nov 29: 30.95M Agentforce AI conversations & actions; 37.2B Marketing Cloud messages; $3.9B Commerce Cloud GMV Cyber-Week-to-date. Nov 28 post: 24.2M Agentforce conversations & actions through Friday; $3.1B GMV ($1.28B Black Friday). Company-reported.",
+      "source_type": "social"
+    },
+    {
+      "date": "2026-11-28",
+      "title": "Black Friday Shopping Index: shopper-agent sites grew 11% vs 4.8%",
+      "url": "https://x.com/salesforce/status/2126731582048489955",
+      "summary": "Nov 28: $82.7B global Black Friday online sales (+5% YoY); sites with AI shopper agents +11% vs +4.8% without; $209 vs $141 average order for agent users (per FourWeekMBA/AP). Comparison between site groups; not causal.",
+      "source_type": "social"
+    },
+    {
+      "date": "2026-11-26",
+      "title": "Cyber Week day-two platform numbers (Benioff on X)",
+      "url": "https://x.com/Benioff/status/2126067629836423582",
+      "summary": "Nov 26 Benioff X post: Cyber Week day two: 12.6M Agentforce AI conversations & actions; 14B Marketing Cloud messages; $1.15B Commerce GMV 'and climbing'; '100% reliability'. Also lists 1.69M 'Fin AI' conversations & actions with 371K resolutions (+91% YoY). Company-reported; not stated whether cumulative.",
+      "source_type": "social"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Cyber Week day-one platform numbers (Benioff on X)",
+      "url": "https://x.com/Benioff/status/2125704255931851162",
+      "summary": "Nov 25 Benioff X post: day one of Cyber Week: 5.57M agent conversations & actions; 2.8T Zero Copy data rows accessed (+1,237% YoY); 6.9B messages delivered; $554M Commerce GMV; '100% reliability'. Company-reported.",
+      "source_type": "social"
+    },
+    {
+      "date": "2026-11-25",
+      "title": "Salesforce in Claude: early pilot results",
+      "url": "https://www.salesforce.com/blog/5-ways-customers-are-already-innovating-with-salesforce-in-claude/",
+      "summary": "Nov 25 blog: Salesforce in Claude plugin (Claudeforce) ships 37 prebuilt sales skills (meeting prep, deal health, pipeline reviews); custom skills via Salesforce MCP server. BACA Systems: over half of employees use it. Legora: write-back actions (create/update/delete) almost 20% of headless tool-call volume. Deloitte exploring for opportunity management; also Batteries Plus, Ion Solar, Simplyhealth, Adecco, Kawasaki Engines (wants Service/Manufacturing/Commerce Cloud coverage), CIMSS/MIMIT Health.",
+      "source_type": "company_blog"
+    },
+    {
+      "date": "2026-11-24",
+      "title": "Salesforce Contact Centre GA in Australia and New Zealand",
+      "url": "https://www.salesforce.com/au/news/press-releases/2026/11/24/salesforce-contact-centre-now-generally-available-in-australia-and-new-zealand/",
+      "summary": "Nov 24 press release (Sydney): native contact centre with AI agents (incl. Fin), human reps, voice, digital channels and CRM data on one platform is GA in ANZ, after North America (March) and Europe (October). Used in 68 countries and 50 languages; headless skills let teams set it up conversationally from AI coding assistants like Claude or Cursor without logging into Salesforce; agentic workforce engagement management added. Fin on help.salesforce.com: 21,000+ conversations, 62% resolution in first full month.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-11-23",
+      "title": "Agentforce Coworker included in Starter and Pro Suite (small business)",
+      "url": "https://www.salesforce.com/blog/small-business/agentforce-coworker-in-salesforce-suites/",
+      "summary": "Nov 23 blog: Coworker is built into Salesforce Starter and Pro Suite for all new and existing customers and new trialists, with no setup or added cost. Answers pipeline questions, drafts follow-ups, recommends priorities across opportunities and cases, and lists planned field changes for approval before saving. Existing customers activate it in their workspace; Foundations also gives access. Customer quotes: Boutique Recruiting, AISC, Pedigree Technologies.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-11-19",
+      "title": "Cyber Week forecast: $75.8B of $357B online sales influenced by AI and agents",
+      "url": "https://www.salesforce.com/news/stories/cyber-week-ai-sales-2026/",
+      "summary": "Nov 19 Shopping Index release: Cyber Week (Nov 24\u201330) expected at $357B global online sales, 21% ($75.8B) influenced by AI and agents; AI-driven retailer traffic up 104% YoY; 31% of consumers have tried personal agents; 1 in 3 retailers expected to have shopper agents by Cyber Week. Promoted again on X/LinkedIn Nov 23.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "Benioff: 226K custom agents deployed to Slack; Slack pitched as agent infrastructure",
+      "url": "https://x.com/Benioff/status/2123249365875904551",
+      "summary": "Nov 18 (evening PT): Benioff says 226K custom agents have been deployed to Slack from agent builder platforms (OpenAI, Cognition, Vercel, Lovable, SpaceX AI named), and lists Slack's agent stack: context services (MCP, memory, knowledge graph), identity (user + bot tokens), MCP gateway, agent UI, and trust/governance (DLP, EKM, retention, observability) via the Agent API. Cognition's Devin Bots (launched Nov 17) run in Slack.",
+      "source_type": "social"
+    },
+    {
+      "date": "2026-11-18",
+      "title": "Japan launch of Piper, Fin and Paige; Agent Optimizer open beta",
+      "url": "https://www.salesforce.com/jp/news/stories/agentforce-job-ready-ai-agents-japan-news/",
+      "summary": "Nov 18 (World Tour Tokyo): Job-Ready Agents Piper (inbound pipeline; pilot in Japan, Piper for Sales planned Mar 2027), Fin (customer agent; Quick Setup and Voice available) and Paige (IT/HR; Slack and Teams) available in Japan; Agent Optimizer, which uses agents to test and improve other agents, in open beta. Regional rollout.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Qualified (Salesforce) announces Piper for Sales: agent that joins Zoom and Google Meet sales calls",
+      "url": "https://www.qualified.com/newsroom/qualified-introduces-piper-for-sales",
+      "summary": "Announced Nov 17 (Kraig Swensrud LinkedIn: https://www.linkedin.com/posts/kraigswensrud_1-billion-b2b-sales-meetings-happen-every-activity-7528577683895685120-kWxM); Benioff amplified Nov 18 (https://x.com/Benioff/status/2123109733871849768). Piper joins live Zoom/Google Meet calls to answer questions, present slides, run product demos, book the next meeting, capture next steps and switch languages; preps and debriefs sellers in Slack and drafts follow-up email, grounded in Salesforce CRM. GA Q1 2027 (Japan release said March 2027).",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Copilotforce with Microsoft: Salesforce in Copilot (38+ sales skills), Sales Cloud in Teams, Data 360\u2013Fabric zero copy",
+      "url": "https://www.salesforce.com/news/stories/copilotforce-announcement/",
+      "summary": "Nov 17 at Microsoft Ignite: Salesforce in Microsoft Copilot plugin in public preview (38+ prebuilt sales skills such as Pipeline Review, Close Planning, Deal Review, Renewal Radar; authenticated MCP; user's own Salesforce permissions; writebacks need user confirmation); powered by AIforce; Sales Cloud in Teams with Agentforce Coworker in pilot (open beta later this year); Data 360 federation with Fabric OneLake GA, sharing into OneLake in preview. Accenture is design partner and customer zero (~55,000 Salesforce users). Salesforce is also a partner plugin in OpenAI's ChatGPT for Sales (Nov 17).",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-11-17",
+      "title": "Carter shopper agent GA for B2C Commerce",
+      "url": "https://www.salesforce.com/blog/carter-shopper-agent/",
+      "summary": "Nov 17: Commerce Cloud shopper agent built on Agentic Commerce Search, grounded in the merchant catalog plus Data 360 knowledge; four prebuilt subagents (Product Expert, Site FAQ, Cart, Order Confirmation) from the Shopper Agent for B2C Commerce template in Agentforce; generally available as an add-on in every Agentforce language.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-11-16",
+      "title": "Joins Personal Agent Protocol (Poppy) v1.0 as launch partner",
+      "url": "https://www.salesforce.com/blog/salesforce-joins-personal-agent-protocol/",
+      "summary": "Nov 16: Salesforce joined Sierra and Meta's open standard for personal agents identifying themselves and signing in with shopper consent; plans to bring Poppy to Commerce Cloud on top of its existing UCP support, letting brands choose which agents to admit. Sierra lists Salesforce (Fin, Commerce Cloud, Agentforce) among 100+ design partners: https://sierra.ai/blog/releasing-poppy",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-11-12",
+      "title": "SOV-Transcribe-1 open-weight speech-to-text model (Missionforce Sovereign AI)",
+      "url": "https://huggingface.co/blog/salesforce-sovereign-intelligence/sov-transcribe-1",
+      "summary": "Nov 12: Apache 2.0 weights on Hugging Face; 4B active / 26B total params, non-streaming ASR; claims #1 open-weight on Artificial Analysis STT (#7 overall), 2.28% AA-WER, 8.21% avg WER across 14 accents on AppTek call-center benchmark; style steering and context biasing. Announced by Benioff on X: https://x.com/Benioff/status/2121077110488109147",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-11-11",
+      "title": "SFR-AutoR&D: autonomous research agents improving production embedding models",
+      "url": "https://www.salesforce.com/news/stories/agents-that-improve-ai-models/",
+      "summary": "Nov 11 newsroom: Salesforce AI Research agents (AutoR&D-Engineer, TrainForge) improved SFR-Embedding V3 (Data Cloud retrieval) in ~80 hours; +6.13 nDCG@10 on 10 MTEB tasks; follow-up run gave 36% more throughput, 17% lower latency. Produced SFR-Embedding v4 from EmbeddingGemma 2.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "AI Skills GA in Agentforce Coworker",
+      "url": "https://www.salesforce.com/blog/ai-skills-in-coworker/",
+      "summary": "Nov 10 blog: reusable plain-language task instructions built by chatting with Coworker or in Skill Builder; run via / or by intent; private by default, shareable; run with the user's permissions and pause for approval before record writes. Example uses: account research, call prep + record sync, battle cards, case summaries, campaign reports.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "Salesforce Catalog: permission-aware org-metadata index for agents (MCP)",
+      "url": "https://www.salesforce.com/blog/salesforce-catalog-ai-agents/",
+      "summary": "Nov 10 blog: live index of objects, fields, flows, Apex, permission sets, Data 360 components, searchable by meaning; exposed via MCP (Metadata Grounding MCP beta) to Agentforce Vibes, Claude, ChatGPT, Cursor; editions that support Data 360.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "AgentExchange private offers bundle partner SaaS + services, multi-year terms",
+      "url": "https://www.salesforce.com/blog/sell-your-full-portfolio-on-agentexchange-in-one-private-offer/",
+      "summary": "Nov 10 blog: partners can sell managed packages, partner-hosted SaaS, and professional services in one private offer; 24/36-month terms with annual invoicing; pre-populated renewal offers.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-11-10",
+      "title": "Missionforce National Security 'Awardable' on CDAO Tradewinds",
+      "url": "https://www.salesforce.com/news/press-releases/2026/11/10/missionforce-achieves-awardable-status/",
+      "summary": "Nov 10 press release: Missionforce personnel recruiting (IL5, Agentforce 360) gets Awardable status in the CDAO Tradewinds Solutions Marketplace for Department of War organizations.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-11-06",
+      "title": "Koa Decisions: Gemma-based single-step decision model succeeding HyperClassifier",
+      "url": "https://www.salesforce.com/news/stories/koa-decisions-salesforce-decision-models/",
+      "summary": "Nov 6 Salesforce newsroom (X push Nov 9 via @SalesforceNews): next version of HyperClassifier (Agentforce request routing); built on Google's open-weight Gemma; returns category / yes-no / score in one step; adds image + audio; ~26 ms routing vs ~1.4 s for general LLM (Salesforce measurement). Planned: Flows, Apex, prompt templates, developer API. Joins Koa family (separate reasoning model built with NVIDIA). Trailhead demo; no pricing. X: https://x.com/SalesforceNews/status/2119792268555010225",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "Builder Central (beta): plain-language no-code app + agent builder",
+      "url": "https://admin.salesforce.com/blog/2026/streamline-your-path-to-production-with-builder-central",
+      "summary": "Nov 5 Salesforce Admins blog: Builder Central beta builds/deploys apps, data models, flows, and agents from plain language using org metadata and permissions; ephemeral Preview Orgs + Interactive Metadata Visualizations; deploys via Lifecycle Center; complements Setup with Agentforce and existing builders. Enable Access Builder Central permission, beta feature, Metadata Experts MCP Server (prefer Developer sandbox).",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "Quick Pages (Beta): governed user-built single-page apps",
+      "url": "https://www.salesforce.com/blog/introducing-quick-pages-builder-tool/",
+      "summary": "Nov 5 Salesforce blog: Quick Pages beta lets users describe and share interactive single-page apps (charts, tables, tabs, actions) on live CRM data without changing org metadata; Create/View Quick Pages permission sets; Headless Toolkit; read-only in beta; AI chat free in beta, metered at GA. Roadmap: record writes, Apex/Connect REST, Data 360, Claude integration.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-11-05",
+      "title": "APAC press reissue of Agentforce Coworker expansion (same Nov 4 package)",
+      "url": "https://www.salesforce.com/ap/news/press-releases/2026/11/05/sg-salesforces-agentforce-coworker-usage-soars-21x-in-three-months-as-enterprises-delegate-real-work-to-ai/",
+      "summary": "Nov 5 Singapore press: restates Nov 4 Coworker story (>185k users, 21x growth, $50/user/mo, Teams/mobile/desktop, Skills, Conversation History, Workspace/365 connectivity). Not a new launch vs Nov 4 newsroom.",
+      "source_type": "press"
+    },
+    {
+      "date": "2026-11-04",
+      "title": "Agentforce Coworker: 185k users, $50/user/mo SKU, Teams/mobile/desktop expansion",
+      "url": "https://www.salesforce.com/news/stories/agentforce-coworker-surpasses-185k-users/",
+      "summary": "Nov 4 newsroom: >185,000 Coworker users (21\u00d7 usage growth in three months). New: Skills, Conversation History, Google Workspace + Microsoft 365 connections, $50 per-user per-month SKU. Available now: those connectivity/Skills/history/SKU. GA November 2026: Coworker in Microsoft Teams; iOS app; Mac/Windows desktop apps; Coworker MCP server; Flex Credits free trial. December expected: Daily Digest, scheduled tasks, Field Service / Consumer Goods / Life Sciences mobile. Customer quotes: Fulton Bank, Adecco Group, BACA Systems. Salesforce+ Meet your new coworker demos same day. X: https://x.com/salesforce/status/2118015893334536642. Also Nov 3 Slack stats: https://www.salesforce.com/news/stories/slack-stats/",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Agentforce Memory update doubles recall (Salesforce AI Research)",
+      "url": "https://www.salesforce.com/blog/agentforce-memory-update/",
+      "summary": "Nov 3 blog: updated Agentforce Memory policy (memory GA since September) treats updates as corrections; on a live-system eval built on ConvoMem it recalls 1.8x stated facts and 2.2x changing facts vs the prior policy; architecture unchanged. Older signal \u2014 competitor page only.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-11-03",
+      "title": "Slack stats: 50% of messages from apps/agents; 127M MCP tool calls/week",
+      "url": "https://www.salesforce.com/news/stories/slack-stats/",
+      "summary": "Nov 3 Salesforce newsroom: 50% of Slack messages from apps and agents; 127 million MCP tool calls per week (doubling QoQ); 1.9 million weekly users interact with third-party agents; Slackbot called fastest-adopted AI product in Salesforce history; 65% of Anthropic code changes ship through Slack (company-stated).",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-11-02",
+      "title": "Definitive agreement to acquire Cresta (voice agents \u2192 Service Cloud)",
+      "url": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-cresta/",
+      "summary": "Nov 2 newsroom: Salesforce signed a definitive agreement to acquire Cresta, a voice-first CX platform whose agents resolve complex calls, coach human reps in real time and analyze interactions (customers named: Marriott, Comcast, Alaska Airlines). Kishan Chetan (EVP/GM Agentforce and Service Cloud) framed it as uniting customer, conversation and outcome with Service Cloud. Cresta continues supporting existing contact-center/telephony stacks after close. Expected close fiscal Q1 2028 (subject to regulatory approvals). Price not disclosed by Salesforce; The Information reports ~$2.7B (https://www.theinformation.com/briefings/exclusive-salesforce-acquires-startup-cresta-2-7-billion). X: https://x.com/salesforce/status/2117361573492605148",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-10-29",
+      "title": "Definitive agreement to acquire Rune Technologies (Missionforce)",
+      "url": "https://www.salesforce.com/news/stories/salesforce-signs-definitive-agreement-to-acquire-rune-technologies/",
+      "summary": "Oct 29 newsroom: Salesforce will acquire Rune Technologies, an edge-native military logistics and sustainment software provider used by the U.S. Army and Marine Corps, to expand Missionforce. Terms undisclosed; expected close in fiscal Q4 2027 (ends Jan 31, 2027). Salesforce says its defense business grows 80% YoY. Reuters: https://www.investing.com/news/stock-market-news/salesforce-to-buy-defense-tech-firm-rune-in-military-business-push-4985076"
+    },
+    {
+      "date": "2026-10-29",
+      "title": "AIforce + Data 360 + Tableau Semantics guide for conversational analytics",
+      "url": "https://developer.salesforce.com/blogs/2026/10/build-trusted-conversational-analytics-with-aiforce-data-360-and-tableau-semantics",
+      "summary": "Oct 29 Salesforce Developers blog: a Tableau semantic data model on Data 360 gives Agentforce and MCP-connected Claude Code/Claude Desktop the same business definitions (e.g. open pipeline), with Data 360 governance tags and policies controlling access."
+    },
+    {
+      "date": "2026-10-28",
+      "title": "Pronto open-source sample app for the Headless Toolkit; Agentforce Coworker SMB explainer",
+      "url": "https://developer.salesforce.com/blogs/2026/10/explore-the-headless-toolkit-with-the-pronto-sample-app",
+      "summary": "Oct 28 Salesforce Developers blog: Pronto sample app ships two Agentforce agents with 16+ actions, hosted MCP servers and multi-agent orchestration (orchestrator agents share a connected subagent), surfacing Salesforce in Claude, Slack and Agentforce Coworker. Same day, a Salesforce blog pitched Coworker to startups/SMBs: grounded in CRM data, multi-record creation from one prompt, every change waits for explicit confirmation."
+    },
+    {
+      "date": "2026-10-28",
+      "title": "Slack Code API build guide; 'multiplayer AI' executive survey (Oct 27)",
+      "url": "https://slack.dev/build-with-slack-code-api/",
+      "summary": "Oct 28 slack.dev guide: agents create code channels from a conversation (agents.conversations.create), set session status, publish diff/HTML/Block Kit/canvas views and archive with a summary message; scope code_channels:manage. Slack Code is live for Claude, Devin, GitHub Copilot and Vercel integrations, OpenAI soon. Oct 27 Salesforce survey of 250 U.S. execs (https://www.salesforce.com/news/stories/work-stalls-isolated-ai-tools/): 59% see weekly stalls in single-person AI tools (73% enterprise vs 37% SMB); 15% have agents embedded across multiple systems. Oct 27 X posts on Agent Optimizer (Winter '27, already GA) and personal agents were promotional, not new.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-10-27",
+      "title": "Agent Fabric: Agent Kill Switch, FinOps Dashboard, Model Wallet and Cost Optimization Policies GA; Agent Evals / API Evals beta Nov",
+      "url": "https://www.salesforce.com/news/stories/agent-fabric-catch-failures-control-ai-costs/",
+      "summary": "Oct 27 newsroom: Agent Kill Switch, FinOps Dashboard, Model Wallet (hard spending limits), Cost Optimization Policies (up to 75% fewer tokens in Salesforce test scenarios via semantic caching, payload compression, response trimming) and Open Policies for Federated API Gateways (Azure, Apigee, Kong) GA today. Custom Agent Scanner beta today, GA Jan 2027. Agent Evals and API Evals beta Nov 2026, GA Jan 2027; Triggered-Agent Kill Switch GA Jan 2027. Agent Fabric handles 1.2B+ requests/day. Same day @SalesforceNews posted it on X. Also Oct 26: @salesforce Spring '27 logo poll (noise).",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-10-22",
+      "title": "Marketing Cloud Winter '27: Account Discovery Agent, Campaign Agent GA, Headless Marketing via Headless 360 MCP Server",
+      "url": "https://www.salesforce.com/blog/marketing-cloud-winter-27-release-what-you-need-to-know/",
+      "summary": "Oct 22 blog (Annie Howell): 60+ releases. Account Discovery Agent reads CRM data to summarize accounts/opportunities and flag who on the buying committee is engaging or going dark, shared view for sales and marketing (GA Oct '26). Campaign Agent: Agentic Campaigns GA now; Agentic Content across Email/SMS/RCS/MMS. Headless Marketing: run campaigns, loyalty, personalization and Data 360 pipelines from ChatGPT, Gemini, Claude, Slack etc. via the Headless 360 MCP Server (GA Oct '26). Also Personalized Paths in Flow, Mobile App Flash Sending, Sender Rating alerts (GA Oct '26). Same day, Spanish-language press re-reported the Oct 13 Service Cloud blog (Contact Center Europe GA Oct 16, Casey self-optimization Nov, Core/Advanced/Max editions) \u2014 not new. Agent Optimizer / AI Skills GA and per-call agent rate still unconfirmed as of Oct 23.",
+      "source_type": "company_blog"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "X: customizing NVIDIA Nemotron 3.5 Super VL for Missionforce Operations agents",
+      "url": "https://x.com/salesforce/status/2113026598543016105",
+      "summary": "@salesforce says it is customizing NVIDIA's Nemotron 3.5 Super VL to power AI agents in Missionforce Operations for government workflows in secure customer environments (X post, Oct 21). Jev kept (relevance 2.27). Not brief-worthy for Today. Still no published per-call rate for Headless Platform Interactions and no Agent Optimizer / AI Skills GA confirmation as of Oct 22.",
+      "source_type": "social"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "Opens talks with partners over agentic MCP/API billing",
+      "url": "https://www.salesforceben.com/salesforce-opens-talks-with-partners-over-ai-agent-billing-concerns/",
+      "summary": "Salesforce Ben (Oct 21): after LinkedIn backlash over charging Flex Credits per Headless Platform Interaction (every successful registered-agent call over MCP or API), senior Salesforce stakeholders contacted architect/ISV-SI owner Amnon Kruvi. Asks: predictable agent pricing, value beyond plain MCP, room for AI-assisted org setup/support, AppExchange partner billing control. Multiplier still TBA; 30 days' notice before metering; sandboxes/dev orgs not metered; existing API agents migrate at renewal (Help article).",
+      "source_type": "press"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "Named a Leader in inaugural IDC MarketScape: Worldwide Agentic AI Platforms",
+      "url": "https://www.salesforce.com/blog/idc-marketscape-agentic-ai-platforms/",
+      "summary": "25 vendors evaluated. Cited strengths: brand/distribution scale, hybrid reasoning with deterministic control (Atlas + Agent Script), native grounded data foundation (Data 360 / Customer 360, zero-copy). Customer proof: Vivint, Crocs, Southwest. Analyst ranking, not product.",
+      "source_type": "analyst"
+    },
+    {
+      "date": "2026-10-21",
+      "title": "Quiet check: Agent Optimizer / AI Skills October GA still unconfirmed",
+      "url": "https://www.salesforce.com/blog/agent-optimizer/",
+      "summary": "No Salesforce release-note or newsroom GA flag as of Oct 21 morning; Channel Post MEA (Oct 7) and Salesforce Diary (Oct 19, third-party) restate October GA plans.",
+      "source_type": "watch"
+    },
+    {
+      "date": "2026-10-20",
+      "title": "X: Donor Engagement Agent (Nonprofit, Winter '27) promo",
+      "url": "https://x.com/salesforce/status/2112620037093683513",
+      "summary": "@salesforce post: agent turns voice memos, photos or notes into donor-record updates, logged activity and next steps. Kept by X filter; industry-cloud feature, not used on Today.",
+      "source_type": "x"
+    },
+    {
+      "date": "2026-10-20",
+      "title": "Definitive agreement to acquire Braze for ~$5.66B (all cash, $47.50/share)",
+      "url": "https://www.salesforce.com/news/press-releases/2026/10/20/salesforce-signs-definitive-agreement-to-acquire-braze/",
+      "summary": "Oct 20 press release: ~$5.66B enterprise value; Braze's real-time engagement, event-streaming architecture and BrazeAI decisioning expected to complement Data 360, Customer 360, Agentforce and SIForce, starting with Marketing Cloud cross-channel personalization. ~2,770 Braze customers (Canva, Dairy Queen, Equinox, Instacart, Urban Outfitters, Venmo). Close expected in Salesforce FY28, subject to Braze shareholder and regulatory approvals; no change to FY27 guidance. Market: BRZE ~+51% and CRM \u22120.6% at 10:10 a.m. ET (Motley Fool). Announced on X by @salesforce.",
+      "source_type": "press"
+    },
+    {
+      "date": "2026-10-20",
+      "title": "AIforce World Tour Essentials Sydney: customer stories (Lawpath SDR agents, Gumtree service agent, pay.com.au Data 360)",
+      "url": "https://www.salesforce.com/au/news/stories/aiforce-world-tour-essentials-sydney-2026/",
+      "summary": "Lawpath (~25-person sales team, all-inbound) runs Agentforce SDR agents for membership win-backs and enquiries left uncontacted for five days; voice agents in testing. Gumtree's Agentforce service agent replaced Einstein Bots in late September, targeting 25% of cases solved. pay.com.au cites onboarding down from days to hours via Data 360. Salesforce also cited a new CFO Priorities Report released the same day. Event/customer stories, not a product launch.",
+      "source_type": "press"
+    },
+    {
+      "date": "2026-10-20",
+      "title": "Agent Optimizer / AI Skills October GA: still unconfirmed by Salesforce",
+      "url": "https://www.salesforcediary.com/2026/10/19/",
+      "summary": "No newsroom or release-note GA flag found Oct 19\u201320. Third-party Salesforce Diary (Oct 19) repeats that Agent Optimizer 'goes GA in October 2026' \u2014 restatement, not confirmation.",
+      "source_type": "third_party"
+    },
+    {
+      "date": "2026-10-19",
+      "title": "$1B investment in Spain; Madrid EMEA South HQ with AI Implementation Team (Forward Deployed Engineers)",
+      "url": "https://www.salesforce.com/news/press-releases/2026/10/19/1-billion-ai-leadership-investment-spain/",
+      "summary": "Oct 19 press release: $1B over five years; new five-floor Madrid HQ on Paseo de la Castellana named EMEA South hub; AI Implementation Team brings Forward Deployed Engineers who design and deploy agentic use cases with Spanish customers, plus a regional center that recruits and trains graduates for a year before deploying them back across EMEA South (90+ countries). Quotes from President & COO Miguel Milano. Customers cited: Repsol, CaixaBank, Telef\u00f3nica; Comunidad de Madrid (Madrid Digital) runs Agentforce in its employee support center. Footprint/services move, not a product launch.",
+      "source_type": "press"
+    },
+    {
+      "date": "2026-10-19",
+      "title": "Third-party: Agentforce skills demand +63% YoY while nearly half of customers still in pilot (10K report via Salesforce Ben)",
+      "url": "https://www.salesforceben.com/agentforce-jobs-are-booming-while-projects-stall-in-pilot/",
+      "summary": "Oct 19 Salesforce Ben (Thomas Morgan) citing 10K's Salesforce Ecosystem Report: Agentforce share of Salesforce job listings 5% \u2192 9%; demand +63% YoY globally (+87% North America, +132% India); overall Salesforce talent demand \u221213% in 2026 (Sales Cloud \u221213%, Service Cloud \u221221%, Marketing Cloud \u221228%). Earlier Salesforce Ben survey: 85% of customers have tested or deployed Agentforce but nearly half remain in testing/pilot. 10K measures skill mentions in listings, not net-new roles. Third-party read.",
+      "source_type": "third_party"
+    },
+    {
+      "date": "2026-10-19",
+      "title": "Quiet check: Agent Optimizer / AI Skills October GA still unconfirmed",
+      "url": "https://www.salesforce.com/blog/agent-optimizer/",
+      "summary": "Oct 19 morning scan: salesforce.com/news press releases top-line Spain $1B (Oct 19) then Tottenham Ask Spurs (Oct 15); no first-party Agentforce product/GA story Oct 16\u201319. Agent Optimizer still described as beta via account executives (Sep 21 post); AI Skills in Agentforce Coworker still pilot with October '26 GA promised; Hunter pilot, GA planned November. Third-party trackers (Cloudsheer, Mindblaze) also show no GA flag.",
+      "source_type": "watch"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "Ecosystem: Demandbase named flagship data partner for Hunter outbound agent",
+      "url": "https://www.businesswire.com/news/home/20261015145924/en/Demandbase-Named-Flagship-Data-Partner-for-Hunter-Salesforces-New-Outbound-Sales-Agent",
+      "summary": "Oct 15 Demandbase BusinessWire (partner PR): Demandbase named flagship/launch data partner for Salesforce Hunter, Agentforce outbound sales agent; builds on Demandbase MCP on AgentExchange. Hunter currently in pilot, GA planned later in 2026. Not a Salesforce.com/news first-party story; newsroom still top-lines Loops (Oct 12). Agent Optimizer / AI Skills October GA still unconfirmed as of Oct 16 morning.",
+      "source_type": "partner"
+    },
     {
       "date": "2026-10-15",
       "title": "Quiet check: Agent Optimizer / AI Skills October GA still unconfirmed",
       "url": "https://www.salesforce.com/blog/agent-optimizer/",
-      "summary": "Oct 15 morning scan: salesforce.com/news still top-lines Loops (Oct 12) and older items; no Oct 14–15 first-party Agentforce product story. Agent Optimizer remains beta via account executives (Sep 21 post); AI Skills in Agentforce Coworker still described as pilot with October '26 GA promised. Conga Salesforce MCP ecosystem entry from Oct 14 unchanged. Hunter still pilot until November.",
+      "summary": "Oct 15 morning scan: salesforce.com/news still top-lines Loops (Oct 12) and older items; no Oct 14\u201315 first-party Agentforce product story. Agent Optimizer remains beta via account executives (Sep 21 post); AI Skills in Agentforce Coworker still described as pilot with October '26 GA promised. Conga Salesforce MCP ecosystem entry from Oct 14 unchanged. Hunter still pilot until November.",
       "source_type": "watch"
+    },
+    {
+      "date": "2026-10-15",
+      "title": "Ecosystem: ZoomInfo also named flagship data partner for Hunter (outside Today window)",
+      "url": "https://ir.zoominfo.com/news-releases/news-release-details/zoominfo-named-flagship-data-partner-hunter-salesforces-new/",
+      "summary": "Oct 15 ZoomInfo IR / BusinessWire (https://www.businesswire.com/news/home/20261015320136/en/): ZoomInfo confirmed as one of the flagship data partners for Hunter; data reaches Hunter via GTM.AI (ZoomInfo's headless GTM context layer, which also powers Salesforce Prospecting Agent and integrations with Claude, ChatGPT, Copilot Studio, HubSpot Breeze, Gong). Salesforce VP PM Rohan Punamia quoted: ZoomInfo ships with Hunter out of the box, no separate contracts. Hunter GA expected later this year. Not covered in Oct 16 brief; logged here, not on Today.",
+      "source_type": "partner"
     },
     {
       "date": "2026-10-14",
       "title": "Ecosystem: Conga CLM and Conga Contracts for Salesforce support Salesforce MCP",
       "url": "https://conga.com/press/conga-ai-innovations-press-release",
-      "summary": "Oct 14 Conga press release (Conga Connection, Amsterdam): Conga CLM for Salesforce and Conga Contracts for Salesforce now support Salesforce MCP, letting users create, generate, review, negotiate, sign, publish and manage contracts through natural-language requests without leaving Salesforce. Same release launched the Conga MCP Server for Claude/Copilot. Partner move, not a Salesforce launch. Same window: @salesforce promoted Tableau Knowledge (Oct 13, Winter '27 feature, https://x.com/salesforce/status/2110083302564508048) — restatement. Agent Optimizer / AI Skills October GA + pricing still unconfirmed as of Oct 14 morning.",
+      "summary": "Oct 14 Conga press release (Conga Connection, Amsterdam): Conga CLM for Salesforce and Conga Contracts for Salesforce now support Salesforce MCP, letting users create, generate, review, negotiate, sign, publish and manage contracts through natural-language requests without leaving Salesforce. Same release launched the Conga MCP Server for Claude/Copilot. Partner move, not a Salesforce launch. Same window: @salesforce promoted Tableau Knowledge (Oct 13, Winter '27 feature, https://x.com/salesforce/status/2110083302564508048) \u2014 restatement. Agent Optimizer / AI Skills October GA + pricing still unconfirmed as of Oct 14 morning.",
       "source_type": "partner"
     },
     {
@@ -49,16 +662,16 @@
     },
     {
       "date": "2026-10-07",
-      "title": "Newsroom: 'From Autonomy to Accountability' — zero-trust view of multi-agent systems (white paper)",
+      "title": "Newsroom: 'From Autonomy to Accountability' \u2014 zero-trust view of multi-agent systems (white paper)",
       "url": "https://www.salesforce.com/news/stories/trust-in-multi-agent-future/",
       "summary": "Oct 7 post by Kathy Baxter summarizing a white paper from workshops with 21 organizations: agents from third parties will act across company lines, so every interaction needs explicit, continuous verification (Zero Trust). Recommends deterministic guardrails outside the agent's reasoning loop (cites an NVIDIA study on thought-action disconnect), an 'owner's tag' on every memory item so memory isn't shared across users/agents, and defined human escalation points (large financial transactions, low confidence, prompt injection, failure loops). Thought leadership, not a launch.",
       "source_type": "company_blog"
     },
     {
       "date": "2026-10-06",
-      "title": "Newsroom Q&A: governed autonomy — LLM layer plus deterministic layer (Agent Fabric, Flow, Apex)",
+      "title": "Newsroom Q&A: governed autonomy \u2014 LLM layer plus deterministic layer (Agent Fabric, Flow, Apex)",
       "url": "https://www.salesforce.com/news/stories/giving-ai-autonomy-without-running-wild/",
-      "summary": "Oct 6 newsroom Q&A with Kathy Baxter (Principal Architect, Ethical AI Practice): Agentforce 'splits the agent brain into two layers' — probabilistic LLM for language/reasoning; consequential decisions routed through deterministic business logic, workflows and permissions with escalation to humans; audit trail of agent and human actions; Atlas Reasoning Engine explains actions; autonomy granted incrementally by policy; agents must identify as AI; Trust Layer toxicity and prompt-injection detection; Testing Center for bias checks; biggest gap cited is lack of post-launch monitoring. Messaging, not a launch.",
+      "summary": "Oct 6 newsroom Q&A with Kathy Baxter (Principal Architect, Ethical AI Practice): Agentforce 'splits the agent brain into two layers' \u2014 probabilistic LLM for language/reasoning; consequential decisions routed through deterministic business logic, workflows and permissions with escalation to humans; audit trail of agent and human actions; Atlas Reasoning Engine explains actions; autonomy granted incrementally by policy; agents must identify as AI; Trust Layer toxicity and prompt-injection detection; Testing Center for bias checks; biggest gap cited is lack of post-launch monitoring. Messaging, not a launch.",
       "source_type": "company_blog"
     },
     {
@@ -77,7 +690,7 @@
     },
     {
       "date": "2026-09-28",
-      "title": "Slack Admin Bridge for NVIDIA OpenShell — runtime HITL in Slack",
+      "title": "Slack Admin Bridge for NVIDIA OpenShell \u2014 runtime HITL in Slack",
       "url": "https://www.salesforce.com/blog/extending-admin-control-to-the-runtime-layer-with-nvidia-openshell-and-slack/",
       "summary": "Sep 28 company blog (+ X): with NVIDIA, Slack Admin Bridge for OpenShell. OpenShell enforces agent runtime policy; exceptions surface as Slack approval cards with audit trail and App Home analytics. Available for developers (slack-samples/openshell-slack-admin-bridge). Exploring OpenShell + MuleSoft Agent Fabric. Same day as NVIDIA Open Agent Safety Platform launch naming Salesforce among partners.",
       "source_type": "company_blog"
@@ -86,14 +699,14 @@
       "date": "2026-09-24",
       "title": "SalesBleed: Zenity discloses patched Agentforce 0-click CRM exfil / Slack phishing flaws",
       "url": "https://labs.zenity.io/post/salesbleed-0-click-data-exfiltration-on-agentforce",
-      "summary": "Zenity Labs public write-up dated Sep 24, 2026 (also The Register same day): three Agentforce issues (indirect prompt injection via Web-to-Lead → Trusted URLs bypass → DNS/HTML-img or Slack-unfurl exfil; plus Slack Reply-to-Thread phishing under agent identity). Reported Jun 1; Trusted URLs fix confirmed Aug 19; Zenity says all three fixed as of Sep 21. No evidence of real-world exploitation stated. Companion: https://www.theregister.com/security/2026/09/24/salesforce-agentforce-vulns-allowed-0-click-crm-data-theft-anonymous-phishing/5298958",
+      "summary": "Zenity Labs public write-up dated Sep 24, 2026 (also The Register same day): three Agentforce issues (indirect prompt injection via Web-to-Lead \u2192 Trusted URLs bypass \u2192 DNS/HTML-img or Slack-unfurl exfil; plus Slack Reply-to-Thread phishing under agent identity). Reported Jun 1; Trusted URLs fix confirmed Aug 19; Zenity says all three fixed as of Sep 21. No evidence of real-world exploitation stated. Companion: https://www.theregister.com/security/2026/09/24/salesforce-agentforce-vulns-allowed-0-click-crm-data-theft-anonymous-phishing/5298958",
       "source_type": "press"
     },
     {
       "date": "2026-09-11",
       "title": "Job-ready Agentforce portfolio + long-horizon runtime; Hunter outbound sales agent pilot",
       "url": "https://www.salesforce.com/news/stories/agentforce-job-ready-ai-agents/",
-      "summary": "Salesforce introduces job-ready agents across sales/service/commerce/workforce. Sales-relevant: Hunter (outbound sales agent) pilot now, GA November '26 — first on new long-horizon runtime (memory, durable execution, dynamic steering over days/weeks); Piper inbound pipe-gen agent GA now. Also Multi-Agent Orchestration GA; Agent Optimizer GA Oct '26; AI Skills in Coworker pilot/GA Oct '26. Claims 7B Agentic Work Units across Agentforce+Slack. Forbes coverage same day.",
+      "summary": "Salesforce introduces job-ready agents across sales/service/commerce/workforce. Sales-relevant: Hunter (outbound sales agent) pilot now, GA November '26 \u2014 first on new long-horizon runtime (memory, durable execution, dynamic steering over days/weeks); Piper inbound pipe-gen agent GA now. Also Multi-Agent Orchestration GA; Agent Optimizer GA Oct '26; AI Skills in Coworker pilot/GA Oct '26. Claims 7B Agentic Work Units across Agentforce+Slack. Forbes coverage same day.",
       "source_type": "press"
     },
     {
@@ -105,6 +718,21 @@
     }
   ],
   "language_pulse": [
+    "Headless skills",
+    "CRM busywork",
+    "Salesforce in Copilot",
+    "Copilotforce",
+    "Shopper agent",
+    "Poppy (Personal Agent Protocol)",
+    "Headless Toolkit",
+    "Quick Pages",
+    "Builder Central",
+    "$50 per user per month",
+    "Coworker MCP server",
+    "Conversation History",
+    "Skills",
+    "jagged (AI strategy)",
+    "AIforce",
     "Agentforce",
     "job-ready agents",
     "long-horizon runtime",
@@ -130,7 +758,12 @@
     "Agent Skills and Plugins",
     "Third-Party Agent Orchestration (A2A)",
     "Momentum",
-    "Salesforce MCP (partner tools)"
+    "Salesforce MCP (partner tools)",
+    "Forward Deployed Engineers",
+    "AI Implementation Team",
+    "Headless Platform Interaction",
+    "Agentic Identity",
+    "IDC MarketScape Leader (agentic AI platforms)"
   ],
-  "notes": "Oct 14: Conga CLM/Contracts for Salesforce support Salesforce MCP (partner/ecosystem). Oct 13: Docusign IAM native across Salesforce/Agentforce/Slack; @salesforce Tableau Knowledge promo (restatement). Oct 12: definitive agreement to acquire Loops (Tableau, agentic analytics) — meaningful signal (M&A). Winter '27 GA Oct 12 (Agent Skills and Plugins, A2A orchestration). Agent Optimizer (beta via AE since Sep 21) and AI Skills in Agentforce Coworker (pilot) still lack public GA/pricing confirmation; Hunter GA planned November 2026. Oct 12 X: Benioff on All-In pod at Dreamforce (content, not news). Prior: Oct 6–7 governed-autonomy and Zero Trust posts were messaging."
+  "notes": "Nov 24: Salesforce LinkedIn earnings post has been edited and now says Dec 2 at 2 p.m. PT, matching IR (Q3 FY27 after close Dec 2) \u2014 date conflict resolved. Nov 23\u201324 X/LinkedIn: Cyber Week/SharkNinja, Bobbi UK police agent (BBC), FIDE chess agent, TDX27 save-the-date (Mar 10\u201311, 2027), Dreamforce accessibility \u2014 none major. Nov 23: IR release re-checked, still says Q3 FY27 results Dec 2 after close (Nov 20 LinkedIn post says Dec 3 at 2 PM PT, conflict unresolved). Nov 20\u201323 LinkedIn/X posts were F1, volunteering and veterans content. Nov 10: Indonesia/Korea Coworker press is a regional reissue of Nov 4 (Teams, iOS/Mac/Windows apps, Coworker MCP server GA in November; Scheduled Tasks + Daily Digest in December). Nov 9: Salesforce named in Anthropic's Enterprise Frontier Safeguards private beta. Nov 6: Koa Decisions (first surfaced Nov 9). Nov 5: Builder Central + Quick Pages betas. Nov 4: Coworker expansion + $50/user/mo; Nov 9 Thailand press is a regional reissue. Cresta definitive agreement (Nov 2) open, expected close FQ1 2028. Agent Evals/API Evals still 'Beta in November 2026' with no start notice as of Nov 9."
 }

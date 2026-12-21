@@ -2,9 +2,23 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-21",
+      "title": "Pricing post recheck: still no metering notice",
+      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "summary": "As of Dec 21 morning the Dec 2 pricing post is unchanged: 'We don't meter or charge for agent usage today. Metering starts only after we give you at least 30 days' written notice.' Premium Agentic Security still targeted Jan 21; enterprise and partner agents February.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-18",
+      "title": "Salesforce story: Rapid Iteration Squads (RISFest) \u2014 201 teams, 33 solutions live in 5 days",
+      "url": "https://www.salesforce.com/news/stories/inside-rapid-iteration-squads/",
+      "summary": "Dec 18 newsroom story: in the second week of December, 1,684 Salesforce employees in 201 small squads (business owner, captain, builders directing AI agents) built AI solutions in a week; 33 went live within 5 days and 44 more were on track. Internal way-of-working story, not a product launch.",
+      "source_type": "newsroom"
+    },
     {
       "date": "2026-12-18",
       "title": "Pricing post recheck: still no metering notice",

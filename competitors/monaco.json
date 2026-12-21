@@ -2,9 +2,16 @@
   "name": "Monaco",
   "slug": "monaco",
   "website": "https://www.monaco.com/",
-  "as_of": "2026-12-18",
+  "as_of": "2026-12-21",
   "positioning": "AI-native revenue engine / all-in-one sales platform for startups (seed\u2013Series A): replaces legacy CRM + point solutions; agents build TAM, run outbound, capture interactions, manage pipeline; white-glove / forward-deployed sales exec onboarding. Domain: monaco.com (NOT monaco.ai, which is a different site).",
   "recent": [
+    {
+      "date": "2026-12-21",
+      "title": "Comparison blog posts: AI agents for 20+ rep teams; Gong alternatives for 25-rep teams",
+      "url": "https://www.monaco.com/blog/ai-agents-for-sales-teams-20-plus-reps",
+      "summary": "Dec 20\u201321 SEO comparison posts on the Monaco blog (AI agents for sales teams with 20+ reps, comparing Monaco, Salesforce, HubSpot, Apollo and Clay; Gong alternatives for a 25-rep team; ZoomInfo alternatives Dec 20). Content marketing, no product change.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-17",
       "title": "Co-founder thread: rep-built lookalikes agent books meetings at 9%+ contact-to-meeting",
