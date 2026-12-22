@@ -2,9 +2,16 @@
   "name": "Outreach",
   "slug": "outreach",
   "website": "https://www.outreach.ai/",
-  "as_of": "2026-12-17",
+  "as_of": "2026-12-22",
   "positioning": "Agentic AI platform for revenue teams / revenue orchestration: Omni conversational agent, Agent Studio, purpose-built AI agents (Meeting Prep, Deal, Revenue/Research), Kaia CI, forecasting \u2014 insight to governed action. Primary web domain is outreach.ai (outreach.io 301s there).",
   "recent": [
+    {
+      "date": "2026-12-22",
+      "title": "LinkedIn teaser: plain-English revenue workflows 'coming soon' to Agent Studio",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541168213057998848/",
+      "summary": "Dec 22 LinkedIn post: building revenue workflows 'shouldn't require technical expertise'; describes upcoming Agent Studio capability to describe what you want in plain English and have agents carry it out. Teaser with a video sneak peek, no availability date.",
+      "source_type": "LinkedIn"
+    },
     {
       "date": "2026-12-17",
       "title": "2026 Nucleo Award winners announced",

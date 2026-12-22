@@ -2,9 +2,37 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-22",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-22",
+      "title": "Pricing post recheck: still no metering notice",
+      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "summary": "As of Dec 22 morning the Dec 2 pricing post is unchanged: 'We don't meter or charge for agent usage today. Metering starts only after we give you at least 30 days' written notice.' Premium Agentic Security still targeted Jan 21; enterprise and partner agents February.",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-22",
+      "title": "Research blog: what makes AI agent teams (swarms) effective",
+      "url": "https://www.salesforce.com/blog/agent-swarm/",
+      "summary": "Dec 22 Salesforce blog on tests of decentralized agent teams on coding benchmarks: agents rarely reviewed each other's work (under 9% of tasks) and a single agent often accounted for most of the final result; swarms helped most when one agent left enough work unfinished. Research, not a product change.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Engineering Q&A: running AI agents in production takes a platform",
+      "url": "https://engineering.salesforce.com/ai-agent-platforms-building-agents-is-easy-running-them-in-production-takes-a-platform/",
+      "summary": "Dec 21 engineering post (Bhavesh Doshi): coding agents make building agents easy, but operating them across teams, models and regions needs shared platform services such as guardrails, capacity, metering and evaluation. Thought leadership.",
+      "source_type": "engineering blog"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Press: The Information on customer backlash to outside-agent pricing ('Claude Tax')",
+      "url": "https://timesofindia.indiatimes.com/technology/tech-news/salesforce-had-a-claude-plan-to-raise-revenue-and-prove-that-ai-will-not-hurt-the-companys-revenues-but-it-upset-customers-making-salesforces-president-of-apps-and-marketing-issue-clarification-and-coo-miguel-milano-talks-claude-tax/articleshow/136923523.cms",
+      "summary": "Dec 21 Times of India, citing The Information: reports confusion among customers and Salesforce salespeople over charges for outside agents, with some deals reportedly falling through; recaps the Dec 2 revised pricing. Press report, not a Salesforce announcement; no metering notice.",
+      "source_type": "press"
+    },
     {
       "date": "2026-12-21",
       "title": "Pricing post recheck: still no metering notice",
