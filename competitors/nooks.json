@@ -2,9 +2,16 @@
   "name": "Nooks",
   "slug": "nooks",
   "website": "https://www.nooks.ai/",
-  "as_of": "2026-12-15",
+  "as_of": "2026-12-23",
   "positioning": "Revenue Agent Platform / revenue infrastructure for reps and agents: AI prospecting, dialing, sequencing, deal follow-up, coaching, with Nooks Labs research on long-horizon agents. Self-label: Revenue Agent Platform; execution layer for humans + AI agents.",
   "recent": [
+    {
+      "date": "2026-12-22",
+      "title": "LinkedIn: Nooks Retro 2026 usage stats",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7541261262098391041/",
+      "summary": "Dec 22 LinkedIn post on this year's Nooks Retro, based on over 250M sales touchpoints across 50,000 reps: teams booked over 1.2M meetings on Nooks and meetings booked per rep rose 33%. Nooks says that by November 1 in 9 sales touches in Nooks were agent-driven, vs 1 in 1,700 ten months earlier, and that over half of its mid-market and enterprise customers moved from their old sales engagement platform to Nooks Outbound Agents. Usage recap, not a product change.",
+      "source_type": "LinkedIn"
+    },
     {
       "date": "2026-12-14",
       "title": "Engineering: AI email defects cut 41%; 96% of drafts sent unedited",

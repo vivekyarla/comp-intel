@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-22T08:47:17.387291-08:00",
+  "as_of": "2026-12-23T08:49:41.238531-08:00",
   "days": 14,
   "items": [
     {
@@ -157,66 +157,6 @@
       "category": "metrics",
       "summary": "Clay's 2026 recap (CLAYBACK) counts 62 billion enrichments, 6 billion AI runs, more than 1 billion CRM updates and 383 million adds to outbound sequences on its platform this year.",
       "url": "https://x.com/clay/status/2130717221219365138"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Salesforce",
-        "handle": "@salesforce",
-        "url": "https://x.com/salesforce"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-12-09T06:32:16-08:00",
-      "category": "partnership",
-      "summary": "Salesforce introduced Geminiforce with Google Cloud: Salesforce context and sales workflows in the Gemini agent, Slack and Gemini working across each other, and Tableau data in Gemini, with every Salesforce update approved by the user.",
-      "url": "https://x.com/salesforce/status/2130671878368829536"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Salesforce",
-        "handle": "@salesforce",
-        "url": "https://x.com/salesforce"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-12-08T16:55:49-08:00",
-      "category": "launch",
-      "summary": "Salesforce said Hunter, an outbound sales agent that spots new buyers, researches prospects and drafts outreach, is in pilot, with a beta coming in Q1 2027.",
-      "url": "https://x.com/salesforce/status/2130466412128833560"
-    },
-    {
-      "company": "Monaco",
-      "slug": "monaco",
-      "author": {
-        "name": "Shek Viswanathan",
-        "handle": "@abishekv",
-        "url": "https://x.com/abishekv"
-      },
-      "kind": "founder",
-      "source": "X",
-      "ts": "2026-12-08T10:50:05-08:00",
-      "category": "take",
-      "summary": "Monaco co-founder Shek Viswanathan argued that CRMs and systems of record will become commodity infrastructure and that revenue software should do the research, outreach and pipeline work itself.",
-      "url": "https://x.com/abishekv/status/2130374371386720414"
-    },
-    {
-      "company": "Clay",
-      "slug": "clay",
-      "author": {
-        "name": "Clay",
-        "handle": "@clay",
-        "url": "https://x.com/clay"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-12-08T10:19:09-08:00",
-      "category": "pricing",
-      "summary": "Clay introduced Flex, a $50-a-month plan for building lists, finding emails and mobile numbers and sending campaigns with Sequencer, from Clay's global agent or via the Clay CLI in Claude Code or Codex.",
-      "url": "https://x.com/clay/status/2130366589849436571"
     }
   ]
 }
