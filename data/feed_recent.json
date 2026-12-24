@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-23T08:49:41.238531-08:00",
+  "as_of": "2026-12-24T08:47:08.210953-08:00",
   "days": 14,
   "items": [
     {
@@ -127,36 +127,6 @@
       "category": "product",
       "summary": "Clay said Microsoft Dynamics 365 users can now sync contacts, all of them or one saved view, straight into Clay Audiences.",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536859837079568384/"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Marc Benioff",
-        "handle": "@Benioff",
-        "url": "https://x.com/Benioff"
-      },
-      "kind": "founder",
-      "source": "X",
-      "ts": "2026-12-09T17:59:34-08:00",
-      "category": "metrics",
-      "summary": "Marc Benioff said Slack is the agent infrastructure for the enterprise, running on the Salesforce Trust Layer, with 270,000+ agents built and 1 billion MCP tool calls a week.",
-      "url": "https://x.com/Benioff/status/2130844843790536938"
-    },
-    {
-      "company": "Clay",
-      "slug": "clay",
-      "author": {
-        "name": "Clay",
-        "handle": "@clay",
-        "url": "https://x.com/clay"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-12-09T09:32:27-08:00",
-      "category": "metrics",
-      "summary": "Clay's 2026 recap (CLAYBACK) counts 62 billion enrichments, 6 billion AI runs, more than 1 billion CRM updates and 383 million adds to outbound sequences on its platform this year.",
-      "url": "https://x.com/clay/status/2130717221219365138"
     }
   ]
 }
