@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-24T08:47:08.210953-08:00",
+  "as_of": "2026-12-25T08:45:29.742095-08:00",
   "days": 14,
   "items": [
     {
@@ -97,36 +97,6 @@
       "category": "positioning",
       "summary": "Sam Blond said Monaco migrates customers off HubSpot and Salesforce every day and replaces the sales tool suite plus sales headcount, replying to an investor weighing HubSpot renewals.",
       "url": "https://x.com/samdblond/status/2131807763567427937"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Salesforce Developers",
-        "handle": "@SalesforceDevs",
-        "url": "https://x.com/SalesforceDevs"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-12-10T13:00:12-08:00",
-      "category": "product",
-      "summary": "Salesforce Developers said the Salesforce MCP Server is now generally available, giving coding agents Salesforce org context, and announced an AIforce AMA on connecting a coding agent to an org.",
-      "url": "https://x.com/SalesforceDevs/status/2131131892254564460"
-    },
-    {
-      "company": "Clay",
-      "slug": "clay",
-      "author": {
-        "name": "Clay",
-        "handle": "linkedin.com/company/grow-with-clay",
-        "url": "https://www.linkedin.com/company/grow-with-clay/"
-      },
-      "kind": "company",
-      "source": "LinkedIn",
-      "ts": "2026-12-10T10:30:13-08:00",
-      "category": "product",
-      "summary": "Clay said Microsoft Dynamics 365 users can now sync contacts, all of them or one saved view, straight into Clay Audiences.",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7536859837079568384/"
     }
   ]
 }
