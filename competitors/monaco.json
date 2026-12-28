@@ -2,9 +2,30 @@
   "name": "Monaco",
   "slug": "monaco",
   "website": "https://www.monaco.com/",
-  "as_of": "2026-12-21",
+  "as_of": "2026-12-28",
   "positioning": "AI-native revenue engine / all-in-one sales platform for startups (seed\u2013Series A): replaces legacy CRM + point solutions; agents build TAM, run outbound, capture interactions, manage pipeline; white-glove / forward-deployed sales exec onboarding. Domain: monaco.com (NOT monaco.ai, which is a different site).",
   "recent": [
+    {
+      "date": "2026-12-25",
+      "title": "Blog: How to Move Off Salesforce Without Losing Sales History",
+      "url": "https://www.monaco.com/blog/replace-salesforce-without-losing-data",
+      "summary": "Dec 25 sales playbook on where sales history gets lost when leaving Salesforce (export, custom objects, lost deals, departed owners); pitches Monaco's agent-planned migration. Content marketing, no product change.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Blog: What to Move to When Your Sales Team Outgrows HubSpot Starter",
+      "url": "https://www.monaco.com/blog/hubspot-alternatives-growing-sales-team",
+      "summary": "Dec 25 buyer's guide comparing upgrading HubSpot with moving to Monaco, Salesforce or Attio; claims AI makes about 64% of deal stage changes on Monaco. Content marketing, no product change.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-25",
+      "title": "Blog: How to Cut the Time Reps Spend Updating Salesforce: 4 Options",
+      "url": "https://www.monaco.com/blog/reps-updating-salesforce-instead-of-selling",
+      "summary": "Dec 25 sales playbook listing four ways to cut manual Salesforce data entry, positioning Monaco as a system of record that keeps itself current. Content marketing, no product change.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-21",
       "title": "Comparison blog posts: AI agents for 20+ rep teams; Gong alternatives for 25-rep teams",

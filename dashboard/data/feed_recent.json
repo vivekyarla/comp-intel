@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-25T08:45:29.742095-08:00",
+  "as_of": "2026-12-28T08:44:13.068194-08:00",
   "days": 14,
   "items": [
     {
@@ -82,21 +82,6 @@
       "category": "positioning",
       "summary": "Monaco said its customers have closed over $2.9B with the platform since it launched in February.",
       "url": "https://x.com/MonacoGTM/status/2132555885922980271"
-    },
-    {
-      "company": "Monaco",
-      "slug": "monaco",
-      "author": {
-        "name": "Sam Blond",
-        "handle": "@samdblond",
-        "url": "https://x.com/samdblond"
-      },
-      "kind": "founder",
-      "source": "X",
-      "ts": "2026-12-12T09:45:52-08:00",
-      "category": "positioning",
-      "summary": "Sam Blond said Monaco migrates customers off HubSpot and Salesforce every day and replaces the sales tool suite plus sales headcount, replying to an investor weighing HubSpot renewals.",
-      "url": "https://x.com/samdblond/status/2131807763567427937"
     }
   ]
 }

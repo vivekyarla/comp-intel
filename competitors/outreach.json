@@ -2,9 +2,16 @@
   "name": "Outreach",
   "slug": "outreach",
   "website": "https://www.outreach.ai/",
-  "as_of": "2026-12-22",
+  "as_of": "2026-12-28",
   "positioning": "Agentic AI platform for revenue teams / revenue orchestration: Omni conversational agent, Agent Studio, purpose-built AI agents (Meeting Prep, Deal, Revenue/Research), Kaia CI, forecasting \u2014 insight to governed action. Primary web domain is outreach.ai (outreach.io 301s there).",
   "recent": [
+    {
+      "date": "2026-12-28",
+      "title": "Blog: The meeting sync problem nobody talks about in Salesforce",
+      "url": "https://www.outreach.ai/resources/blog/salesforce-meeting-sync-problem",
+      "summary": "Dec 28 blog on how recurring meetings break Salesforce calendar sync and distort meetings-held counts, opportunity activity and forecast inputs; recommends an audit. Educational content, no product change.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-22",
       "title": "LinkedIn teaser: plain-English revenue workflows 'coming soon' to Agent Studio",
