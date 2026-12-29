@@ -2,9 +2,23 @@
   "name": "Monaco",
   "slug": "monaco",
   "website": "https://www.monaco.com/",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "positioning": "AI-native revenue engine / all-in-one sales platform for startups (seed\u2013Series A): replaces legacy CRM + point solutions; agents build TAM, run outbound, capture interactions, manage pipeline; white-glove / forward-deployed sales exec onboarding. Domain: monaco.com (NOT monaco.ai, which is a different site).",
   "recent": [
+    {
+      "date": "2026-12-28",
+      "title": "\"No CRM\" Bay Area billboard campaign",
+      "url": "https://www.monaco.com/blog/no-crm",
+      "summary": "Monaco disclosed \"No CRM\" billboards around the San Francisco Bay Area, arguing AI makes legacy CRM obsolete. Prospects who mention the billboards when booking a demo get a free migration plan after a discovery call. Post says more soon; no product change announced.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "LinkedIn: demand insights agent sends recommendations in Slack",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543484772161875969/",
+      "summary": "Co-founder Shek Viswanathan said Monaco ran its demand insights agent across its customer base, posting three recommendations per customer in Slack (ICP, re-engaging closed-lost deals, multithreading). He said 84% of customers who responded asked the agent to execute; no response rate was given.",
+      "source_type": "LinkedIn"
+    },
     {
       "date": "2026-12-25",
       "title": "Blog: How to Move Off Salesforce Without Losing Sales History",
@@ -114,7 +128,8 @@
     "TAM scoring",
     "Overlayy",
     "conversation intelligence",
-    "SalesQA"
+    "SalesQA",
+    "No CRM"
   ],
   "notes": "Domain: monaco.com (NOT monaco.ai). Sep 28 refresh: added Overlayy acquisition Sep 4 (critical missing history) \u2014 FinanceWire/CIOL/Overlayy PR. Outside Today window. Series B May 12 and Feb launch remain durable. LinkedIn GA (~Aug 25) login-walled. Sep 29 scan: no primary in-window company signal."
 }

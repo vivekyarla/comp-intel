@@ -1,7 +1,37 @@
 {
-  "as_of": "2026-12-28T08:44:13.068194-08:00",
+  "as_of": "2026-12-29T08:49:12.488825-08:00",
   "days": 14,
   "items": [
+    {
+      "company": "Gong",
+      "slug": "gong",
+      "author": {
+        "name": "Gong",
+        "handle": "linkedin.com/company/gong-io",
+        "url": "https://www.linkedin.com/company/gong-io/"
+      },
+      "kind": "company",
+      "source": "LinkedIn",
+      "ts": "2026-12-29T08:01:05.422000-08:00",
+      "category": "take",
+      "summary": "Gong demonstrated a Custom Agent built in Gong Agent Builder that flags stalled deals, recommends next steps and alerts sales reps and managers in Slack.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543707676640186368/"
+    },
+    {
+      "company": "Monaco",
+      "slug": "monaco",
+      "author": {
+        "name": "Shek Viswanathan",
+        "handle": "linkedin.com/in/abishekv",
+        "url": "https://www.linkedin.com/in/abishekv"
+      },
+      "kind": "founder",
+      "source": "LinkedIn",
+      "ts": "2026-12-28T17:15:20.853000-08:00",
+      "category": "take",
+      "summary": "Monaco co-founder Shek Viswanathan said 84% of responding customers had Monaco's demand insights agent execute Slack recommendations made during Christmas week.",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543484772161875969/"
+    },
     {
       "company": "Salesforce",
       "slug": "salesforce",
@@ -67,21 +97,6 @@
       "also": {
         "LinkedIn": "https://www.linkedin.com/feed/update/urn:li:activity:7538727763592024064/"
       }
-    },
-    {
-      "company": "Monaco",
-      "slug": "monaco",
-      "author": {
-        "name": "Monaco",
-        "handle": "@MonacoGTM",
-        "url": "https://x.com/MonacoGTM"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-12-14T11:18:38-08:00",
-      "category": "positioning",
-      "summary": "Monaco said its customers have closed over $2.9B with the platform since it launched in February.",
-      "url": "https://x.com/MonacoGTM/status/2132555885922980271"
     }
   ]
 }

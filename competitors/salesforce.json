@@ -2,15 +2,36 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-29",
+      "title": "Pricing post recheck: still no metering notice",
+      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "summary": "As of Dec 29 morning the Dec 2 pricing post still says: 'We don't meter or charge for agent usage today. Metering starts only after we give you at least 30 days' written notice.'",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "X: Texas Department of Public Safety customer-support capacity",
+      "url": "https://x.com/salesforce/status/2137896419168305442",
+      "summary": "Salesforce said the Texas Department of Public Safety boosted its customer support capacity by 105% and promoted a playbook for deploying AI agents at scale. Customer marketing, no product change.",
+      "source_type": "x"
+    },
     {
       "date": "2026-12-28",
       "title": "Pricing post recheck: still no metering notice",
       "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
       "summary": "As of Dec 28 morning the Dec 2 pricing post is unchanged: 'We don't meter or charge for agent usage today. Metering starts only after we give you at least 30 days' written notice.'",
       "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-23",
+      "title": "Australia opens Phase 1 review of Salesforce's Braze acquisition",
+      "url": "https://emailexpert.com/accc-braze-mailchimp-merger-reviews/",
+      "summary": "Australia's competition regulator opened a Phase 1 review of Salesforce's proposed purchase of Braze; public submissions are due January 19.",
+      "source_type": "press"
     },
     {
       "date": "2026-12-22",

@@ -2,9 +2,30 @@
   "name": "Gong",
   "slug": "gong",
   "website": "https://www.gong.io/",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-29",
   "positioning": "Gong markets itself as a Revenue AI Operating System (Revenue AI OS): conversation/interaction data via the Gong Revenue Graph, applications (Engage, Forecast, Enable, Agents), and an agentic execution layer (Gong Revenue Harness) for governed custom agents. Self-label is Revenue AI / Revenue AI OS, not AI SDR or AI CRM.",
   "recent": [
+    {
+      "date": "2026-12-29",
+      "title": "Customer story: Frontify cuts wrong phone numbers by 42% with Gong Enrich",
+      "url": "https://www.gong.io/customers/case-studies/frontify-wrong-phone-numbers-gong-enrich",
+      "summary": "Dec 29 customer story: Gong says Frontify eliminated manual lookups and increased connect rates by embedding Gong Enrich in rep workflows, cutting wrong phone numbers by 42%.",
+      "source_type": "company_website"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "LinkedIn: Stalled Deal Nudge template in Gong Agent Builder",
+      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543707676640186368/",
+      "summary": "Gong demonstrated a Custom Agent that flags stalled deals, recommends next steps and alerts account executives and managers in Slack, and promoted its Stalled Deal Nudge template. Not presented as a new launch.",
+      "source_type": "LinkedIn"
+    },
+    {
+      "date": "2026-12-21",
+      "title": "Customer story: ESO grows SDR pipeline 85% with AI Flows in Gong Engage",
+      "url": "https://www.gong.io/customers/case-studies/eso-ai-flows-gong-engage",
+      "summary": "Dec 21 customer story: Gong says ESO's sales development team used AI Flows in Gong Engage to research prospects and personalize outreach with a human in the loop, growing SDR pipeline 85%.",
+      "source_type": "company_website"
+    },
     {
       "date": "2026-12-09",
       "title": "Business of GTM: Gong meters MCP analysis tools, transcripts free",

@@ -2,9 +2,30 @@
   "name": "Outreach",
   "slug": "outreach",
   "website": "https://www.outreach.ai/",
-  "as_of": "2026-12-28",
+  "as_of": "2026-12-29",
   "positioning": "Agentic AI platform for revenue teams / revenue orchestration: Omni conversational agent, Agent Studio, purpose-built AI agents (Meeting Prep, Deal, Revenue/Research), Kaia CI, forecasting \u2014 insight to governed action. Primary web domain is outreach.ai (outreach.io 301s there).",
   "recent": [
+    {
+      "date": "2026-12-29",
+      "title": "Blog: What is AI maturity in sales? How revenue teams move from pilots to impact",
+      "url": "https://www.outreach.ai/resources/blog/ai-maturity-in-sales",
+      "summary": "Dec 29 blog describing an AI maturity model for revenue teams, from scattered pilots to AI agents, with stage criteria. Educational content, no product change.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-29",
+      "title": "Blog: What B2B SaaS teams pay per opportunity & how to set your own ceiling",
+      "url": "https://www.outreach.ai/resources/blog/cost-per-opportunity-benchmarks-b2b-saas",
+      "summary": "Dec 29 blog on cost per opportunity benchmarks for B2B SaaS by annual contract value tier. Educational content, no product change.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-28",
+      "title": "Blog: 7 tools compared: which analytics platform fits your sales team in 2026",
+      "url": "https://www.outreach.ai/resources/blog/sales-analytics-software",
+      "summary": "Dec 28 comparison of seven sales analytics platforms across CRM-native, business intelligence and revenue intelligence categories. Content marketing, no product change.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-28",
       "title": "Blog: The meeting sync problem nobody talks about in Salesforce",

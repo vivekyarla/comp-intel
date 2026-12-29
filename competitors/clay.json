@@ -2,9 +2,16 @@
   "name": "Clay",
   "slug": "clay",
   "website": "https://www.clay.com/",
-  "as_of": "2026-12-11",
+  "as_of": "2026-12-29",
   "positioning": "GTM infrastructure for growth: data marketplace + Audiences data layer, Claygents/Account Agents, Workflows orchestration, and execution (sequencer/ads). Positions as AI growth engine / self-learning revenue engine for GTM engineers \u2014 not classic AI SDR or AI CRM.",
   "recent": [
+    {
+      "date": "2026-12-23",
+      "title": "Blog: 4 agentic workflows that GTM Engineers are building with Clay",
+      "url": "https://www.clay.com/blog/gtm-agentic-workflows",
+      "summary": "Dec 23 blog on four GTM engineers' lead-finding, scoring, routing and personalization workflows, each shared with a free skill to run in a Clay workspace. Content marketing, no product change.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-10",
       "title": "Audiences syncs Microsoft Dynamics 365 contacts",
