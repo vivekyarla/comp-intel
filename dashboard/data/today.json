@@ -1,34 +1,34 @@
 {
-  "as_of": "2026-12-29 morning ~8:50 AM PT",
-  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Mon Dec 28 – Tue Dec 29 morning PT, excluding items covered in the Dec 28 brief",
+  "as_of": "2026-12-30 morning ~8:50 AM PT",
+  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Tue Dec 29 – Wed Dec 30 morning PT, excluding items covered in the Dec 29 brief",
   "meaningful_signal": true,
   "market_briefing": {
-    "lede": "Regulators and security vendors are putting more emphasis on the companies that deploy AI agents and on controls that limit each agent's actions. At the same time, customer-service teams are beginning to handle calls from personal AI agents acting for customers.",
+    "lede": "New security reports describe gaps in enterprises' ability to monitor AI agents and revoke their access. Model providers and public agencies are also changing the conditions under which agents and the data they process are used.",
     "bullets": [
       {
-        "text": "South Korea's privacy regulator published a Dec 28 guide saying the company that decides why and how an agent uses personal data remains responsible, even when a user approves an action. The guide adds no new legal duties.",
+        "text": "Help Net Security summarized security reports on Dec 29 PT: RSA's report found nearly 80% of surveyed leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or could not revoke it. Arrakis Security found 76% of enabled agents it examined had not run in 60 days.",
         "cites": [
           {
-            "label": "The Next Web",
-            "url": "https://thenextweb.com/news/south-korea-ai-agents-privacy-guide-user-approval"
+            "label": "Help Net Security",
+            "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/"
           }
         ]
       },
       {
-        "text": "Entrust announced on Dec 29 that it acquired PlainID, which enforces access policies at the moment people, machines and AI agents act. PlainID's team will lead development of Entrust's Agentic Trust Layer.",
+        "text": "Anthropic extended default 30-day retention of prompts and outputs to Claude Opus 5.6, including for businesses with Zero Data Retention agreements, citing security monitoring. Opus 5.5 remains exempt.",
         "cites": [
           {
-            "label": "PlainID",
-            "url": "https://www.plainid.com/news/entrust-acquires-plainid-to-build-the-agentic-trust-layer/"
+            "label": "The Decoder",
+            "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
           }
         ]
       },
       {
-        "text": "Bloomberg reported on Dec 28, as summarized by Entrepreneur, that personal AI agents are calling human customer-service reps and mostly do not identify themselves as AI. Cresta estimates these are still less than 1% of customer-service interactions.",
+        "text": "South Korea issued emergency guidelines allowing government helpline staff to end calls from AI agents that repeatedly call, take too long, are abusive or fail to identify themselves as AI. Requests requiring identity verification must come from the citizens themselves.",
         "cites": [
           {
-            "label": "Entrepreneur",
-            "url": "https://www.entrepreneur.com/business-news/people-are-using-ai-agents-to-deal-with-customer-service-companies-are-scrambling-to-keep-up"
+            "label": "The Decoder",
+            "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
           }
         ]
       }
@@ -36,99 +36,103 @@
   },
   "biggest_ai_news": [
     {
-      "title": "Anthropic removes hidden device check from Claude",
-      "body": "Dec 28–29: Anthropic said an undisclosed fraud-prevention test in Claude Desktop reached fewer than 10% of personal-plan accounts and excluded Team, Enterprise and API accounts; it is deleting the data.",
+      "title": "Google discloses theft of Gemini model code",
+      "body": "Dec 29: Google said an attacker copied code for Gemini 4 Hydrogen and Gemini 4 Carbon from a testing environment on Dec 24–25; Google saw no signs of access to customer, user or training data. The Decoder reported Dec 30 that Alphabet called the incident \"material\" in an SEC filing.",
       "new": true,
       "cites": [
         {
-          "label": "The Next Web",
-          "url": "https://thenextweb.com/news/claude-desktop-hidden-device-check-umber-finch-anthropic"
+          "label": "Google",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
+        },
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
         }
       ]
     },
     {
-      "title": "AWS details Bedrock Managed Agents for OpenAI",
-      "body": "Dec 28: AWS explained the preview service, which runs OpenAI's Codex harness with model calls and session data on Bedrock and commands on customer-controlled compute; there is no separate preview fee.",
+      "title": "Anthropic limits zero data retention on Claude Opus 5.6",
+      "body": "Dec 30: The Decoder reported that Anthropic's change covers the API, Claude Code, AWS Bedrock, Google Cloud and Microsoft Foundry; Anthropic says the retained data is not used to train its models.",
       "new": true,
       "cites": [
         {
-          "label": "The Next Web",
-          "url": "https://thenextweb.com/news/aws-bedrock-managed-agents-openai-codex-preview"
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
         }
       ]
     },
     {
-      "title": "OpenAI adds live iPhone and iPad app previews to Codex Cloud",
-      "body": "Dec 28: users can describe an app and try an interactive preview in Codex Cloud.",
+      "title": "Tencent Cloud combines controls for models, tools and agents",
+      "body": "Dec 29 PT: Tencent Cloud announced a new AI Gateway version covering model calls, MCP tools and connected agents, with an inventory of connected resources and spending tracked by team and application.",
       "new": true,
       "cites": [
         {
-          "label": "9to5Mac",
-          "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/"
+          "label": "Unite.AI",
+          "url": "https://unite.ai/tencent-cloud-ai-gateway-combines-model-tool-and-agent-controls/"
         }
       ]
     },
     {
-      "title": "German consumer group warns Meta over Muse agent terms",
-      "body": "Dec 28: the Lower Saxony Consumer Advice Center formally warned Meta about the terms of its Muse AI agent and a missing legal notice.",
+      "title": "OpenAI prioritizes revenue ahead of planned IPO",
+      "body": "Dec 29: The Decoder, citing the Financial Times, reported that Greg Brockman told employees revenue now takes priority over user growth; OpenAI still plans to go public in the first half of 2027.",
       "new": true,
       "cites": [
         {
-          "label": "heise online",
-          "url": "https://www.heise.de/en/news/Consumer-group-warns-Meta-over-Muse-AI-agent-and-missing-legal-notice-11572669.html"
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/"
         }
       ]
     }
   ],
   "what_changed": [
     {
-      "title": "Monaco starts Bay Area \"No CRM\" billboard campaign",
-      "body": "Dec 28: Monaco posted that \"No CRM\" billboards around the San Francisco Bay Area are its own, arguing that AI makes legacy CRM obsolete. Prospects who mention the billboards when booking a demo are offered a free migration plan after a discovery call; the post ends its main message with \"More soon.\"",
+      "title": "Anthropic extends data retention to Claude Opus 5.6",
+      "body": "Dec 30: Anthropic previously applied the retention policy only to its Fable and Mythos models. Eligible companies can still get an exception for internal use or applications that do not accept user input directly, switch to Opus 5.5, or try the Enterprise Frontier Safeguards beta.",
       "new": true,
       "cites": [
         {
-          "label": "Monaco",
-          "url": "https://www.monaco.com/blog/no-crm"
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
         }
       ]
     },
     {
-      "title": "South Korea clarifies who is responsible for agents' use of personal data",
-      "body": "Dec 28: the Personal Information Protection Commission said an agent is only a technical tool and an unexpected action does not by itself excuse the company. It also said agents should use only the data a task needs, and companies should keep records and let people see, correct and delete what agents remember.",
+      "title": "Security reports find slow agent access revocation",
+      "body": "Dec 29 PT: Help Net Security reported that a survey of 1,100 IT and security decision-makers found 70% now let AI make decisions and take actions that would have required human approval a year earlier. It also cited RSA data on the time needed to revoke compromised agents' access.",
       "new": true,
       "cites": [
         {
-          "label": "The Next Web",
-          "url": "https://thenextweb.com/news/south-korea-ai-agents-privacy-guide-user-approval"
+          "label": "Help Net Security",
+          "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/"
         }
       ]
     },
     {
-      "title": "Entrust acquires runtime authorization company PlainID",
-      "body": "Dec 29: PlainID's roughly 100 employees will join Entrust to lead development of its Agentic Trust Layer. Entrust CEO Tony Ball said identifying an agent is not enough without controlling what it can do at each moment.",
+      "title": "South Korea sets rules for government calls from AI agents",
+      "body": "Dec 30: Ending these calls will no longer affect the government staff member's performance ratings or caller satisfaction scores. The government urged providers to disclose when an AI agent is calling.",
       "new": true,
       "cites": [
         {
-          "label": "PlainID",
-          "url": "https://www.plainid.com/news/entrust-acquires-plainid-to-build-the-agentic-trust-layer/"
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
         }
       ]
     },
     {
-      "title": "Customer-service teams confront calls from personal AI agents",
-      "body": "Dec 28: according to Bloomberg's reporting, support providers say clients are asking how to respond to agents that request refunds, book travel or negotiate bills; some agents will not admit they are AI even when asked.",
+      "title": "TechCrunch reports AI token use rising faster than spending",
+      "body": "Dec 29: TechCrunch reported that since summer, token consumption had surged 89% while overall token spending remained flat, and cited JPMorgan analysts saying customers still struggle to quantify returns from enterprise AI.",
       "new": true,
       "cites": [
         {
-          "label": "Entrepreneur",
-          "url": "https://www.entrepreneur.com/business-news/people-are-using-ai-agents-to-deal-with-customer-service-companies-are-scrambling-to-keep-up"
+          "label": "TechCrunch",
+          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
         }
       ]
     },
     {
       "title": "Still no Salesforce metering notice",
-      "body": "As of Dec 29 morning, Salesforce's Dec 2 pricing post still says \"We don't meter or charge for agent usage today\" and that metering starts only after at least 30 days' written notice.",
-      "new": false,
+      "body": "As of Dec 30 morning, Salesforce's Dec 2 pricing post still says \"We don't meter or charge for agent usage today\" and that metering starts only after at least 30 days' written notice.",
+      "new": true,
       "cites": [
         {
           "label": "Salesforce pricing",
@@ -137,60 +141,44 @@
       ]
     }
   ],
-  "quiet_note": "No launch, funding, M&A or pricing change from Salesforce, Gong, Clay, Nooks, Outreach, Salesloft or Monaco dated Mon Dec 28 through Tue Dec 29 morning.",
+  "quiet_note": "No new launch, funding, M&A or pricing change found for Salesforce, Gong, Clay, Nooks, Outreach, Salesloft or Monaco dated Tue Dec 29 through Wed Dec 30 morning.",
   "market_direction": [
     {
       "kind": "up",
-      "label": "Accelerating (company accountability for agent actions)",
-      "text": "South Korea said user approval does not remove a company's duty to protect personal data, and a German consumer group challenged Meta's Muse terms."
+      "label": "Accelerating (scrutiny of agent access and revocation)",
+      "text": "Help Net Security cited reports on slow revocation of compromised agent access and inactive agents that retain credentials; Tencent Cloud added a combined control point for models, tools and agents."
     },
     {
-      "kind": "up",
-      "label": "Accelerating (consolidation in agent authorization)",
-      "text": "Entrust acquired PlainID to add controls that decide, at the moment an agent acts, what it may access or do."
+      "kind": "down",
+      "label": "Narrowing (zero data retention for frontier models)",
+      "text": "Anthropic extended 30-day retention to Claude Opus 5.6 for businesses with Zero Data Retention agreements, with exceptions for some eligible uses."
     },
     {
       "kind": "new",
-      "label": "New (personal agents contacting customer-service teams)",
-      "text": "Bloomberg reported that personal AI agents are calling human support reps, mostly without identifying themselves; the volume remains small."
+      "label": "New (limits on personal agents calling public services)",
+      "text": "South Korea now lets government helpline staff hang up on AI agents under specified conditions, and requires citizens to call themselves when identity verification is needed."
     },
     {
       "kind": "flat",
       "label": "Holding (Salesforce agent metering)",
-      "text": "No 30-day metering notice yet as of Dec 29 morning."
+      "text": "No 30-day metering notice yet as of Dec 30 morning."
     }
   ],
   "language_pulse": [
     {
-      "term": "No CRM",
-      "gloss": "Monaco's billboard slogan, expressing its view that AI agents make legacy CRM obsolete and that Monaco replaces the CRM (Dec 28)."
+      "term": "Zero Data Retention (ZDR)",
+      "gloss": "Agreements under which Anthropic does not retain business customers' data; Anthropic narrowed these for Claude Opus 5.6 (Dec 30)."
     },
     {
-      "term": "Runtime authorization",
-      "gloss": "Entrust's term for PlainID's controls, which enforce access policies for people, machines and AI agents at the point of execution (Dec 29)."
+      "term": "Enterprise Frontier Safeguards",
+      "gloss": "Anthropic's beta option that combines automated security checks with zero data retention (Dec 30)."
     },
     {
-      "term": "Agentic Trust Layer",
-      "gloss": "Name for the product direction Entrust describes after acquiring PlainID, combining PlainID's authorization with Entrust's identity and cryptographic security (Dec 29)."
+      "term": "AI Registry",
+      "gloss": "Tencent Cloud's inventory of every model, tool and agent connected through its AI Gateway (Dec 29 PT)."
     }
   ],
-  "competitive_moves": [
-    {
-      "company": "Monaco",
-      "slug": "monaco",
-      "text": "Monaco disclosed a \"No CRM\" billboard campaign in the San Francisco Bay Area, positioning itself as a replacement for legacy CRM and offering free migration plans to prospects who mention the campaign (Dec 28). The post announced no new product. Co-founder Shek Viswanathan also described Monaco's demand insights agent, which posts three recommendations into each customer's Slack channel; he said 84% of customers who responded last week told the agent to execute one.",
-      "cites": [
-        {
-          "label": "Monaco",
-          "url": "https://www.monaco.com/blog/no-crm"
-        },
-        {
-          "label": "LinkedIn: Shek Viswanathan",
-          "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543484772161875969/"
-        }
-      ]
-    }
-  ],
+  "competitive_moves": [],
   "watch": [
     {
       "title": "Salesforce's metering notice",
@@ -204,47 +192,8 @@
     }
   ],
   "interpretation": {
-    "fact": "South Korea's privacy regulator published a guide saying companies remain responsible for personal data their AI agents use, even after user approval. Entrust acquired PlainID, a runtime authorization company. Bloomberg reported that personal AI agents are contacting human customer-service reps, usually without identifying themselves. Anthropic disclosed details of a hidden Claude device check and said it is deleting the data. Monaco disclosed a \"No CRM\" billboard campaign. Salesforce has not issued a metering notice.",
-    "interpretation": "Enterprise buyers of sales, service and operations agents are likely to ask for permission limits and audit records rather than relying on approval prompts alone. Customer-facing teams also need a way to recognize and verify agents that contact them on a customer's behalf. Monaco's campaign makes CRM replacement an explicit marketing message aimed at startups."
+    "fact": "Anthropic extended 30-day data retention to Claude Opus 5.6, including for businesses with Zero Data Retention agreements. Help Net Security summarized reports on enterprises' difficulty revoking agent access. South Korea issued guidelines for government calls from AI agents. Google disclosed theft of code for two Gemini models. Salesforce's pricing post still says it does not meter or charge for agent usage.",
+    "interpretation": "Sales, service and operations teams that send customer conversations or CRM data to Claude Opus 5.6 may need to review their data-handling requirements or choose another model or option. Enterprises may also require faster ways to shut off agents and remove access from inactive ones. Customer-service teams could adopt similar rules for identifying and handling calls from personal agents."
   },
-  "feed": [
-    {
-      "company": "Gong",
-      "slug": "gong",
-      "author": {
-        "name": "Gong",
-        "handle": "linkedin.com/company/gong-io",
-        "url": "https://www.linkedin.com/company/gong-io/"
-      },
-      "kind": "company",
-      "source": "LinkedIn",
-      "ts": "2026-12-29T08:01:05.422000-08:00",
-      "category": "take",
-      "summary": "Gong demonstrated a Custom Agent built in Gong Agent Builder that flags stalled deals, recommends next steps and alerts sales reps and managers in Slack.",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543707676640186368/",
-      "engagement": {
-        "reactions": 21,
-        "comments": 2
-      }
-    },
-    {
-      "company": "Monaco",
-      "slug": "monaco",
-      "author": {
-        "name": "Shek Viswanathan",
-        "handle": "linkedin.com/in/abishekv",
-        "url": "https://www.linkedin.com/in/abishekv"
-      },
-      "kind": "founder",
-      "source": "LinkedIn",
-      "ts": "2026-12-28T17:15:20.853000-08:00",
-      "category": "take",
-      "summary": "Monaco co-founder Shek Viswanathan said 84% of responding customers had Monaco's demand insights agent execute Slack recommendations made during Christmas week.",
-      "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543484772161875969/",
-      "engagement": {
-        "reactions": 52,
-        "comments": 12
-      }
-    }
-  ]
+  "feed": []
 }
