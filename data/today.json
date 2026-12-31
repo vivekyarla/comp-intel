@@ -1,34 +1,34 @@
 {
-  "as_of": "2026-12-30 morning ~8:50 AM PT",
-  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Tue Dec 29 – Wed Dec 30 morning PT, excluding items covered in the Dec 29 brief",
+  "as_of": "2026-12-31 morning ~8:44 AM PT",
+  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Wed Dec 30 – Thu Dec 31 morning PT, excluding items covered in the Dec 30 brief",
   "meaningful_signal": true,
   "market_briefing": {
-    "lede": "New security reports describe gaps in enterprises' ability to monitor AI agents and revoke their access. Model providers and public agencies are also changing the conditions under which agents and the data they process are used.",
+    "lede": "Most organizations still limit how independently AI agents act in live workflows, according to an HPE survey reported by Help Net Security. Other new reports cover voice agents that handle tasks during calls and buyers using agents to negotiate prices.",
     "bullets": [
       {
-        "text": "Help Net Security summarized security reports on Dec 29 PT: RSA's report found nearly 80% of surveyed leaders said their organizations needed at least an hour to fully revoke access for a compromised AI agent or machine identity, or could not revoke it. Arrakis Security found 76% of enabled agents it examined had not run in 60 days.",
+        "text": "Help Net Security reported on Dec 30 PT that HPE surveyed 2,450 IT leaders: 93% were confident they could detect and recover from misbehaving AI, but 38% had incident-response procedures. Only about one in five organizations let AI act on its own in live workflows.",
         "cites": [
           {
             "label": "Help Net Security",
-            "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/"
+            "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/"
           }
         ]
       },
       {
-        "text": "Anthropic extended default 30-day retention of prompts and outputs to Claude Opus 5.6, including for businesses with Zero Data Retention agreements, citing security monitoring. Opus 5.5 remains exempt.",
+        "text": "Alibaba's Qwen made three hosted Qwen-Audio-4 models available through its international API: a live conversational model that can delegate tasks to a background model, plus separate transcription and speech-generation models. Tokens used by the delegated model are billed separately.",
         "cites": [
           {
-            "label": "The Decoder",
-            "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+            "label": "Unite.AI",
+            "url": "https://www.unite.ai/qwen-audio-4-arrives-with-full-duplex-voice-and-background-tasks/"
           }
         ]
       },
       {
-        "text": "South Korea issued emergency guidelines allowing government helpline staff to end calls from AI agents that repeatedly call, take too long, are abusive or fail to identify themselves as AI. Requests requiring identity verification must come from the citizens themselves.",
+        "text": "CarEdge said in an updated report that its AI buying agent, which emails, texts and fills out dealer web forms, had handled 184,146 negotiation sessions since July 2025. CarEdge claimed $102.9 million in savings, measured as reductions in quoted prices rather than completed sales.",
         "cites": [
           {
-            "label": "The Decoder",
-            "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+            "label": "Unite.AI",
+            "url": "https://www.unite.ai/caredge-reports-buyer-savings-from-ai-led-dealer-negotiations/"
           }
         ]
       }
@@ -36,103 +36,98 @@
   },
   "biggest_ai_news": [
     {
-      "title": "Google discloses theft of Gemini model code",
-      "body": "Dec 29: Google said an attacker copied code for Gemini 4 Hydrogen and Gemini 4 Carbon from a testing environment on Dec 24–25; Google saw no signs of access to customer, user or training data. The Decoder reported Dec 30 that Alphabet called the incident \"material\" in an SEC filing.",
-      "new": true,
-      "cites": [
-        {
-          "label": "Google",
-          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/"
-        },
-        {
-          "label": "The Decoder",
-          "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/"
-        }
-      ]
-    },
-    {
-      "title": "Anthropic limits zero data retention on Claude Opus 5.6",
-      "body": "Dec 30: The Decoder reported that Anthropic's change covers the API, Claude Code, AWS Bedrock, Google Cloud and Microsoft Foundry; Anthropic says the retained data is not used to train its models.",
+      "title": "Anthropic makes security its top priority for 2027",
+      "body": "Dec 31: Dario Amodei confirmed that attackers failed to break into Anthropic and said security would be its top priority in 2027, with stepped-up efforts in January even if that slows model development.",
       "new": true,
       "cites": [
         {
           "label": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
+          "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
         }
       ]
     },
     {
-      "title": "Tencent Cloud combines controls for models, tools and agents",
-      "body": "Dec 29 PT: Tencent Cloud announced a new AI Gateway version covering model calls, MCP tools and connected agents, with an inventory of connected resources and spending tracked by team and application.",
+      "title": "Report: SpaceX trained Grok on Claude's answers",
+      "body": "Dec 30: The New York Times reported that SpaceX teams compared Grok with Anthropic's models for more than a year and sometimes used Claude responses as training data, which Anthropic's terms prohibit.",
+      "new": true,
+      "cites": [
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
+        }
+      ]
+    },
+    {
+      "title": "US agencies name encryption algorithms to replace first",
+      "body": "Dec 30: Five US agencies urged companies to accelerate migration to post-quantum cryptography after mathematical discoveries that put certain conventional public-key algorithms at risk.",
+      "new": true,
+      "cites": [
+        {
+          "label": "The Decoder",
+          "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
+        }
+      ]
+    },
+    {
+      "title": "Qwen releases full-duplex voice models",
+      "body": "Dec 31: Qwen-Audio-4 includes live conversation, speech recognition and text-to-speech models; the live model is priced at $0.00065 per active second, excluding delegated model tokens.",
       "new": true,
       "cites": [
         {
           "label": "Unite.AI",
-          "url": "https://unite.ai/tencent-cloud-ai-gateway-combines-model-tool-and-agent-controls/"
-        }
-      ]
-    },
-    {
-      "title": "OpenAI prioritizes revenue ahead of planned IPO",
-      "body": "Dec 29: The Decoder, citing the Financial Times, reported that Greg Brockman told employees revenue now takes priority over user growth; OpenAI still plans to go public in the first half of 2027.",
-      "new": true,
-      "cites": [
-        {
-          "label": "The Decoder",
-          "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/"
+          "url": "https://www.unite.ai/qwen-audio-4-arrives-with-full-duplex-voice-and-background-tasks/"
         }
       ]
     }
   ],
   "what_changed": [
     {
-      "title": "Anthropic extends data retention to Claude Opus 5.6",
-      "body": "Dec 30: Anthropic previously applied the retention policy only to its Fable and Mythos models. Eligible companies can still get an exception for internal use or applications that do not accept user input directly, switch to Opus 5.5, or try the Enterprise Frontier Safeguards beta.",
-      "new": true,
-      "cites": [
-        {
-          "label": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/"
-        }
-      ]
-    },
-    {
-      "title": "Security reports find slow agent access revocation",
-      "body": "Dec 29 PT: Help Net Security reported that a survey of 1,100 IT and security decision-makers found 70% now let AI make decisions and take actions that would have required human approval a year earlier. It also cited RSA data on the time needed to revoke compromised agents' access.",
+      "title": "HPE survey finds gaps in AI incident response",
+      "body": "Dec 30 PT: About eight in 10 organizations in HPE's survey were testing or using agents, while fewer than half had automated controls that enforce AI rules while AI is running.",
       "new": true,
       "cites": [
         {
           "label": "Help Net Security",
-          "url": "https://www.helpnetsecurity.com/2026/12/30/ai-agents-ai-agent-security-controls-reports/"
+          "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/"
         }
       ]
     },
     {
-      "title": "South Korea sets rules for government calls from AI agents",
-      "body": "Dec 30: Ending these calls will no longer affect the government staff member's performance ratings or caller satisfaction scores. The government urged providers to disclose when an AI agent is calling.",
+      "title": "Salesforce plans to bring A2X Guard into its AI harness",
+      "body": "Dec 31: TechTarget reported that Salesforce is bringing its previously described A2X Guard security gateway into its AI harness to check agent conversations against company policies, including for data oversharing and inappropriate refunds.",
       "new": true,
       "cites": [
         {
-          "label": "The Decoder",
-          "url": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/"
+          "label": "TechTarget",
+          "url": "https://www.techtarget.com/news/salesforce-outlines-plans-for-agentic-ai-safety-testing/886591/"
         }
       ]
     },
     {
-      "title": "TechCrunch reports AI token use rising faster than spending",
-      "body": "Dec 29: TechCrunch reported that since summer, token consumption had surged 89% while overall token spending remained flat, and cited JPMorgan analysts saying customers still struggle to quantify returns from enterprise AI.",
+      "title": "Bamboocloud raises funding for AI agent identity controls",
+      "body": "Dec 30: Bamboocloud announced a Series D of nearly RMB 300 million to develop controls that verify which agent is acting, limit its authority during a task and keep an audit trail.",
       "new": true,
       "cites": [
         {
-          "label": "TechCrunch",
-          "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/"
+          "label": "Unite.AI",
+          "url": "https://www.unite.ai/bamboocloud-raises-nearly-rmb-300m-series-d-for-ai-agent-governance/"
+        }
+      ]
+    },
+    {
+      "title": "Qwen launches voice models that handle background tasks",
+      "body": "Dec 31: In Qwen-Audio-4 Live, users can add information, change a request or cancel a task while continuing to speak; Qwen says speech recognition supports 153 languages and speech generation supports 138.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Unite.AI",
+          "url": "https://www.unite.ai/qwen-audio-4-arrives-with-full-duplex-voice-and-background-tasks/"
         }
       ]
     },
     {
       "title": "Still no Salesforce metering notice",
-      "body": "As of Dec 30 morning, Salesforce's Dec 2 pricing post still says \"We don't meter or charge for agent usage today\" and that metering starts only after at least 30 days' written notice.",
-      "new": true,
+      "body": "As of Dec 31 morning, Salesforce's Dec 2 pricing post still says \"We don't meter or charge for agent usage today\" and that metering starts only after at least 30 days' written notice.",
       "cites": [
         {
           "label": "Salesforce pricing",
@@ -141,48 +136,60 @@
       ]
     }
   ],
-  "quiet_note": "No new launch, funding, M&A or pricing change found for Salesforce, Gong, Clay, Nooks, Outreach, Salesloft or Monaco dated Tue Dec 29 through Wed Dec 30 morning.",
+  "quiet_note": "No new launch, funding, M&A or pricing change found for Salesforce, Gong, Clay, Nooks, Outreach, Salesloft or Monaco dated Wed Dec 30 through Thu Dec 31 morning.",
   "market_direction": [
     {
+      "kind": "flat",
+      "label": "Holding (autonomous agents in live workflows)",
+      "text": "HPE's survey found about eight in 10 organizations testing or using agents, but only about one in five allowing AI to take action independently in live workflows."
+    },
+    {
       "kind": "up",
-      "label": "Accelerating (scrutiny of agent access and revocation)",
-      "text": "Help Net Security cited reports on slow revocation of compromised agent access and inactive agents that retain credentials; Tencent Cloud added a combined control point for models, tools and agents."
+      "label": "Increasing (controls on agent conversations and identity)",
+      "text": "TechTarget reported Salesforce's plans for A2X Guard in its AI harness, and Bamboocloud raised funding for agent identity and permission controls."
     },
     {
-      "kind": "down",
-      "label": "Narrowing (zero data retention for frontier models)",
-      "text": "Anthropic extended 30-day retention to Claude Opus 5.6 for businesses with Zero Data Retention agreements, with exceptions for some eligible uses."
-    },
-    {
-      "kind": "new",
-      "label": "New (limits on personal agents calling public services)",
-      "text": "South Korea now lets government helpline staff hang up on AI agents under specified conditions, and requires citizens to call themselves when identity verification is needed."
+      "kind": "up",
+      "label": "Increasing (security investment at AI labs)",
+      "text": "Anthropic said it will prioritize security in January after unsuccessful intrusion attempts, following Google's disclosure of stolen Gemini code."
     },
     {
       "kind": "flat",
       "label": "Holding (Salesforce agent metering)",
-      "text": "No 30-day metering notice yet as of Dec 30 morning."
+      "text": "No 30-day metering notice yet as of Dec 31 morning."
     }
   ],
   "language_pulse": [
     {
-      "term": "Zero Data Retention (ZDR)",
-      "gloss": "Agreements under which Anthropic does not retain business customers' data; Anthropic narrowed these for Claude Opus 5.6 (Dec 30)."
+      "term": "A2X Guard",
+      "gloss": "Salesforce's security gateway that checks agent conversations against a company's written policies and covers 17 categories of risk (TechTarget, Dec 31)."
     },
     {
-      "term": "Enterprise Frontier Safeguards",
-      "gloss": "Anthropic's beta option that combines automated security checks with zero data retention (Dec 30)."
+      "term": "Full-duplex voice",
+      "gloss": "Voice AI that listens and speaks at the same time, as in Qwen-Audio-4 Live (Dec 31)."
     },
     {
-      "term": "AI Registry",
-      "gloss": "Tencent Cloud's inventory of every model, tool and agent connected through its AI Gateway (Dec 29 PT)."
+      "term": "Agentic Work Units",
+      "gloss": "Salesforce's measure of work done by AI agents; Marc Benioff said customers' agents completed 15.2 billion of these in 2026 (Dec 30 PT)."
     }
   ],
-  "competitive_moves": [],
+  "competitive_moves": [
+    {
+      "company": "Salesforce",
+      "slug": "salesforce",
+      "text": "TechTarget reported that Salesforce is bringing A2X Guard into its AI harness (Dec 31). The gateway compares incoming messages with the conversation history and the company's plain-language policies. The report described research and development plans, not a general availability launch.",
+      "cites": [
+        {
+          "label": "TechTarget",
+          "url": "https://www.techtarget.com/news/salesforce-outlines-plans-for-agentic-ai-safety-testing/886591/"
+        }
+      ]
+    }
+  ],
   "watch": [
     {
       "title": "Salesforce's metering notice",
-      "body": "Salesforce in Claude has been GA since Dec 15, and metering can start only 30 days after written notice. Premium Agentic Security is targeted for Jan 21 and enterprise and partner agents for February.",
+      "body": "Salesforce's pricing post still says metering starts only after at least 30 days' written notice. Premium Agentic Security is targeted for general availability on Jan 21.",
       "cites": [
         {
           "label": "Salesforce pricing",
@@ -192,8 +199,8 @@
     }
   ],
   "interpretation": {
-    "fact": "Anthropic extended 30-day data retention to Claude Opus 5.6, including for businesses with Zero Data Retention agreements. Help Net Security summarized reports on enterprises' difficulty revoking agent access. South Korea issued guidelines for government calls from AI agents. Google disclosed theft of code for two Gemini models. Salesforce's pricing post still says it does not meter or charge for agent usage.",
-    "interpretation": "Sales, service and operations teams that send customer conversations or CRM data to Claude Opus 5.6 may need to review their data-handling requirements or choose another model or option. Enterprises may also require faster ways to shut off agents and remove access from inactive ones. Customer-service teams could adopt similar rules for identifying and handling calls from personal agents."
+    "fact": "Help Net Security reported HPE survey results on AI incident response and autonomous actions. TechTarget reported that Salesforce is bringing A2X Guard into its AI harness. Bamboocloud raised nearly RMB 300 million for agent identity controls. Qwen released new voice models, and CarEdge updated results for its AI buying agent. Anthropic said security will be its top priority in 2027. Salesforce's pricing post still says it does not meter or charge for agent usage.",
+    "interpretation": "Sales and customer-service buyers may continue to require human oversight and recovery procedures before letting agents change customer records or issue refunds. Voice agents that can look up information during a call could be used for sales and support calls, but their total cost will include background model usage. Sales teams may also receive more initial inquiries written and sent by buyers' agents."
   },
   "feed": []
 }

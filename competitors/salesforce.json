@@ -2,9 +2,44 @@
   "name": "Salesforce (Agentforce)",
   "slug": "salesforce",
   "website": "https://www.salesforce.com/",
-  "as_of": "2026-12-30",
+  "as_of": "2026-12-31",
   "positioning": "Agentforce as the digital workforce on Customer 360 / Sales Cloud: out-of-the-box and job-ready sales agents (prospecting, engagement, pipeline, quoting, inbound pipe gen, outbound Hunter) plus long-horizon runtime for multi-day/week goals. Self-label: agentic sales / Agentforce Sales / AI CRM adjacent; not AI SDR as company noun.",
   "recent": [
+    {
+      "date": "2026-12-31",
+      "title": "Pricing post recheck: still no metering notice",
+      "url": "https://www.salesforce.com/news/stories/agents-pricing-packaging-update/",
+      "summary": "As of Dec 31 morning the Dec 2 pricing post still says: 'We don't meter or charge for agent usage today. Metering starts only after we give you at least 30 days' written notice.'",
+      "source_type": "newsroom"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "TechTarget: Salesforce bringing A2X Guard into its AI harness",
+      "url": "https://www.techtarget.com/news/salesforce-outlines-plans-for-agentic-ai-safety-testing/886591/",
+      "summary": "Dec 31 report on Salesforce R&D plans: A2X Guard, a security gateway that checks agent conversations against full conversation history and plain-language company policies across 17 risk categories, is being brought into Salesforce's AI harness. Also covered SFR-AutoR&D agents used for internal development. No general availability announced.",
+      "source_type": "press"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "X: Benioff year-end recap cites 15.2 billion Agentic Work Units",
+      "url": "https://x.com/Benioff/status/2138444297536159909",
+      "summary": "Dec 30 PT year-end post in which Marc Benioff cited 15.2 billion Agentic Work Units, a record $11.6B third quarter and guidance for a first year over $46B. Recap, no new announcement.",
+      "source_type": "x"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Blog: Making the Mission Possible: Modernizing Government without Starting Over",
+      "url": "https://www.salesforce.com/blog/ai-in-government-mission-in-mind/",
+      "summary": "Dec 30 blog on government agencies using AI with existing systems and human oversight, including the Texas Department of Public Safety's Agent Sheri. Content marketing, no product change.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-30",
+      "title": "Blog: Feeling Tool Sprawl in Your Growing Business? Try These",
+      "url": "https://www.salesforce.com/blog/small-business/tool-sprawl/",
+      "summary": "Dec 30 small-business blog with five steps to consolidate software. Content marketing, no product change.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-30",
       "title": "Pricing post recheck: still no metering notice",

@@ -2,9 +2,16 @@
   "name": "Monaco",
   "slug": "monaco",
   "website": "https://www.monaco.com/",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-31",
   "positioning": "AI-native revenue engine / all-in-one sales platform for startups (seed\u2013Series A): replaces legacy CRM + point solutions; agents build TAM, run outbound, capture interactions, manage pipeline; white-glove / forward-deployed sales exec onboarding. Domain: monaco.com (NOT monaco.ai, which is a different site).",
   "recent": [
+    {
+      "date": "2026-12-31",
+      "title": "Blog: The First RevOps Hire's 90-Day Plan: Rules First, Then the Stack",
+      "url": "https://www.monaco.com/blog/first-revops-hire-90-day-plan",
+      "summary": "Dec 31 blog advising a first RevOps hire to define pipeline stages, account ownership and deal activity capture before choosing tools. Monaco describes itself as replacing the CRM, contact database, sequencer, dialer and call recorder with one system of record. Content marketing, no product change.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-28",
       "title": "\"No CRM\" Bay Area billboard campaign",

@@ -2,9 +2,16 @@
   "name": "Gong",
   "slug": "gong",
   "website": "https://www.gong.io/",
-  "as_of": "2026-12-29",
+  "as_of": "2026-12-31",
   "positioning": "Gong markets itself as a Revenue AI Operating System (Revenue AI OS): conversation/interaction data via the Gong Revenue Graph, applications (Engage, Forecast, Enable, Agents), and an agentic execution layer (Gong Revenue Harness) for governed custom agents. Self-label is Revenue AI / Revenue AI OS, not AI SDR or AI CRM.",
   "recent": [
+    {
+      "date": "2026-12-30",
+      "title": "Blog: Reduce forecast variance in healthcare technology and services with AI",
+      "url": "https://www.gong.io/blog/reduce-healthcare-forecast-variance-with-ai",
+      "summary": "Dec 30 blog arguing that AI can account for multiple stakeholders, seasonality and buyer sentiment in healthcare sales forecasts better than spreadsheets. Content marketing, no product change.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-29",
       "title": "Customer story: Frontify cuts wrong phone numbers by 42% with Gong Enrich",
