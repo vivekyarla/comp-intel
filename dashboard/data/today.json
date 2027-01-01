@@ -1,34 +1,34 @@
 {
-  "as_of": "2026-12-31 morning ~8:44 AM PT",
-  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Wed Dec 30 – Thu Dec 31 morning PT, excluding items covered in the Dec 30 brief",
+  "as_of": "2027-01-01 morning ~8:41 AM PT",
+  "filter_note": "V1 set (7) + market briefing + AI news; Today window = Thu Dec 31 – Fri Jan 1 morning PT, excluding items covered in the Dec 31 brief",
   "meaningful_signal": true,
   "market_briefing": {
-    "lede": "Most organizations still limit how independently AI agents act in live workflows, according to an HPE survey reported by Help Net Security. Other new reports cover voice agents that handle tasks during calls and buyers using agents to negotiate prices.",
+    "lede": "New state AI laws took effect on January 1, including a California requirement that large businesses give customers access to human support. Separately, OpenAI and Anthropic addressed disclosures that their apps had sent user data where users or vendors should not have received it.",
     "bullets": [
       {
-        "text": "Help Net Security reported on Dec 30 PT that HPE surveyed 2,450 IT leaders: 93% were confident they could detect and recover from misbehaving AI, but 38% had incident-response procedures. Only about one in five organizations let AI act on its own in live workflows.",
+        "text": "As of Jan 1, California bans private companies with at least $500 million in national annual revenue from presenting customer-service chatbots as human. These companies must offer a human representative during regular business hours and make a good-faith effort to connect customers within 15 minutes or arrange an appointment within one business day.",
         "cites": [
           {
-            "label": "Help Net Security",
-            "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/"
+            "label": "CX Dive",
+            "url": "https://www.customerexperiencedive.com/news/california-ai-customer-service-law-means-customer-experience/886652/"
           }
         ]
       },
       {
-        "text": "Alibaba's Qwen made three hosted Qwen-Audio-4 models available through its international API: a live conversational model that can delegate tasks to a background model, plus separate transcription and speech-generation models. Tokens used by the delegated model are billed separately.",
+        "text": "OpenAI disabled a Codex desktop analytics feature on Dec 31 after researchers found it uploaded local code changes even when users had opted out of analytics and training.",
         "cites": [
           {
             "label": "Unite.AI",
-            "url": "https://www.unite.ai/qwen-audio-4-arrives-with-full-duplex-voice-and-background-tasks/"
+            "url": "https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/"
           }
         ]
       },
       {
-        "text": "CarEdge said in an updated report that its AI buying agent, which emails, texts and fills out dealer web forms, had handled 184,146 negotiation sessions since July 2025. CarEdge claimed $102.9 million in savings, measured as reductions in quoted prices rather than completed sales.",
+        "text": "Anthropic disclosed on Dec 31 PT that it had unintentionally shared Claude chat, project and artifact titles with fraud-detection vendor Sift; full conversations were not shared. Its CTO said Anthropic is auditing data shared with all of its vendors.",
         "cites": [
           {
             "label": "Unite.AI",
-            "url": "https://www.unite.ai/caredge-reports-buyer-savings-from-ai-led-dealer-negotiations/"
+            "url": "https://www.unite.ai/anthropic-discloses-erroneous-sharing-of-claude-data-with-sift/"
           }
         ]
       }
@@ -36,98 +36,98 @@
   },
   "biggest_ai_news": [
     {
-      "title": "Anthropic makes security its top priority for 2027",
-      "body": "Dec 31: Dario Amodei confirmed that attackers failed to break into Anthropic and said security would be its top priority in 2027, with stepped-up efforts in January even if that slows model development.",
-      "new": true,
-      "cites": [
-        {
-          "label": "The Decoder",
-          "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/"
-        }
-      ]
-    },
-    {
-      "title": "Report: SpaceX trained Grok on Claude's answers",
-      "body": "Dec 30: The New York Times reported that SpaceX teams compared Grok with Anthropic's models for more than a year and sometimes used Claude responses as training data, which Anthropic's terms prohibit.",
-      "new": true,
-      "cites": [
-        {
-          "label": "The Decoder",
-          "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/"
-        }
-      ]
-    },
-    {
-      "title": "US agencies name encryption algorithms to replace first",
-      "body": "Dec 30: Five US agencies urged companies to accelerate migration to post-quantum cryptography after mathematical discoveries that put certain conventional public-key algorithms at risk.",
-      "new": true,
-      "cites": [
-        {
-          "label": "The Decoder",
-          "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/"
-        }
-      ]
-    },
-    {
-      "title": "Qwen releases full-duplex voice models",
-      "body": "Dec 31: Qwen-Audio-4 includes live conversation, speech recognition and text-to-speech models; the live model is priced at $0.00065 per active second, excluding delegated model tokens.",
+      "title": "Grok 5 launches in beta",
+      "body": "Dec 31: SpaceX Super Intelligence opened a Grok 5 beta for coding, engineering and knowledge work, with API pricing 50% off during the beta. It trails competing models on some coding and reasoning tests in its own published results.",
       "new": true,
       "cites": [
         {
           "label": "Unite.AI",
-          "url": "https://www.unite.ai/qwen-audio-4-arrives-with-full-duplex-voice-and-background-tasks/"
+          "url": "https://www.unite.ai/spacex-super-intelligence-debuts-grok-5-beta-with-50-api-discount/"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic reports erroneous sharing of Claude data with Sift",
+      "body": "Dec 31 PT: Anthropic said the shared titles affected Claude on the web and desktop across all plans from June 2024 to December 2026; the Claude API and major cloud platforms were not affected.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Unite.AI",
+          "url": "https://www.unite.ai/anthropic-discloses-erroneous-sharing-of-claude-data-with-sift/"
+        }
+      ]
+    },
+    {
+      "title": "New York's frontier AI law takes effect",
+      "body": "Jan 1: New York's RAISE Act now requires frontier AI developers to publish safety and transparency information and report critical safety incidents; six large developers were registered.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Unite.AI",
+          "url": "https://www.unite.ai/new-yorks-raise-act-takes-effect-with-six-ai-developers-registered/"
+        }
+      ]
+    },
+    {
+      "title": "River AI releases open-weight River-1-Base",
+      "body": "Dec 31: River-1-Base is a 2.66-trillion-parameter base model with a 1M-token context window; its license permits commercial use and fine-tuning.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Unite.AI",
+          "url": "https://www.unite.ai/river-ai-says-four-person-team-built-river-1-base-in-roughly-60-days/"
         }
       ]
     }
   ],
   "what_changed": [
     {
-      "title": "HPE survey finds gaps in AI incident response",
-      "body": "Dec 30 PT: About eight in 10 organizations in HPE's survey were testing or using agents, while fewer than half had automated controls that enforce AI rules while AI is running.",
+      "title": "California AI customer-service law takes effect",
+      "body": "Jan 1: Public prosecutors can enforce the law with penalties of up to $5,000 for an initial violation and $10,000 for each subsequent violation. New York City has proposed rules requiring businesses to disclose AI customer service and provide a single-step route to a human.",
       "new": true,
       "cites": [
         {
-          "label": "Help Net Security",
-          "url": "https://www.helpnetsecurity.com/2026/12/31/ai-incident-response-plan/"
+          "label": "CX Dive",
+          "url": "https://www.customerexperiencedive.com/news/california-ai-customer-service-law-means-customer-experience/886652/"
         }
       ]
     },
     {
-      "title": "Salesforce plans to bring A2X Guard into its AI harness",
-      "body": "Dec 31: TechTarget reported that Salesforce is bringing its previously described A2X Guard security gateway into its AI harness to check agent conversations against company policies, including for data oversharing and inappropriate refunds.",
-      "new": true,
-      "cites": [
-        {
-          "label": "TechTarget",
-          "url": "https://www.techtarget.com/news/salesforce-outlines-plans-for-agentic-ai-safety-testing/886591/"
-        }
-      ]
-    },
-    {
-      "title": "Bamboocloud raises funding for AI agent identity controls",
-      "body": "Dec 30: Bamboocloud announced a Series D of nearly RMB 300 million to develop controls that verify which agent is acting, limit its authority during a task and keep an audit trail.",
+      "title": "OpenAI disables Codex feature that uploaded local code",
+      "body": "Dec 31: A bug introduced in June let the desktop app upload uncommitted changes and untracked files through a separate analytics path. The researchers' test covered Free, Plus, Pro and non-zero-data-retention Team accounts; enterprise zero-data-retention accounts and the standalone Codex CLI did not trigger it.",
       "new": true,
       "cites": [
         {
           "label": "Unite.AI",
-          "url": "https://www.unite.ai/bamboocloud-raises-nearly-rmb-300m-series-d-for-ai-agent-governance/"
+          "url": "https://www.unite.ai/openai-disables-codex-analytics-feature-after-git-diff-uploads/"
         }
       ]
     },
     {
-      "title": "Qwen launches voice models that handle background tasks",
-      "body": "Dec 31: In Qwen-Audio-4 Live, users can add information, change a request or cancel a task while continuing to speak; Qwen says speech recognition supports 153 languages and speech generation supports 138.",
+      "title": "Colorado automated-decision rules take effect",
+      "body": "Jan 1: Businesses must disclose covered software that materially influences decisions such as employment, housing, credit and insurance. After an adverse outcome, consumers can request data corrections and, where commercially reasonable, human review.",
       "new": true,
       "cites": [
         {
           "label": "Unite.AI",
-          "url": "https://www.unite.ai/qwen-audio-4-arrives-with-full-duplex-voice-and-background-tasks/"
+          "url": "https://www.unite.ai/colorado-ai-laws-take-effect-for-automated-decisions-and-health-care/"
+        }
+      ]
+    },
+    {
+      "title": "Anthropic starts audit of vendor data sharing",
+      "body": "Dec 31 PT: Anthropic's CTO apologized for two Claude privacy incidents and slow communication, and said the company would publish user-privacy principles.",
+      "new": true,
+      "cites": [
+        {
+          "label": "Unite.AI on Anthropic's response",
+          "url": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/"
         }
       ]
     },
     {
       "title": "Still no Salesforce metering notice",
-      "body": "As of Dec 31 morning, Salesforce's Dec 2 pricing post still says \"We don't meter or charge for agent usage today\" and that metering starts only after at least 30 days' written notice.",
+      "body": "As of Jan 1 morning, Salesforce's Dec 2 pricing post still says \"We don't meter or charge for agent usage today\" and that metering starts only after at least 30 days' written notice.",
       "cites": [
         {
           "label": "Salesforce pricing",
@@ -136,54 +136,41 @@
       ]
     }
   ],
-  "quiet_note": "No new launch, funding, M&A or pricing change found for Salesforce, Gong, Clay, Nooks, Outreach, Salesloft or Monaco dated Wed Dec 30 through Thu Dec 31 morning.",
+  "quiet_note": "No new launch, funding, M&A or pricing change found for Salesforce, Gong, Clay, Nooks, Outreach, Salesloft or Monaco dated Thu Dec 31 through Fri Jan 1 morning.",
   "market_direction": [
     {
-      "kind": "flat",
-      "label": "Holding (autonomous agents in live workflows)",
-      "text": "HPE's survey found about eight in 10 organizations testing or using agents, but only about one in five allowing AI to take action independently in live workflows."
+      "kind": "up",
+      "label": "Increasing (regulatory requirements for customer-facing AI)",
+      "text": "California's AI customer-service law and Colorado's automated-decision rules took effect on Jan 1, both providing routes to human assistance or review."
     },
     {
       "kind": "up",
-      "label": "Increasing (controls on agent conversations and identity)",
-      "text": "TechTarget reported Salesforce's plans for A2X Guard in its AI harness, and Bamboocloud raised funding for agent identity and permission controls."
+      "label": "Increasing (disclosures about AI apps' data collection)",
+      "text": "OpenAI and Anthropic disclosures showed user data leaving their apps through analytics or vendor-sharing paths that were separate from the main model interaction."
     },
     {
       "kind": "up",
-      "label": "Increasing (security investment at AI labs)",
-      "text": "Anthropic said it will prioritize security in January after unsuccessful intrusion attempts, following Google's disclosure of stolen Gemini code."
+      "label": "Increasing (choice of coding and reasoning models)",
+      "text": "Grok 5 entered beta with discounted API pricing, and River AI released an open-weight base model."
     },
     {
       "kind": "flat",
       "label": "Holding (Salesforce agent metering)",
-      "text": "No 30-day metering notice yet as of Dec 31 morning."
+      "text": "No 30-day metering notice yet as of Jan 1 morning."
     }
   ],
   "language_pulse": [
     {
-      "term": "A2X Guard",
-      "gloss": "Salesforce's security gateway that checks agent conversations against a company's written policies and covers 17 categories of risk (TechTarget, Dec 31)."
+      "term": "Good faith effort",
+      "gloss": "The standard for California's requirement that covered businesses try to connect a customer with a human representative within 15 minutes, or arrange an appointment within one business day (CX Dive, Jan 1)."
     },
     {
-      "term": "Full-duplex voice",
-      "gloss": "Voice AI that listens and speaks at the same time, as in Qwen-Audio-4 Live (Dec 31)."
+      "term": "Automated decision-making technology",
+      "gloss": "Colorado's term for software that produces predictions, recommendations, rankings or scores used in decisions; its new rules cover consequential decisions from Jan 1."
     },
     {
-      "term": "Agentic Work Units",
-      "gloss": "Salesforce's measure of work done by AI agents; Marc Benioff said customers' agents completed 15.2 billion of these in 2026 (Dec 30 PT)."
-    }
-  ],
-  "competitive_moves": [
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "text": "TechTarget reported that Salesforce is bringing A2X Guard into its AI harness (Dec 31). The gateway compares incoming messages with the conversation history and the company's plain-language policies. The report described research and development plans, not a general availability launch.",
-      "cites": [
-        {
-          "label": "TechTarget",
-          "url": "https://www.techtarget.com/news/salesforce-outlines-plans-for-agentic-ai-safety-testing/886591/"
-        }
-      ]
+      "term": "Large frontier developer",
+      "gloss": "Under New York's RAISE Act, a frontier model developer with more than $500 million in annual gross revenue in the preceding calendar year (Unite.AI, Jan 1)."
     }
   ],
   "watch": [
@@ -199,8 +186,8 @@
     }
   ],
   "interpretation": {
-    "fact": "Help Net Security reported HPE survey results on AI incident response and autonomous actions. TechTarget reported that Salesforce is bringing A2X Guard into its AI harness. Bamboocloud raised nearly RMB 300 million for agent identity controls. Qwen released new voice models, and CarEdge updated results for its AI buying agent. Anthropic said security will be its top priority in 2027. Salesforce's pricing post still says it does not meter or charge for agent usage.",
-    "interpretation": "Sales and customer-service buyers may continue to require human oversight and recovery procedures before letting agents change customer records or issue refunds. Voice agents that can look up information during a call could be used for sales and support calls, but their total cost will include background model usage. Sales teams may also receive more initial inquiries written and sent by buyers' agents."
+    "fact": "CX Dive reported that California's AI customer-service law took effect on Jan 1. Colorado's automated-decision rules and New York's RAISE Act also took effect that day. OpenAI disabled a Codex analytics feature after it uploaded local code despite opt-outs, and Anthropic disclosed unintended sharing of Claude data with Sift. SpaceX Super Intelligence launched Grok 5 in beta, and River AI released River-1-Base. Salesforce's pricing post still says it does not meter or charge for agent usage.",
+    "interpretation": "Large customer-service buyers may ask vendors to document AI disclosures and human handoffs, including how long transfers take. Enterprise security reviews of AI tools connected to CRM or customer data may put more emphasis on analytics and subprocessors, beyond whether customer data is used for model training."
   },
   "feed": []
 }

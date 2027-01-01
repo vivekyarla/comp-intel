@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-31T08:43:43.613130-08:00",
+  "as_of": "2027-01-01T08:41:25.029445-08:00",
   "days": 14,
   "items": [
     {
@@ -31,36 +31,6 @@
       "category": "take",
       "summary": "Monaco co-founder Shek Viswanathan said 84% of responding customers had Monaco's demand insights agent execute Slack recommendations made during Christmas week.",
       "url": "https://www.linkedin.com/feed/update/urn:li:activity:7543484772161875969/"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Salesforce",
-        "handle": "@salesforce",
-        "url": "https://x.com/salesforce"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-12-17T12:21:02-08:00",
-      "category": "launch",
-      "summary": "Salesforce said its Fin team released Apex 3, a customer-service LLM trained from scratch, which has handled most Fin conversations for the past month with 50% fewer hallucinations than Apex 2.",
-      "url": "https://x.com/salesforce/status/2133658749604938128"
-    },
-    {
-      "company": "Salesforce",
-      "slug": "salesforce",
-      "author": {
-        "name": "Salesforce Developers",
-        "handle": "@SalesforceDevs",
-        "url": "https://x.com/SalesforceDevs"
-      },
-      "kind": "company",
-      "source": "X",
-      "ts": "2026-12-17T10:30:04-08:00",
-      "category": "launch",
-      "summary": "Salesforce Developers said Orchestrate in Agentforce Vibes is in open beta, building Salesforce apps from a single prompt with execution plans, parallel sub-agents and task-level change reviews.",
-      "url": "https://x.com/SalesforceDevs/status/2133630826709475794"
     }
   ]
 }

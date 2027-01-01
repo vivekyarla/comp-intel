@@ -2,9 +2,16 @@
   "name": "Clay",
   "slug": "clay",
   "website": "https://www.clay.com/",
-  "as_of": "2026-12-29",
+  "as_of": "2027-01-01",
   "positioning": "GTM infrastructure for growth: data marketplace + Audiences data layer, Claygents/Account Agents, Workflows orchestration, and execution (sequencer/ads). Positions as AI growth engine / self-learning revenue engine for GTM engineers \u2014 not classic AI SDR or AI CRM.",
   "recent": [
+    {
+      "date": "2027-01-01",
+      "title": "Legacy plans move to limited allowances after Dec 31",
+      "url": "https://www.clay.com/blog/legacy-try-before-you-buy",
+      "summary": "Clay announced on Sep 16, 2026 that legacy-plan customers could use Audiences, Account Agents, Workflows, Plugin (API/CLI) and Sequencer without limits through Dec 31, 2026. After that, legacy plans keep up to 15,000 Workflow runs (all-time) and 15,000 Audience records; higher use requires Launch, Growth or Enterprise. Previously announced change, not a new announcement.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-23",
       "title": "Blog: 4 agentic workflows that GTM Engineers are building with Clay",

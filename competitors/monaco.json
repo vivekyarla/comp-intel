@@ -2,9 +2,23 @@
   "name": "Monaco",
   "slug": "monaco",
   "website": "https://www.monaco.com/",
-  "as_of": "2026-12-31",
+  "as_of": "2027-01-01",
   "positioning": "AI-native revenue engine / all-in-one sales platform for startups (seed\u2013Series A): replaces legacy CRM + point solutions; agents build TAM, run outbound, capture interactions, manage pipeline; white-glove / forward-deployed sales exec onboarding. Domain: monaco.com (NOT monaco.ai, which is a different site).",
   "recent": [
+    {
+      "date": "2026-12-31",
+      "title": "Blog: How to Automate Account Research Your Reps Will Trust",
+      "url": "https://www.monaco.com/blog/automate-account-research",
+      "summary": "Dec 31 blog on testing automated account-research questions against known accounts. Monaco said 70% of companies using its AI research track hiring at target accounts and 42% track funding. Content marketing, no product change.",
+      "source_type": "blog"
+    },
+    {
+      "date": "2026-12-31",
+      "title": "Blog: Monaco vs HubSpot Sales Hub: Which Fits a 40-Person Sales Team?",
+      "url": "https://www.monaco.com/blog/monaco-vs-hubspot",
+      "summary": "Dec 31 comparison post positioning Monaco as one system of record replacing the CRM, contact database, sequencer, dialer and call recorder, and recommending HubSpot for teams already sharing it across marketing, sales and service. Content marketing, no product change.",
+      "source_type": "blog"
+    },
     {
       "date": "2026-12-31",
       "title": "Blog: The First RevOps Hire's 90-Day Plan: Rules First, Then the Stack",
